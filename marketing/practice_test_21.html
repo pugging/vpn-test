@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marketing internetowy - test próbny 21</title>
+  <style>
+body{margin:0;background:#f6f7f9;color:#102529;font-family:Arial,sans-serif;font-size:18px}
+.page{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;padding:28px 40px}
+.info{border:1px solid #c7d0d9;border-radius:3px;background:#fff;padding:18px 16px;align-self:start;position:sticky;top:18px}
+.info h3{margin:0 0 18px;font-size:22px}.state,.grade{margin:14px 0}.questionflag{color:#2d7437;margin-top:20px}
+.que{margin-bottom:28px}.formulation{background:#e6f5f7;border-radius:10px;padding:28px 36px}
+.qtext{font-size:25px;line-height:1.25;margin-bottom:28px}.answer{display:grid;gap:16px;max-width:980px}
+.r0,.r1{display:grid;grid-template-columns:22px 34px minmax(0,1fr);align-items:start;gap:14px;min-height:30px}
+input[type=checkbox]{width:18px;height:18px;margin-top:3px}.answernumber{font-weight:700}label{line-height:1.35}
+.feedback{display:none;margin-top:18px;border-radius:8px;padding:18px 22px;background:#fff1d9;color:#98651d;font-size:20px}
+.feedback.visible{display:block}.correct .formulation{background:#e9f8ef}.incorrect .formulation{background:#faeeee}
+.submitbtns{display:flex;align-items:center;gap:12px;padding:0 40px 44px 292px}
+.submitbtns input{border:0;border-radius:4px;background:#0f6cbf;color:white;padding:12px 18px;font-size:16px}
+.submitbtns input[name=next]{background:#315f75}#summary{font-weight:700;margin-left:8px}
+</style>
+</head>
+<body>
+  <form id="quiz-form" class="questionflagsaveform" autocomplete="off">
+    
+    <div id="question-local-1" class="que multichoice deferredfeedback" data-correct="q1_answer0,q1_answer1,q1_answer3">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">1</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 1: Co najlepiej charakteryzuje e-marketing?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q1_answer0" id="q1_answer0"><span class="answernumber">a.</span><label for="q1_answer0">planowanie i realizację działań marketingowych w Internecie</label></div><div class="r1"><input type="checkbox" name="q1_answer1" id="q1_answer1"><span class="answernumber">b.</span><label for="q1_answer1">zaspokajanie potrzeb klientów przy równoczesnym osiąganiu celów organizacji</label></div><div class="r0"><input type="checkbox" name="q1_answer2" id="q1_answer2"><span class="answernumber">c.</span><label for="q1_answer2">wyłącznie ręczną sprzedaż poza Internetem</label></div><div class="r1"><input type="checkbox" name="q1_answer3" id="q1_answer3"><span class="answernumber">d.</span><label for="q1_answer3">wykorzystanie kanałów cyfrowych do komunikacji i dystrybucji wartości</label></div><div class="r0"><input type="checkbox" name="q1_answer4" id="q1_answer4"><span class="answernumber">e.</span><label for="q1_answer4">brak możliwości mierzenia efektów działań</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: planowanie i realizację działań marketingowych w Internecie, zaspokajanie potrzeb klientów przy równoczesnym osiąganiu celów organizacji, wykorzystanie kanałów cyfrowych do komunikacji i dystrybucji wartości</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-2" class="que multichoice deferredfeedback" data-correct="q2_answer0,q2_answer1,q2_answer2,q2_answer3">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">2</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 2: Klasyczny proces decyzyjny nabywcy obejmuje:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q2_answer0" id="q2_answer0"><span class="answernumber">a.</span><label for="q2_answer0">świadomość</label></div><div class="r1"><input type="checkbox" name="q2_answer1" id="q2_answer1"><span class="answernumber">b.</span><label for="q2_answer1">poszukiwanie informacji</label></div><div class="r0"><input type="checkbox" name="q2_answer2" id="q2_answer2"><span class="answernumber">c.</span><label for="q2_answer2">ocenę alternatyw</label></div><div class="r1"><input type="checkbox" name="q2_answer3" id="q2_answer3"><span class="answernumber">d.</span><label for="q2_answer3">zakup</label></div><div class="r0"><input type="checkbox" name="q2_answer4" id="q2_answer4"><span class="answernumber">e.</span><label for="q2_answer4">ambasadorstwo jako osobny etap obowiązkowy</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: świadomość, poszukiwanie informacji, ocenę alternatyw, zakup</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-3" class="que multichoice deferredfeedback" data-correct="q3_answer0,q3_answer1,q3_answer2,q3_answer3">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">3</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 3: W nowoczesnej ścieżce klienta po etapie świadomości mogą wystąpić:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q3_answer0" id="q3_answer0"><span class="answernumber">a.</span><label for="q3_answer0">zainteresowanie</label></div><div class="r1"><input type="checkbox" name="q3_answer1" id="q3_answer1"><span class="answernumber">b.</span><label for="q3_answer1">zakup</label></div><div class="r0"><input type="checkbox" name="q3_answer2" id="q3_answer2"><span class="answernumber">c.</span><label for="q3_answer2">użytkowanie</label></div><div class="r1"><input type="checkbox" name="q3_answer3" id="q3_answer3"><span class="answernumber">d.</span><label for="q3_answer3">ambasadorstwo</label></div><div class="r0"><input type="checkbox" name="q3_answer4" id="q3_answer4"><span class="answernumber">e.</span><label for="q3_answer4">magazynowanie zapasów</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: zainteresowanie, zakup, użytkowanie, ambasadorstwo</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-4" class="que multichoice deferredfeedback" data-correct="q4_answer0,q4_answer1,q4_answer2">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">4</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 4: Które cechy są typowe dla promocji online?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q4_answer0" id="q4_answer0"><span class="answernumber">a.</span><label for="q4_answer0">duży zasięg</label></div><div class="r1"><input type="checkbox" name="q4_answer1" id="q4_answer1"><span class="answernumber">b.</span><label for="q4_answer1">dwustronny i interaktywny kontakt z konsumentem</label></div><div class="r0"><input type="checkbox" name="q4_answer2" id="q4_answer2"><span class="answernumber">c.</span><label for="q4_answer2">mierzalność działań</label></div><div class="r1"><input type="checkbox" name="q4_answer3" id="q4_answer3"><span class="answernumber">d.</span><label for="q4_answer3">brak targetowania</label></div><div class="r0"><input type="checkbox" name="q4_answer4" id="q4_answer4"><span class="answernumber">e.</span><label for="q4_answer4">ograniczenie do jednego miejsca i czasu</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: duży zasięg, dwustronny i interaktywny kontakt z konsumentem, mierzalność działań</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-5" class="que multichoice deferredfeedback" data-correct="q5_answer0,q5_answer1,q5_answer2,q5_answer3">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">5</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 5: Jakie typy mediów obejmuje model PESO?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q5_answer0" id="q5_answer0"><span class="answernumber">a.</span><label for="q5_answer0">paid</label></div><div class="r1"><input type="checkbox" name="q5_answer1" id="q5_answer1"><span class="answernumber">b.</span><label for="q5_answer1">earned</label></div><div class="r0"><input type="checkbox" name="q5_answer2" id="q5_answer2"><span class="answernumber">c.</span><label for="q5_answer2">shared</label></div><div class="r1"><input type="checkbox" name="q5_answer3" id="q5_answer3"><span class="answernumber">d.</span><label for="q5_answer3">owned</label></div><div class="r0"><input type="checkbox" name="q5_answer4" id="q5_answer4"><span class="answernumber">e.</span><label for="q5_answer4">borrowed</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: paid, earned, shared, owned</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-6" class="que multichoice deferredfeedback" data-correct="q6_answer0,q6_answer1,q6_answer2">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">6</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 6: Jakie działania zwykle mieszczą się w SEM?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q6_answer0" id="q6_answer0"><span class="answernumber">a.</span><label for="q6_answer0">SEO</label></div><div class="r1"><input type="checkbox" name="q6_answer1" id="q6_answer1"><span class="answernumber">b.</span><label for="q6_answer1">kampanie paid search</label></div><div class="r0"><input type="checkbox" name="q6_answer2" id="q6_answer2"><span class="answernumber">c.</span><label for="q6_answer2">działania zwiększające widoczność w wyszukiwarkach</label></div><div class="r1"><input type="checkbox" name="q6_answer3" id="q6_answer3"><span class="answernumber">d.</span><label for="q6_answer3">druk katalogów jako główny kanał</label></div><div class="r0"><input type="checkbox" name="q6_answer4" id="q6_answer4"><span class="answernumber">e.</span><label for="q6_answer4">wyłącznie mailing bez strony docelowej</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: SEO, kampanie paid search, działania zwiększające widoczność w wyszukiwarkach</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-7" class="que multichoice deferredfeedback" data-correct="q7_answer0,q7_answer1,q7_answer2">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">7</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 7: Kiedy mówimy o retargetingu?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q7_answer0" id="q7_answer0"><span class="answernumber">a.</span><label for="q7_answer0">ponowne docieranie do osób, które były już na stronie</label></div><div class="r1"><input type="checkbox" name="q7_answer1" id="q7_answer1"><span class="answernumber">b.</span><label for="q7_answer1">wykorzystanie wcześniejszego zachowania użytkownika do emisji reklamy</label></div><div class="r0"><input type="checkbox" name="q7_answer2" id="q7_answer2"><span class="answernumber">c.</span><label for="q7_answer2">komunikację z osobami, które wykonały określoną akcję</label></div><div class="r1"><input type="checkbox" name="q7_answer3" id="q7_answer3"><span class="answernumber">d.</span><label for="q7_answer3">wysyłanie tej samej wiadomości do całej populacji bez segmentacji</label></div><div class="r0"><input type="checkbox" name="q7_answer4" id="q7_answer4"><span class="answernumber">e.</span><label for="q7_answer4">wyłącznie organiczne pozycjonowanie strony</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: ponowne docieranie do osób, które były już na stronie, wykorzystanie wcześniejszego zachowania użytkownika do emisji reklamy, komunikację z osobami, które wykonały określoną akcję</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-8" class="que multichoice deferredfeedback" data-correct="q8_answer0,q8_answer1,q8_answer2,q8_answer3">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">8</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 8: Na jakie kryteria warto patrzeć przy wyborze influencerów?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q8_answer0" id="q8_answer0"><span class="answernumber">a.</span><label for="q8_answer0">dopasowanie do grupy docelowej</label></div><div class="r1"><input type="checkbox" name="q8_answer1" id="q8_answer1"><span class="answernumber">b.</span><label for="q8_answer1">wiarygodność w odniesieniu do tematu</label></div><div class="r0"><input type="checkbox" name="q8_answer2" id="q8_answer2"><span class="answernumber">c.</span><label for="q8_answer2">poziom zaangażowania społeczności</label></div><div class="r1"><input type="checkbox" name="q8_answer3" id="q8_answer3"><span class="answernumber">d.</span><label for="q8_answer3">zgodność z wartościami marki</label></div><div class="r0"><input type="checkbox" name="q8_answer4" id="q8_answer4"><span class="answernumber">e.</span><label for="q8_answer4">zupełny brak autentyczności obserwujących</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: dopasowanie do grupy docelowej, wiarygodność w odniesieniu do tematu, poziom zaangażowania społeczności, zgodność z wartościami marki</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-9" class="que multichoice deferredfeedback" data-correct="q9_answer0,q9_answer1,q9_answer2,q9_answer3">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">9</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 9: Jakie KPI mogą pasować do etapu zainteresowania?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q9_answer0" id="q9_answer0"><span class="answernumber">a.</span><label for="q9_answer0">liczba kliknięć</label></div><div class="r1"><input type="checkbox" name="q9_answer1" id="q9_answer1"><span class="answernumber">b.</span><label for="q9_answer1">liczba komentarzy</label></div><div class="r0"><input type="checkbox" name="q9_answer2" id="q9_answer2"><span class="answernumber">c.</span><label for="q9_answer2">CTR</label></div><div class="r1"><input type="checkbox" name="q9_answer3" id="q9_answer3"><span class="answernumber">d.</span><label for="q9_answer3">CPC</label></div><div class="r0"><input type="checkbox" name="q9_answer4" id="q9_answer4"><span class="answernumber">e.</span><label for="q9_answer4">stan magazynowy w hurtowni</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: liczba kliknięć, liczba komentarzy, CTR, CPC</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-10" class="que multichoice deferredfeedback" data-correct="q10_answer0,q10_answer1,q10_answer2">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">10</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 10: Co mogą mierzyć wskaźniki advocacy?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q10_answer0" id="q10_answer0"><span class="answernumber">a.</span><label for="q10_answer0">udział użytkowników, którzy udostępnili wpis</label></div><div class="r1"><input type="checkbox" name="q10_answer1" id="q10_answer1"><span class="answernumber">b.</span><label for="q10_answer1">relację udostępnień do liczby osób, które zobaczyły post</label></div><div class="r0"><input type="checkbox" name="q10_answer2" id="q10_answer2"><span class="answernumber">c.</span><label for="q10_answer2">skłonność odbiorców do rekomendowania lub wzmacniania przekazu</label></div><div class="r1"><input type="checkbox" name="q10_answer3" id="q10_answer3"><span class="answernumber">d.</span><label for="q10_answer3">wyłącznie koszt jednego kliknięcia</label></div><div class="r0"><input type="checkbox" name="q10_answer4" id="q10_answer4"><span class="answernumber">e.</span><label for="q10_answer4">liczbę wszystkich użytkowników Internetu w kraju</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: udział użytkowników, którzy udostępnili wpis, relację udostępnień do liczby osób, które zobaczyły post, skłonność odbiorców do rekomendowania lub wzmacniania przekazu</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-11" class="que multichoice deferredfeedback" data-correct="q11_answer0,q11_answer1,q11_answer2">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">11</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 11: Jakie działania mogą należeć do content marketingu?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q11_answer0" id="q11_answer0"><span class="answernumber">a.</span><label for="q11_answer0">tworzenie wartościowych treści dla określonej grupy odbiorców</label></div><div class="r1"><input type="checkbox" name="q11_answer1" id="q11_answer1"><span class="answernumber">b.</span><label for="q11_answer1">dystrybucję treści w kanałach cyfrowych</label></div><div class="r0"><input type="checkbox" name="q11_answer2" id="q11_answer2"><span class="answernumber">c.</span><label for="q11_answer2">budowanie relacji i zaufania przez edukację</label></div><div class="r1"><input type="checkbox" name="q11_answer3" id="q11_answer3"><span class="answernumber">d.</span><label for="q11_answer3">publikowanie treści bez celu i bez odbiorcy</label></div><div class="r0"><input type="checkbox" name="q11_answer4" id="q11_answer4"><span class="answernumber">e.</span><label for="q11_answer4">całkowitą rezygnację z analizy efektów</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: tworzenie wartościowych treści dla określonej grupy odbiorców, dystrybucję treści w kanałach cyfrowych, budowanie relacji i zaufania przez edukację</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-12" class="que multichoice deferredfeedback" data-correct="q12_answer0,q12_answer1,q12_answer2,q12_answer3">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">12</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 12: Co jest ważne w e-mail marketingu?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q12_answer0" id="q12_answer0"><span class="answernumber">a.</span><label for="q12_answer0">segmentacja bazy</label></div><div class="r1"><input type="checkbox" name="q12_answer1" id="q12_answer1"><span class="answernumber">b.</span><label for="q12_answer1">personalizacja komunikatu</label></div><div class="r0"><input type="checkbox" name="q12_answer2" id="q12_answer2"><span class="answernumber">c.</span><label for="q12_answer2">zgoda odbiorcy i zgodność z zasadami prywatności</label></div><div class="r1"><input type="checkbox" name="q12_answer3" id="q12_answer3"><span class="answernumber">d.</span><label for="q12_answer3">mierzenie otwarć, kliknięć i konwersji</label></div><div class="r0"><input type="checkbox" name="q12_answer4" id="q12_answer4"><span class="answernumber">e.</span><label for="q12_answer4">wysyłka do przypadkowych adresów bez zgody</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: segmentacja bazy, personalizacja komunikatu, zgoda odbiorcy i zgodność z zasadami prywatności, mierzenie otwarć, kliknięć i konwersji</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-13" class="que multichoice deferredfeedback" data-correct="q13_answer0,q13_answer1,q13_answer2,q13_answer3">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">13</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 13: Do czego może służyć marketing w mediach społecznościowych?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q13_answer0" id="q13_answer0"><span class="answernumber">a.</span><label for="q13_answer0">budowania społeczności</label></div><div class="r1"><input type="checkbox" name="q13_answer1" id="q13_answer1"><span class="answernumber">b.</span><label for="q13_answer1">obsługi dialogu z odbiorcami</label></div><div class="r0"><input type="checkbox" name="q13_answer2" id="q13_answer2"><span class="answernumber">c.</span><label for="q13_answer2">dystrybucji treści</label></div><div class="r1"><input type="checkbox" name="q13_answer3" id="q13_answer3"><span class="answernumber">d.</span><label for="q13_answer3">monitorowania reakcji i zaangażowania</label></div><div class="r0"><input type="checkbox" name="q13_answer4" id="q13_answer4"><span class="answernumber">e.</span><label for="q13_answer4">gwarantowania identycznej skuteczności każdej kampanii</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: budowania społeczności, obsługi dialogu z odbiorcami, dystrybucji treści, monitorowania reakcji i zaangażowania</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-14" class="que multichoice deferredfeedback" data-correct="q14_answer0,q14_answer1,q14_answer2,q14_answer3">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">14</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 14: Jakie dane często analizuje się w analityce internetowej?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q14_answer0" id="q14_answer0"><span class="answernumber">a.</span><label for="q14_answer0">źródła ruchu</label></div><div class="r1"><input type="checkbox" name="q14_answer1" id="q14_answer1"><span class="answernumber">b.</span><label for="q14_answer1">konwersje</label></div><div class="r0"><input type="checkbox" name="q14_answer2" id="q14_answer2"><span class="answernumber">c.</span><label for="q14_answer2">zachowanie użytkowników na stronie</label></div><div class="r1"><input type="checkbox" name="q14_answer3" id="q14_answer3"><span class="answernumber">d.</span><label for="q14_answer3">współczynniki klikalności i kosztów</label></div><div class="r0"><input type="checkbox" name="q14_answer4" id="q14_answer4"><span class="answernumber">e.</span><label for="q14_answer4">wyłącznie kolor logo konkurencji</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: źródła ruchu, konwersje, zachowanie użytkowników na stronie, współczynniki klikalności i kosztów</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-15" class="que multichoice deferredfeedback" data-correct="q15_answer0,q15_answer1,q15_answer2,q15_answer3">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">15</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 15: Na czym może opierać się dobre targetowanie kampanii?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q15_answer0" id="q15_answer0"><span class="answernumber">a.</span><label for="q15_answer0">cechach demograficznych</label></div><div class="r1"><input type="checkbox" name="q15_answer1" id="q15_answer1"><span class="answernumber">b.</span><label for="q15_answer1">zainteresowaniach</label></div><div class="r0"><input type="checkbox" name="q15_answer2" id="q15_answer2"><span class="answernumber">c.</span><label for="q15_answer2">zachowaniach użytkowników</label></div><div class="r1"><input type="checkbox" name="q15_answer3" id="q15_answer3"><span class="answernumber">d.</span><label for="q15_answer3">kontekście emisji komunikatu</label></div><div class="r0"><input type="checkbox" name="q15_answer4" id="q15_answer4"><span class="answernumber">e.</span><label for="q15_answer4">losowaniu odbiorców bez żadnych kryteriów</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: cechach demograficznych, zainteresowaniach, zachowaniach użytkowników, kontekście emisji komunikatu</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-16" class="que multichoice deferredfeedback" data-correct="q16_answer0,q16_answer1,q16_answer2,q16_answer3">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">16</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 16: Jakie są podstawowe zalety reklamy online?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q16_answer0" id="q16_answer0"><span class="answernumber">a.</span><label for="q16_answer0">możliwość optymalizacji kampanii</label></div><div class="r1"><input type="checkbox" name="q16_answer1" id="q16_answer1"><span class="answernumber">b.</span><label for="q16_answer1">mierzalność wyników</label></div><div class="r0"><input type="checkbox" name="q16_answer2" id="q16_answer2"><span class="answernumber">c.</span><label for="q16_answer2">szybka modyfikacja komunikatu</label></div><div class="r1"><input type="checkbox" name="q16_answer3" id="q16_answer3"><span class="answernumber">d.</span><label for="q16_answer3">precyzyjniejsze kierowanie przekazu</label></div><div class="r0"><input type="checkbox" name="q16_answer4" id="q16_answer4"><span class="answernumber">e.</span><label for="q16_answer4">brak jakichkolwiek danych o odbiorcach</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: możliwość optymalizacji kampanii, mierzalność wyników, szybka modyfikacja komunikatu, precyzyjniejsze kierowanie przekazu</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-17" class="que multichoice deferredfeedback" data-correct="q17_answer0,q17_answer1,q17_answer2,q17_answer3">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">17</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 17: Z czym są związane działania SEO?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q17_answer0" id="q17_answer0"><span class="answernumber">a.</span><label for="q17_answer0">treścią strony</label></div><div class="r1"><input type="checkbox" name="q17_answer1" id="q17_answer1"><span class="answernumber">b.</span><label for="q17_answer1">strukturą i techniczną dostępnością strony</label></div><div class="r0"><input type="checkbox" name="q17_answer2" id="q17_answer2"><span class="answernumber">c.</span><label for="q17_answer2">linkowaniem i autorytetem domeny</label></div><div class="r1"><input type="checkbox" name="q17_answer3" id="q17_answer3"><span class="answernumber">d.</span><label for="q17_answer3">dopasowaniem do intencji użytkownika</label></div><div class="r0"><input type="checkbox" name="q17_answer4" id="q17_answer4"><span class="answernumber">e.</span><label for="q17_answer4">kupowaniem każdej pozycji organicznej w aukcji reklamowej</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: treścią strony, strukturą i techniczną dostępnością strony, linkowaniem i autorytetem domeny, dopasowaniem do intencji użytkownika</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-18" class="que multichoice deferredfeedback" data-correct="q18_answer0,q18_answer1,q18_answer2,q18_answer3">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">18</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 18: Co powinien wspierać landing page w kampanii?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q18_answer0" id="q18_answer0"><span class="answernumber">a.</span><label for="q18_answer0">jasny cel konwersji</label></div><div class="r1"><input type="checkbox" name="q18_answer1" id="q18_answer1"><span class="answernumber">b.</span><label for="q18_answer1">spójność z komunikatem reklamy</label></div><div class="r0"><input type="checkbox" name="q18_answer2" id="q18_answer2"><span class="answernumber">c.</span><label for="q18_answer2">czytelne wezwanie do działania</label></div><div class="r1"><input type="checkbox" name="q18_answer3" id="q18_answer3"><span class="answernumber">d.</span><label for="q18_answer3">pomiar efektów kampanii</label></div><div class="r0"><input type="checkbox" name="q18_answer4" id="q18_answer4"><span class="answernumber">e.</span><label for="q18_answer4">ukrycie najważniejszej akcji przed użytkownikiem</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: jasny cel konwersji, spójność z komunikatem reklamy, czytelne wezwanie do działania, pomiar efektów kampanii</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-19" class="que multichoice deferredfeedback" data-correct="q19_answer0,q19_answer1,q19_answer2,q19_answer3">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">19</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 19: Jakie elementy są istotne w lejku marketingowym?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q19_answer0" id="q19_answer0"><span class="answernumber">a.</span><label for="q19_answer0">pozyskanie uwagi</label></div><div class="r1"><input type="checkbox" name="q19_answer1" id="q19_answer1"><span class="answernumber">b.</span><label for="q19_answer1">budowanie zainteresowania</label></div><div class="r0"><input type="checkbox" name="q19_answer2" id="q19_answer2"><span class="answernumber">c.</span><label for="q19_answer2">doprowadzenie do działania lub konwersji</label></div><div class="r1"><input type="checkbox" name="q19_answer3" id="q19_answer3"><span class="answernumber">d.</span><label for="q19_answer3">utrzymanie relacji po zakupie</label></div><div class="r0"><input type="checkbox" name="q19_answer4" id="q19_answer4"><span class="answernumber">e.</span><label for="q19_answer4">ignorowanie etapu po zakupie w każdej branży</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: pozyskanie uwagi, budowanie zainteresowania, doprowadzenie do działania lub konwersji, utrzymanie relacji po zakupie</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-20" class="que multichoice deferredfeedback" data-correct="q20_answer0,q20_answer1,q20_answer2,q20_answer3">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">20</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 20: Na czym może bazować optymalizacja kampanii online?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q20_answer0" id="q20_answer0"><span class="answernumber">a.</span><label for="q20_answer0">testach wariantów komunikatu</label></div><div class="r1"><input type="checkbox" name="q20_answer1" id="q20_answer1"><span class="answernumber">b.</span><label for="q20_answer1">analizie kosztu i jakości ruchu</label></div><div class="r0"><input type="checkbox" name="q20_answer2" id="q20_answer2"><span class="answernumber">c.</span><label for="q20_answer2">porównaniu konwersji między kanałami</label></div><div class="r1"><input type="checkbox" name="q20_answer3" id="q20_answer3"><span class="answernumber">d.</span><label for="q20_answer3">dopasowaniu stawek, kreacji i grup odbiorców</label></div><div class="r0"><input type="checkbox" name="q20_answer4" id="q20_answer4"><span class="answernumber">e.</span><label for="q20_answer4">całkowitym braku danych o wynikach</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: testach wariantów komunikatu, analizie kosztu i jakości ruchu, porównaniu konwersji między kanałami, dopasowaniu stawek, kreacji i grup odbiorców</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="submitbtns">
+      <input type="submit" value="Sprawdź">
+      <input type="button" name="next" value="następna strona">
+      <span id="summary"></span>
+    </div>
+  </form>
+  <script>
+    const sorted = (items) => items.slice().sort();
+    document.querySelector("#quiz-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      let correctCount = 0;
+      const questions = [...document.querySelectorAll(".que")];
+      for (const block of questions) {
+        const expected = sorted(block.dataset.correct.split(","));
+        const checked = sorted([...block.querySelectorAll("input:checked")].map((input) => input.id));
+        const isCorrect = checked.length === expected.length && checked.every((id, index) => id === expected[index]);
+        if (isCorrect) correctCount += 1;
+        block.querySelector(".state").textContent = isCorrect ? "Poprawnie" : "Niepoprawnie";
+        block.querySelector(".grade").textContent = `Punkty: ${isCorrect ? "1,00" : "0,00"} z 1,00`;
+        block.querySelector(".feedback").classList.add("visible");
+        block.classList.toggle("correct", isCorrect);
+        block.classList.toggle("incorrect", !isCorrect);
+      }
+      document.querySelector("#summary").textContent = `Wynik: ${correctCount}/${questions.length}`;
+    });
+    document.querySelector('input[name="next"]').addEventListener("click", (event) => {
+      event.currentTarget.name = "finish";
+      event.currentTarget.value = "zakończ podejście";
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,899 @@
+{
+  "source": "/Users/db2414/Desktop/AutomationDrwala2/marketing/source/Marketing internetowy 2025-2.pdf",
+  "pdfinfo": {
+    "Creator": "PowerPoint",
+    "Producer": "macOS Version 26.0 (Build 25A354) Quartz PDFContext, AppendMode 1.1",
+    "CreationDate": "Sat Apr 25 21:33:11 2026 CEST",
+    "ModDate": "Sat May 30 22:38:29 2026 CEST",
+    "Custom Metadata": "no",
+    "Metadata Stream": "no",
+    "Tagged": "no",
+    "UserProperties": "no",
+    "Suspects": "no",
+    "Form": "none",
+    "JavaScript": "no",
+    "Pages": "60",
+    "Encrypted": "no",
+    "Page size": "595 x 842 pts (A4)",
+    "Page rot": "0",
+    "File size": "11703275 bytes",
+    "Optimized": "no",
+    "PDF version": "1.4"
+  },
+  "extracted_image_files_moved": 633,
+  "detected_slides": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    58,
+    59,
+    60,
+    61,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128
+  ],
+  "missing_slides": [
+    16,
+    18,
+    28,
+    36,
+    45,
+    57,
+    62,
+    89
+  ],
+  "audit": {
+    "full_word_count": 5847,
+    "knowledge_word_count": 5380,
+    "full_unique_words": 2167,
+    "knowledge_unique_words": 2024,
+    "unique_overlap_ratio_vs_full": 0.9054,
+    "token_overlap_ratio_vs_full": 0.8885,
+    "weak_slide_coverage_count": 2,
+    "weak_slide_coverage": [
+      {
+        "slide": 116,
+        "coverage": 0,
+        "title": "EverydayMe — próbki i konkursy"
+      },
+      {
+        "slide": 119,
+        "coverage": 0,
+        "title": "Huawei Brand Lover"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "pdf_page": 1,
+      "title": "Marketing internetowy",
+      "image_count": 5
+    },
+    {
+      "slide": 2,
+      "pdf_page": 1,
+      "title": "Dr Anna Bianchi",
+      "image_count": 9
+    },
+    {
+      "slide": 3,
+      "pdf_page": 2,
+      "title": "Program zajęć",
+      "image_count": 12
+    },
+    {
+      "slide": 4,
+      "pdf_page": 2,
+      "title": "Zaliczenie zajęć",
+      "image_count": 6
+    },
+    {
+      "slide": 5,
+      "pdf_page": 3,
+      "title": "Literatura",
+      "image_count": 6
+    },
+    {
+      "slide": 6,
+      "pdf_page": 3,
+      "title": "Literatura",
+      "image_count": 7
+    },
+    {
+      "slide": 7,
+      "pdf_page": 4,
+      "title": "Korzystanie z Internetu w Polsce",
+      "image_count": 3
+    },
+    {
+      "slide": 8,
+      "pdf_page": 4,
+      "title": "Gdzie konsumenci szukają marek?",
+      "image_count": 3
+    },
+    {
+      "slide": 9,
+      "pdf_page": 5,
+      "title": "Stary model procesu decyzyjnego",
+      "image_count": 4
+    },
+    {
+      "slide": 10,
+      "pdf_page": 5,
+      "title": "Nowy model procesu decyzyjnego",
+      "image_count": 3
+    },
+    {
+      "slide": 11,
+      "pdf_page": 6,
+      "title": "Marketing",
+      "image_count": 3
+    },
+    {
+      "slide": 12,
+      "pdf_page": 6,
+      "title": "Marketing",
+      "image_count": 3
+    },
+    {
+      "slide": 13,
+      "pdf_page": 7,
+      "title": "” W marketingu nie chodzi o to,",
+      "image_count": 3
+    },
+    {
+      "slide": 14,
+      "pdf_page": 7,
+      "title": "E-marketing",
+      "image_count": 3
+    },
+    {
+      "slide": 15,
+      "pdf_page": 8,
+      "title": "E-marketing",
+      "image_count": 2
+    },
+    {
+      "slide": 17,
+      "pdf_page": 8,
+      "title": "Marketing mix w Internecie",
+      "image_count": 3
+    },
+    {
+      "slide": 19,
+      "pdf_page": 9,
+      "title": "Rynek reklamowy na świecie",
+      "image_count": 3
+    },
+    {
+      "slide": 20,
+      "pdf_page": 9,
+      "title": "Najczęściej odwiedzane strony internetowe w Polsce",
+      "image_count": 3
+    },
+    {
+      "slide": 21,
+      "pdf_page": 10,
+      "title": "Specyfika promocji online",
+      "image_count": 9
+    },
+    {
+      "slide": 22,
+      "pdf_page": 10,
+      "title": "Formy promocji online: Model PESO",
+      "image_count": 11
+    },
+    {
+      "slide": 23,
+      "pdf_page": 11,
+      "title": "Formy promocji online",
+      "image_count": 10
+    },
+    {
+      "slide": 24,
+      "pdf_page": 11,
+      "title": "Formy promocji online vs. cele",
+      "image_count": 2
+    },
+    {
+      "slide": 25,
+      "pdf_page": 12,
+      "title": "Formy promocji online",
+      "image_count": 3
+    },
+    {
+      "slide": 26,
+      "pdf_page": 12,
+      "title": "Strona internetowa",
+      "image_count": 4
+    },
+    {
+      "slide": 27,
+      "pdf_page": 13,
+      "title": "Strona internetowa – istotne elementy",
+      "image_count": 9
+    },
+    {
+      "slide": 29,
+      "pdf_page": 13,
+      "title": "Formy promocji online",
+      "image_count": 4
+    },
+    {
+      "slide": 30,
+      "pdf_page": 14,
+      "title": "Search Engine Marketing",
+      "image_count": 5
+    },
+    {
+      "slide": 31,
+      "pdf_page": 14,
+      "title": "SEM – Co wpływa na pozycjonowanie?",
+      "image_count": 6
+    },
+    {
+      "slide": 32,
+      "pdf_page": 15,
+      "title": "SEO – Punkty kontrolne",
+      "image_count": 14
+    },
+    {
+      "slide": 33,
+      "pdf_page": 15,
+      "title": "SEO – Punkty kontrolne",
+      "image_count": 11
+    },
+    {
+      "slide": 34,
+      "pdf_page": 16,
+      "title": "SEO – Punkty kontrolne",
+      "image_count": 8
+    },
+    {
+      "slide": 35,
+      "pdf_page": 16,
+      "title": "Google Ads – Złota zasada dopasowania",
+      "image_count": 2
+    },
+    {
+      "slide": 37,
+      "pdf_page": 17,
+      "title": "Profil Firmy w Google - zalety",
+      "image_count": 6
+    },
+    {
+      "slide": 38,
+      "pdf_page": 17,
+      "title": "Search Engine Marketing - podsumowanie",
+      "image_count": 11
+    },
+    {
+      "slide": 39,
+      "pdf_page": 18,
+      "title": "Formy promocji online",
+      "image_count": 5
+    },
+    {
+      "slide": 40,
+      "pdf_page": 18,
+      "title": "E-mail marketing",
+      "image_count": 3
+    },
+    {
+      "slide": 41,
+      "pdf_page": 19,
+      "title": "E-mail marketing",
+      "image_count": 4
+    },
+    {
+      "slide": 42,
+      "pdf_page": 19,
+      "title": "E-mail marketing",
+      "image_count": 4
+    },
+    {
+      "slide": 43,
+      "pdf_page": 20,
+      "title": "E-mail marketing – pozyskiwanie adresów",
+      "image_count": 8
+    },
+    {
+      "slide": 44,
+      "pdf_page": 20,
+      "title": "E-mail marketing",
+      "image_count": 8
+    },
+    {
+      "slide": 46,
+      "pdf_page": 21,
+      "title": "Formy promocji online",
+      "image_count": 6
+    },
+    {
+      "slide": 47,
+      "pdf_page": 21,
+      "title": "Reklama online",
+      "image_count": 7
+    },
+    {
+      "slide": 48,
+      "pdf_page": 22,
+      "title": "Reklama online – łączny czas oglądania (sek.)",
+      "image_count": 4
+    },
+    {
+      "slide": 49,
+      "pdf_page": 22,
+      "title": "Reklama online – kryteria targetowania",
+      "image_count": 5
+    },
+    {
+      "slide": 50,
+      "pdf_page": 23,
+      "title": "Reklama online – retargeting",
+      "image_count": 4
+    },
+    {
+      "slide": 51,
+      "pdf_page": 23,
+      "title": "Reklama online – modele rozliczeń za emisję",
+      "image_count": 4
+    },
+    {
+      "slide": 52,
+      "pdf_page": 24,
+      "title": "Korzystanie z Ad Blockers",
+      "image_count": 3
+    },
+    {
+      "slide": 53,
+      "pdf_page": 24,
+      "title": "Korzystanie z Ad Blockers",
+      "image_count": 3
+    },
+    {
+      "slide": 54,
+      "pdf_page": 25,
+      "title": "Reklama online – modele rozliczeń za emisję",
+      "image_count": 6
+    },
+    {
+      "slide": 55,
+      "pdf_page": 25,
+      "title": "Reklama online - programmatic",
+      "image_count": 6
+    },
+    {
+      "slide": 56,
+      "pdf_page": 26,
+      "title": "Reklama online",
+      "image_count": 9
+    },
+    {
+      "slide": 58,
+      "pdf_page": 26,
+      "title": "Formy promocji online",
+      "image_count": 7
+    },
+    {
+      "slide": 59,
+      "pdf_page": 27,
+      "title": "Media społecznościowe - udział użytkowników w populacji",
+      "image_count": 5
+    },
+    {
+      "slide": 60,
+      "pdf_page": 27,
+      "title": "Media społecznościowe – udział użytkowników wśród Internautów",
+      "image_count": 3
+    },
+    {
+      "slide": 61,
+      "pdf_page": 28,
+      "title": "Media społecznościowe - typy",
+      "image_count": 8
+    },
+    {
+      "slide": 63,
+      "pdf_page": 28,
+      "title": "Media społecznościowe – liczba użytkowników w Polsce",
+      "image_count": 7
+    },
+    {
+      "slide": 64,
+      "pdf_page": 29,
+      "title": "Media społecznościowe – kluczowe platformy",
+      "image_count": 7
+    },
+    {
+      "slide": 65,
+      "pdf_page": 29,
+      "title": "Media społecznościowe jako źródło informacji o markach i",
+      "image_count": 3
+    },
+    {
+      "slide": 66,
+      "pdf_page": 30,
+      "title": "Korzystanie z mediów społecznościowych wg. wielkości",
+      "image_count": 2
+    },
+    {
+      "slide": 67,
+      "pdf_page": 30,
+      "title": "LinkedIn",
+      "image_count": 7
+    },
+    {
+      "slide": 68,
+      "pdf_page": 31,
+      "title": "LinkedIn",
+      "image_count": 3
+    },
+    {
+      "slide": 69,
+      "pdf_page": 31,
+      "title": "Podstawowa cecha skutecznych",
+      "image_count": 3
+    },
+    {
+      "slide": 70,
+      "pdf_page": 32,
+      "title": "Dlaczego korzystasz z mediów społecznościowych?",
+      "image_count": 6
+    },
+    {
+      "slide": 71,
+      "pdf_page": 32,
+      "title": "Treści vs. potrzeby użytkowników",
+      "image_count": 20
+    },
+    {
+      "slide": 72,
+      "pdf_page": 33,
+      "title": "„Nie rób reklamy.",
+      "image_count": 3
+    },
+    {
+      "slide": 73,
+      "pdf_page": 33,
+      "title": "Typy treści",
+      "image_count": 2
+    },
+    {
+      "slide": 74,
+      "pdf_page": 34,
+      "title": "Typ treści vs. zaangażowanie użytkowników",
+      "image_count": 3
+    },
+    {
+      "slide": 75,
+      "pdf_page": 34,
+      "title": "Typ treści vs. zaangażowanie użytkowników",
+      "image_count": 3
+    },
+    {
+      "slide": 76,
+      "pdf_page": 35,
+      "title": "Rodzaje treści vs. zaangażowanie użytkowników",
+      "image_count": 3
+    },
+    {
+      "slide": 77,
+      "pdf_page": 35,
+      "title": "Rodzaje treści publikowane przez marki :(",
+      "image_count": 3
+    },
+    {
+      "slide": 78,
+      "pdf_page": 36,
+      "title": "„Nie sprzedawaj.",
+      "image_count": 3
+    },
+    {
+      "slide": 79,
+      "pdf_page": 36,
+      "title": "Social media",
+      "image_count": 5
+    },
+    {
+      "slide": 80,
+      "pdf_page": 37,
+      "title": "1. BRAND ADVOCACY",
+      "image_count": 1
+    },
+    {
+      "slide": 81,
+      "pdf_page": 37,
+      "title": "Brand advocacy",
+      "image_count": 8
+    },
+    {
+      "slide": 82,
+      "pdf_page": 38,
+      "title": "2. SOCIAL SEARCH",
+      "image_count": 1
+    },
+    {
+      "slide": 83,
+      "pdf_page": 38,
+      "title": "Social search",
+      "image_count": 4
+    },
+    {
+      "slide": 84,
+      "pdf_page": 39,
+      "title": "Shop/Book now on Facebook",
+      "image_count": 4
+    },
+    {
+      "slide": 85,
+      "pdf_page": 39,
+      "title": "3. ARTIFICIAL INTELLIGENCE",
+      "image_count": 1
+    },
+    {
+      "slide": 86,
+      "pdf_page": 40,
+      "title": "Wykorzystanie AI w marketingu",
+      "image_count": 8
+    },
+    {
+      "slide": 87,
+      "pdf_page": 40,
+      "title": "Social media marketing",
+      "image_count": 7
+    },
+    {
+      "slide": 88,
+      "pdf_page": 41,
+      "title": "Social media marketing",
+      "image_count": 12
+    },
+    {
+      "slide": 90,
+      "pdf_page": 41,
+      "title": "Formy promocji online",
+      "image_count": 8
+    },
+    {
+      "slide": 91,
+      "pdf_page": 42,
+      "title": "Mobile marketing",
+      "image_count": 8
+    },
+    {
+      "slide": 92,
+      "pdf_page": 42,
+      "title": "Formy promocji online",
+      "image_count": 9
+    },
+    {
+      "slide": 93,
+      "pdf_page": 43,
+      "title": "Online partnerstwo",
+      "image_count": 7
+    },
+    {
+      "slide": 94,
+      "pdf_page": 43,
+      "title": "Formy promocji online",
+      "image_count": 10
+    },
+    {
+      "slide": 95,
+      "pdf_page": 44,
+      "title": "Online PR",
+      "image_count": 5
+    },
+    {
+      "slide": 96,
+      "pdf_page": 44,
+      "title": "Influencer czyli kto?",
+      "image_count": 2
+    },
+    {
+      "slide": 97,
+      "pdf_page": 45,
+      "title": "Definicja influencera",
+      "image_count": 3
+    },
+    {
+      "slide": 98,
+      "pdf_page": 45,
+      "title": "Influencer marketing vs. społeczność marki",
+      "image_count": 3
+    },
+    {
+      "slide": 99,
+      "pdf_page": 46,
+      "title": "Influencer marketing vs. społeczność marki",
+      "image_count": 3
+    },
+    {
+      "slide": 100,
+      "pdf_page": 46,
+      "title": "Typy influencerów",
+      "image_count": 3
+    },
+    {
+      "slide": 101,
+      "pdf_page": 47,
+      "title": "Media społecznościowe we współpracy z influencerami",
+      "image_count": 3
+    },
+    {
+      "slide": 102,
+      "pdf_page": 47,
+      "title": "Typy influencerów",
+      "image_count": 2
+    },
+    {
+      "slide": 103,
+      "pdf_page": 48,
+      "title": "Definicja influencer marketingu",
+      "image_count": 2
+    },
+    {
+      "slide": 104,
+      "pdf_page": 48,
+      "title": "Udział użytkowników obserwujących influencerów wśród użytkowników",
+      "image_count": 3
+    },
+    {
+      "slide": 105,
+      "pdf_page": 49,
+      "title": "Gdzie wpływ",
+      "image_count": 3
+    },
+    {
+      "slide": 106,
+      "pdf_page": 49,
+      "title": "Udział użytkowników obserwujących influencerów wśród",
+      "image_count": 3
+    },
+    {
+      "slide": 107,
+      "pdf_page": 50,
+      "title": "Kryteria wyboru influencerów",
+      "image_count": 7
+    },
+    {
+      "slide": 108,
+      "pdf_page": 50,
+      "title": "Typy influencerów a wskaźnik zaangażowania na",
+      "image_count": 3
+    },
+    {
+      "slide": 109,
+      "pdf_page": 51,
+      "title": "Typy influencerów a cele marketingowe",
+      "image_count": 3
+    },
+    {
+      "slide": 110,
+      "pdf_page": 51,
+      "title": "Kryteria wyboru influencerów",
+      "image_count": 10
+    },
+    {
+      "slide": 111,
+      "pdf_page": 52,
+      "title": "Influencerzy fauszujący liczbę obserwujących",
+      "image_count": 3
+    },
+    {
+      "slide": 112,
+      "pdf_page": 52,
+      "title": "Tylko 24% użytkowników mediów społecznościowych obserwuje influencerów, a 70%",
+      "image_count": 3
+    },
+    {
+      "slide": 113,
+      "pdf_page": 53,
+      "title": "Zaufanie do reklamy",
+      "image_count": 3
+    },
+    {
+      "slide": 114,
+      "pdf_page": 53,
+      "title": "„Nie ma influencerów,",
+      "image_count": 3
+    },
+    {
+      "slide": 115,
+      "pdf_page": 54,
+      "title": "Sposoby budowania społeczności online",
+      "image_count": 3
+    },
+    {
+      "slide": 116,
+      "pdf_page": 54,
+      "title": "EverydayMe — próbki i konkursy",
+      "image_count": 3
+    },
+    {
+      "slide": 117,
+      "pdf_page": 55,
+      "title": "Sposoby budowania społeczności online",
+      "image_count": 5
+    },
+    {
+      "slide": 118,
+      "pdf_page": 55,
+      "title": "Brand advocacy",
+      "image_count": 8
+    },
+    {
+      "slide": 119,
+      "pdf_page": 56,
+      "title": "Huawei Brand Lover",
+      "image_count": 4
+    },
+    {
+      "slide": 120,
+      "pdf_page": 56,
+      "title": "Online PR",
+      "image_count": 8
+    },
+    {
+      "slide": 121,
+      "pdf_page": 57,
+      "title": "Udział cyfrowych formatów reklamowych w Polsce",
+      "image_count": 3
+    },
+    {
+      "slide": 122,
+      "pdf_page": 57,
+      "title": "Multichannel vs. omnichannel",
+      "image_count": 3
+    },
+    {
+      "slide": 123,
+      "pdf_page": 58,
+      "title": "Pomiar skuteczności działań: Uwaga",
+      "image_count": 7
+    },
+    {
+      "slide": 124,
+      "pdf_page": 58,
+      "title": "Pomiar skuteczności działań: Zainteresowanie",
+      "image_count": 13
+    },
+    {
+      "slide": 125,
+      "pdf_page": 59,
+      "title": "Pomiar skuteczności działań: Działanie",
+      "image_count": 7
+    },
+    {
+      "slide": 126,
+      "pdf_page": 59,
+      "title": "Pomiar skuteczności działań: Użytkowanie",
+      "image_count": 5
+    },
+    {
+      "slide": 127,
+      "pdf_page": 60,
+      "title": "Pomiar skuteczności działań: Advocacy",
+      "image_count": 9
+    },
+    {
+      "slide": 128,
+      "pdf_page": 60,
+      "title": "Dziękuję",
+      "image_count": 6
+    }
+  ]
+}

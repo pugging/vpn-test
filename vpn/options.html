@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marketing Transcript Quiz Assistant</title>
+  <style>
+    body{margin:0;background:#f7f8fa;color:#172026;font:14px/1.45 Arial,sans-serif}
+    main{max-width:760px;margin:28px auto;padding:24px;border:1px solid #d9dee5;border-radius:8px;background:white}
+    h1{margin:0 0 18px;font-size:22px}
+    label{display:block;margin:16px 0 6px;font-weight:700}
+    input,textarea{box-sizing:border-box;width:100%;border:1px solid #b9c2cc;border-radius:6px;padding:10px 12px;font:inherit}
+    textarea{min-height:72px;resize:vertical}
+    .row{display:flex;align-items:center;gap:10px;margin-top:14px}
+    .row input{width:auto}
+    button{margin-top:18px;border:0;border-radius:6px;padding:10px 14px;background:#175ddc;color:white;font-weight:700;cursor:pointer}
+    #status{min-height:20px;margin-top:12px;color:#1d6f42}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Marketing Transcript Quiz Assistant</h1>
+
+    <label for="geminiApiKey">Gemini API Key</label>
+    <input id="geminiApiKey" type="password" autocomplete="off">
+
+    <label for="modelChain">Gemini models, fallback order</label>
+    <textarea id="modelChain" spellcheck="false">gemini-2.5-flash,gemini-2.0-flash,gemini-1.5-flash</textarea>
+
+    <label for="triggerWords">Trigger words, comma-separated</label>
+    <input id="triggerWords" type="text" value="pytanie,питание,question">
+
+    <label for="evidenceThreshold">Transcript evidence threshold</label>
+    <input id="evidenceThreshold" type="number" min="0" max="2" step="0.01" value="0.18">
+
+    <label for="evidenceSupportThreshold">Answer support threshold</label>
+    <input id="evidenceSupportThreshold" type="number" min="0" max="1" step="0.01" value="0.34">
+
+    <label for="cursorStyle">Cursor style for confident answers</label>
+    <input id="cursorStyle" type="text" value="pointer">
+
+    <label for="uncertainCursorStyle">Cursor style for UNCERTAIN / borderline answers</label>
+    <input id="uncertainCursorStyle" type="text" value="help">
+
+    <div class="row">
+      <input id="allowOutsideTranscript" type="checkbox">
+      <label for="allowOutsideTranscript">Allow Gemini to answer without transcript evidence</label>
+    </div>
+
+    <button id="save" type="button">Save</button>
+    <div id="status" role="status"></div>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

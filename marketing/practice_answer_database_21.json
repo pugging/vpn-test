@@ -1,0 +1,196 @@
+[
+  {
+    "page": 1,
+    "question": "Pytanie 1: Co najlepiej charakteryzuje e-marketing?",
+    "correct_answers": [
+      "planowanie i realizację działań marketingowych w Internecie",
+      "zaspokajanie potrzeb klientów przy równoczesnym osiąganiu celów organizacji",
+      "wykorzystanie kanałów cyfrowych do komunikacji i dystrybucji wartości"
+    ]
+  },
+  {
+    "page": 2,
+    "question": "Pytanie 2: Klasyczny proces decyzyjny nabywcy obejmuje:",
+    "correct_answers": [
+      "świadomość",
+      "poszukiwanie informacji",
+      "ocenę alternatyw",
+      "zakup"
+    ]
+  },
+  {
+    "page": 3,
+    "question": "Pytanie 3: W nowoczesnej ścieżce klienta po etapie świadomości mogą wystąpić:",
+    "correct_answers": [
+      "zainteresowanie",
+      "zakup",
+      "użytkowanie",
+      "ambasadorstwo"
+    ]
+  },
+  {
+    "page": 4,
+    "question": "Pytanie 4: Które cechy są typowe dla promocji online?",
+    "correct_answers": [
+      "duży zasięg",
+      "dwustronny i interaktywny kontakt z konsumentem",
+      "mierzalność działań"
+    ]
+  },
+  {
+    "page": 5,
+    "question": "Pytanie 5: Jakie typy mediów obejmuje model PESO?",
+    "correct_answers": [
+      "paid",
+      "earned",
+      "shared",
+      "owned"
+    ]
+  },
+  {
+    "page": 6,
+    "question": "Pytanie 6: Jakie działania zwykle mieszczą się w SEM?",
+    "correct_answers": [
+      "SEO",
+      "kampanie paid search",
+      "działania zwiększające widoczność w wyszukiwarkach"
+    ]
+  },
+  {
+    "page": 7,
+    "question": "Pytanie 7: Kiedy mówimy o retargetingu?",
+    "correct_answers": [
+      "ponowne docieranie do osób, które były już na stronie",
+      "wykorzystanie wcześniejszego zachowania użytkownika do emisji reklamy",
+      "komunikację z osobami, które wykonały określoną akcję"
+    ]
+  },
+  {
+    "page": 8,
+    "question": "Pytanie 8: Na jakie kryteria warto patrzeć przy wyborze influencerów?",
+    "correct_answers": [
+      "dopasowanie do grupy docelowej",
+      "wiarygodność w odniesieniu do tematu",
+      "poziom zaangażowania społeczności",
+      "zgodność z wartościami marki"
+    ]
+  },
+  {
+    "page": 9,
+    "question": "Pytanie 9: Jakie KPI mogą pasować do etapu zainteresowania?",
+    "correct_answers": [
+      "liczba kliknięć",
+      "liczba komentarzy",
+      "CTR",
+      "CPC"
+    ]
+  },
+  {
+    "page": 10,
+    "question": "Pytanie 10: Co mogą mierzyć wskaźniki advocacy?",
+    "correct_answers": [
+      "udział użytkowników, którzy udostępnili wpis",
+      "relację udostępnień do liczby osób, które zobaczyły post",
+      "skłonność odbiorców do rekomendowania lub wzmacniania przekazu"
+    ]
+  },
+  {
+    "page": 11,
+    "question": "Pytanie 11: Jakie działania mogą należeć do content marketingu?",
+    "correct_answers": [
+      "tworzenie wartościowych treści dla określonej grupy odbiorców",
+      "dystrybucję treści w kanałach cyfrowych",
+      "budowanie relacji i zaufania przez edukację"
+    ]
+  },
+  {
+    "page": 12,
+    "question": "Pytanie 12: Co jest ważne w e-mail marketingu?",
+    "correct_answers": [
+      "segmentacja bazy",
+      "personalizacja komunikatu",
+      "zgoda odbiorcy i zgodność z zasadami prywatności",
+      "mierzenie otwarć, kliknięć i konwersji"
+    ]
+  },
+  {
+    "page": 13,
+    "question": "Pytanie 13: Do czego może służyć marketing w mediach społecznościowych?",
+    "correct_answers": [
+      "budowania społeczności",
+      "obsługi dialogu z odbiorcami",
+      "dystrybucji treści",
+      "monitorowania reakcji i zaangażowania"
+    ]
+  },
+  {
+    "page": 14,
+    "question": "Pytanie 14: Jakie dane często analizuje się w analityce internetowej?",
+    "correct_answers": [
+      "źródła ruchu",
+      "konwersje",
+      "zachowanie użytkowników na stronie",
+      "współczynniki klikalności i kosztów"
+    ]
+  },
+  {
+    "page": 15,
+    "question": "Pytanie 15: Na czym może opierać się dobre targetowanie kampanii?",
+    "correct_answers": [
+      "cechach demograficznych",
+      "zainteresowaniach",
+      "zachowaniach użytkowników",
+      "kontekście emisji komunikatu"
+    ]
+  },
+  {
+    "page": 16,
+    "question": "Pytanie 16: Jakie są podstawowe zalety reklamy online?",
+    "correct_answers": [
+      "możliwość optymalizacji kampanii",
+      "mierzalność wyników",
+      "szybka modyfikacja komunikatu",
+      "precyzyjniejsze kierowanie przekazu"
+    ]
+  },
+  {
+    "page": 17,
+    "question": "Pytanie 17: Z czym są związane działania SEO?",
+    "correct_answers": [
+      "treścią strony",
+      "strukturą i techniczną dostępnością strony",
+      "linkowaniem i autorytetem domeny",
+      "dopasowaniem do intencji użytkownika"
+    ]
+  },
+  {
+    "page": 18,
+    "question": "Pytanie 18: Co powinien wspierać landing page w kampanii?",
+    "correct_answers": [
+      "jasny cel konwersji",
+      "spójność z komunikatem reklamy",
+      "czytelne wezwanie do działania",
+      "pomiar efektów kampanii"
+    ]
+  },
+  {
+    "page": 19,
+    "question": "Pytanie 19: Jakie elementy są istotne w lejku marketingowym?",
+    "correct_answers": [
+      "pozyskanie uwagi",
+      "budowanie zainteresowania",
+      "doprowadzenie do działania lub konwersji",
+      "utrzymanie relacji po zakupie"
+    ]
+  },
+  {
+    "page": 20,
+    "question": "Pytanie 20: Na czym może bazować optymalizacja kampanii online?",
+    "correct_answers": [
+      "testach wariantów komunikatu",
+      "analizie kosztu i jakości ruchu",
+      "porównaniu konwersji między kanałami",
+      "dopasowaniu stawek, kreacji i grup odbiorców"
+    ]
+  }
+]

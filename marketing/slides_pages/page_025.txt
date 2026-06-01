@@ -1,0 +1,39 @@
+# PDF page 025: Reklama online – modele rozliczeń za emisję
+
+CEL
+FLAT FEE – emisja reklamy w określonym czasie np. na stronie głównej
+Świadomościowy / portalu na tydzień. Najmniej korzystny dla reklamodawcy (brak gwarancji
+wizerunkowy wyświetlenia reklamy określonej liczbie użytkowników).
+Dążenie do maksymalizacji zasięgu w
+grupie docelowej
+CPM (Cost per mille) – koszt za 1.000 odsłon. Wykorzystywany głównie w
+kampaniach mających na celu budowanie świadomość i wizerunku marki.
+Reklamodawca płaci za liczbę odsłon, ale nie wie ilu internautów zauważy
+jego reklamę.
+CPC (Cost per click) – koszt za jedno kliknięcie. Powszechny w
+kampaniach SEM. Reklamodawca płaci tylko za kliknięcia w reklamę.
+CPA (Cost per action) – model reklamy efektywnościowej.
+Reklamodawca płaci tylko za określona akcję wykonaną przez
+użytkownika (np. zapisanie się do newslettera, wzięcie udziału w
+Sprzedażowy konkursie, polubienie fanpage’a). Odmiany: CPL (cost per lead) i CPS
+Dążenie do minimalizacji kosztów
+pozyskania klienta
+(cost per sales).
+Źródło: Opracowanie własne na podstawie: Kaznowski D. (2007). Nowy m arketing w internecie. W arszawa: Difin; M iotk, A. (2016) Nowy PR. Jak internet zm ienil public
+relations. Lublin: Słowa i M yśli.; Bonek, T. i Sm aga, M . (2013). Biznes na Facebooku i nie tylko. W arszawa: Oficyna a W olters Kluwer business.
+Reklama online - programmatic
+Automatyzacja zakupu reklamy
+Tradycyjne podejście polegające na
+zakupie określonej ilości emisji
+reklam na podstawie zamówienia
+zostaje zastąpione technologiami,
+które dokonują zakupu odsłona po
+odsłonie, w czasie rzeczywistym
+(model aukcyjny - RTB) na
+podstawie ustalonej targetyzacji
+użytkowników
+Zastosowanie technologii pozwala
+znacznie ograniczyć czas i zasoby
+niezbędne do realizacji emisji
+reklamy
+Źródło: Bonek, T. i Smaga, M. (2013). Biznes na Facebooku i nie tylko. Warszawa: Oficyna a Wolters Kluwer business. 55

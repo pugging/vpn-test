@@ -1,0 +1,89 @@
+[
+  {
+    "page": 1,
+    "question": "Pytanie 1: E-marketing to:",
+    "correct_answers": [
+      "proces planowania, organizowania i realizacji działań marketingowych w Internecie, którego celem jest zaspokojenie potrzeb klientów przy równoczesnym osiąganiu celów organizacji"
+    ]
+  },
+  {
+    "page": 2,
+    "question": "Pytanie 2: Stary model procesu decyzyjnego nabywcy obejmuje:",
+    "correct_answers": [
+      "świadomość",
+      "poszukiwanie informacji",
+      "ocenę alternatyw",
+      "zakup"
+    ]
+  },
+  {
+    "page": 3,
+    "question": "Pytanie 3: W nowym modelu po etapie świadomości pojawiają się:",
+    "correct_answers": [
+      "zainteresowanie",
+      "zakup",
+      "użytkowanie",
+      "ambasadorstwo"
+    ]
+  },
+  {
+    "page": 4,
+    "question": "Pytanie 4: Do specyfiki promocji online należą:",
+    "correct_answers": [
+      "olbrzymi zasięg",
+      "dwustronny, interaktywny kontakt z konsumentem",
+      "mierzalność"
+    ]
+  },
+  {
+    "page": 5,
+    "question": "Pytanie 5: Model PESO obejmuje media:",
+    "correct_answers": [
+      "paid",
+      "earned",
+      "shared",
+      "owned"
+    ]
+  },
+  {
+    "page": 6,
+    "question": "Pytanie 6: SEM obejmuje:",
+    "correct_answers": [
+      "SEO",
+      "paid search"
+    ]
+  },
+  {
+    "page": 7,
+    "question": "Pytanie 7: Retargeting polega na:",
+    "correct_answers": [
+      "ponownym docieraniu z reklamą do osób, które były już na stronie www lub wykonały określoną akcję"
+    ]
+  },
+  {
+    "page": 8,
+    "question": "Pytanie 8: Kryteria wyboru influencerów to między innymi:",
+    "correct_answers": [
+      "dopasowanie do grupy docelowej",
+      "wiarygodność w odniesieniu do danego tematu",
+      "poziom zaangażowania"
+    ]
+  },
+  {
+    "page": 9,
+    "question": "Pytanie 9: Do KPI na etapie zainteresowania należą:",
+    "correct_answers": [
+      "liczba kliknięć",
+      "liczba komentarzy",
+      "CTR",
+      "CPC"
+    ]
+  },
+  {
+    "page": 10,
+    "question": "Pytanie 10: Advocacy rate to:",
+    "correct_answers": [
+      "liczba użytkowników, którzy udostępnili wpis, podzielona przez liczbę użytkowników, którzy post zobaczyli"
+    ]
+  }
+]

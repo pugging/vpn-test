@@ -1,0 +1,1018 @@
+BAZA WIEDZY: MARKETING INTERNETOWY
+Źródło: Marketing internetowy 2025-2.pdf
+
+## PDF page 001: Marketing internetowy
+- Dr Anna Bianchi
+- Dr Anna Bianchi
+- Absolwentka Wydziału Zarządzania i Wydziału
+- Psychologii UW
+- 20 lat w digital marketingu (Barilla, Bayer, Colgate-
+- Palmolive, Henkel, L’Oréal, PINKO, P&G, Shiseido…)
+- Przedsiębiorca - właścicielka agencji marketingu
+- szeptanego w Mediolanie
+- Adiunkt na UW i wykładowca na 5 uniwersytetach w
+- Europie (Sorbonne Université, Università degli Studi
+- di Milano - Bicocca, Università degli Studi di Verona,
+- ALK, Instituto Politécnico de Lisboa)
+- Autorka publikacji z Philipem Kotlerem, książki oraz
+- artykułów naukowych na temat marketingu w
+- mediach społecznościowych i komunikacji
+- nieformalnej w środowisku cyfrowym
+- Recenzent międzynarodowych czasopism
+- naukowych “Computers in Human Behavior”,
+- “Journal of Research in Interactive Marketing” i
+- “Journal of Marketing Communications”
+
+## PDF page 002: Program zajęć
+- Znaczenie Internetu w procesie zakupowym nabywcy
+- Pojęcie i specyfika marketingu internetowego
+- Mieszanka marketingowa w Internecie
+- Specyfika promocji online
+- Formy promocji online:
+- • Strona internetowa
+- • Search Engine Marketing (SEO, Google Ads, Profil Firmy w Google)
+- • E-mail marketing
+- • Reklama online
+- • Social media marketing (pojęcie i typy mediów społecznościowych, użytkownicy mediów społecznościowych,
+- charakterystyka wybranych mediów społecznościowych, wykorzystanie mediów społecznościowych w marketingu,
+- reklama na platformach Facebook, Instagram i LinkedIn, trendy w rozwoju mediów społecznościowych)
+- • Mobile marketing
+- • Online partnerstwo
+- • Online Public Relations (influencer marketing i budowanie społeczności marki online)
+- Podejście omnichannel
+- Tworzenie strategii promocji online
+- Marketing automation
+- Sztuczna inteligencja w marketingu internetowym – zastosowanie i narzędzia
+- Pomiar efektywności
+- • Google Analytics i inne narzędzia do pomiaru efektywności
+- • Kluczowe wskaźniki efektywności
+- Zaliczenie zajęć
+- Konwersatorium = konwersacja na zajęciach
+- Aktywny udział w 6 spotkaniach (max. 30 pkt)
+- Test na platformie Kampus (max. 70 pkt). Warunkiem zaliczenia jest
+- pozytywny wynik testu (min. 36/70 pkt)
+- Ocena: 51-60 pkt - 3, 61-70 pkt - 3+, 71-80 pkt – 4, 81-90 pkt – 4+, 91-
+- 100 pkt - 5
+
+## PDF page 003: Literatura
+- Mazurek, G. (red.) (2018). E-marketing. Planowanie, narzędzia, praktyka.
+- Warszawa: Poltext.
+- Chaffey D. i Ellis –Chadwick F. (2022) Digital Marketing Strategy,
+- implementation and Practice, Pearson
+- Królewski, J. i Sala, P. (2016). E-marketing. Współczesne trendy. Pakiet
+- startowy. Warszawa: Wydawnictwo Naukowe PWN
+- Bianchi, A. (2021). Driving consumer engagement in social media:
+- influencing electronic word of mouth. New York, London: Routledge
+
+## PDF page 004: Korzystanie z Internetu w Polsce
+- Źródło: WeAreSocial (2025) Digital 2025 Poland https://datareportal.com/reports/digital-2025-poland 7
+- Gdzie konsumenci szukają marek?
+- Źródło: WeAreSocial (2025) Digital 2026 Poland https://datareportal.com/reports/digital-2026-poland 8
+
+## PDF page 005: Stary model procesu decyzyjnego
+- nabywcy
+- 4 etapy procesu: świadomość, poszukiwanie
+- informacji, ocena alternatyw, zakup
+- Głównym celem działań jest skłonienie nabywcy do
+- działania (dokonania zakupu).
+- Świadomość – reklama online, social media marketing,
+- online PR (influencer marketing)
+- Poszukiwanie informacji – search engine marketing,
+- strona www
+- Ocena alternatyw – online partnerstwo (porównywarki
+- cenowe), search engine marketing
+- Zakup – email marketing, strona www (sklep
+- internetowy), mobile marketing
+- Nowy model procesu decyzyjnego
+- nabywcy
+- 5 etapów procesu: świadomość, ATTENTION INTEREST
+- zainteresowanie, zakup, użytkowanie,
+- ambasadorstwo
+- Ujęcie całościowe. Głównym celem działań jest satysfakcja
+- klienta z zakupu, tak aby stał się ambasadorem marki.
+- ACTION
+- Świadomość – reklama online, social media marketing
+- Zainteresowanie – search engine marketing, strona www,
+- online partnerstwo (porównywarki cenowe)
+- Zakup – email marketing, strona www (sklep internetowy),
+- mobile marketing (np. App)
+- Użytkowanie – mobile marketing (np. App), e-mail marketing USAGE ADVOCACY
+- Ambasadorstwo – social media marketing (budowanie
+- społeczności marki)
+
+## PDF page 006: Marketing
+- „meeting needs
+- profitably”
+- Philip Kotler
+- Marketing author, consultant, and professor
+- Źródło: Kotler, P. and Keller, K. L. (2012) Marketing management. 14th ed. Upper Saddle River, NJ: Prentice Hall., p. 5. 11
+- „the aim of marketing
+- is to make selling
+- unnecessary”
+- Peter Drucker
+- Management consultant, educator, author
+- Źródło: WeAreSocial (2025) Digital 2025 Poland https://datareportal.com/reports/digital-2025-poland 12
+
+## PDF page 007: ” W marketingu nie chodzi o to,
+- żeby sprzedać produkty, które
+- firma chce tworzyć.
+- Chodzi o tworzenie produktów,
+- które ludzie chcą kupować.”
+- Source: 13
+- E-marketing
+- „to proces planowania, organizowania i realizacji
+- działań marketingowych w Internecie, których
+- celem jest zaspokojenie potrzeb klientów przy
+- równoczesnym osiąganiu celów organizacji”
+- Grzegorz Mazurek
+- professor nauk społecznych, rektor ALK, teoretyk i praktyk zarządzania i marketingu,
+- Źródło: Mazurek, G. (red.) (2018). E-marketing. Planowanie, narzędzia, praktyka. Warszawa: Poltext. 14
+
+## PDF page 008: E-marketing
+- CECHA MARKETING TRADYCYJNY MARKETING INTERNETOWY
+- Grupy docelowe wszyscy internauci
+- Kontakt z raczej jednostronny dwustronny, interaktywny
+- konsumentem
+- Wiedza o kliencie wąska szeroka
+- „to proces planowania,
+- Personalizacja ograniczona organizowania i masowa realizacji
+- działań marketingowych
+- Zaufanie klientów znaczne
+- w Internecie,ograniczone
+- których
+- Marka
+- celem jest zaspokojenie
+- rosnące znaczenie
+- potrzeb fundamentalne
+- klientów przy
+- znaczenie marki
+- Promocja dominuje strategia push dominuje strategia pull
+- Dystrybucja
+- równoczesnym osiąganiu celów
+- długie kanały
+- organizacji”
+- krótkie kanały, sprzedaż bezpośrednia
+- Dostęp do ograniczony i czasochłonny nieograniczony i szybki
+- informacji
+- Zasięg działania raczej ograniczony nieograniczony
+- Czas oddziaływania ograniczony nieograniczony
+- Organizacja sformalizowana, wolny przepływ informacji, spłaszczona struktura, szybki przepływ informacji,
+- marketingu mała elastyczność duża elastyczność
+- Kontrola czasochłonna, często pośrednia szybsza, bezpośrednia
+- marketingowa
+- Koszty wysokie niskie
+- Źródło: Frąckiewicz, E. (2006). Marketing internetowy. Warszawa: Wydawnictwo Naukowe PWN 15
+- Marketing mix w Internecie
+- • Wirtualizacja produktów fizycznych (np. klisze
+- do aparatu fotograficznego, kaseta VHS,
+- kaseta magnetofonowa, książka, telefon
+- stacjonarny)
+- • Dodatkowe usługi oferowane online
+- • Tworzony przez nabywców (prosumeryzm)
+- • Szerszy asortyment, łatwiej dostępny
+- • Niższe koszty poprzez
+- wykorzystanie
+- elektronicznych
+- kanałów • Spersonalizowana
+- •
+- •
+- •
+- Dezintermediacja
+- Szerszy rynek
+- Potencjał dla
+- 4P •
+- (np. bilety lotnicze)
+- Dynamiczna
+- produktów cyfrowych
+- • Minimalizacja stanów
+- magazynowych
+- Źródło: Opracowanie własne na podstawie M azurek, G . (red.) (2018). E-m arketing. Planowanie, narzędzia, praktyka. W arszawa: Poltext str. 33-36 17
+
+## PDF page 009: Rynek reklamowy na świecie
+- Źródło: WPP Media 19
+- Najczęściej odwiedzane strony internetowe w Polsce
+- Źródło: WeAreSocial (2025) Digital 2026 Poland https://datareportal.com/reports/digital-2026-poland 20
+
+## PDF page 010: Specyfika promocji online
+- Olbrzymi zasięg
+- Duża dostępność informacji o konsumentach i możliwość dotarcia do ściśle
+- określonej grupy docelowej
+- Brak ograniczenia do konkretnego miejsca i czasu
+- Łatwe i szybkie rozpowszechnianie informacji
+- Relatywnie niski koszt
+- Dwustronny, interaktywny kontakt z konsumentem
+- Mierzalność
+- Źródło: Opracowanie własne na podstawie: Frąckiewicz, E. (2006). Marketing internetowy. Warszawa: Wydawnictwo Naukowe PWN 21
+- Formy promocji online: Model PESO
+- EARNED SEM (SEO)
+- MEDIA Online PR
+- SEM (Paid Search) PAID SHARED Social media
+- Reklama online MEDIA MEDIA Online partnerstwo
+- OWNED
+- Strona internetowa MEDIA
+- E-mail marketing
+- Mobile marketing
+- (np. App)
+- Źródło: Bianchi, A. (2021). Driving consumer engagement in social media: Influencing electronic word of mouth. New York: Routledge 22
+
+## PDF page 011: Formy promocji online
+- Strona internetowa
+- Search Engine Marketing (SEM)
+- E-mail marketing
+- Reklama online
+- Social media marketing
+- Mobile marketing
+- Online partnerstwo
+- Online Public Relations
+- Formy promocji online vs. cele
+- Świadomościowy /
+- Sprzedażowy
+- wizerunkowy Dążenie do minimalizacji kosztów pozyskania klienta
+- Dążenie do maksymalizacji zasięgu w grupie docelowej
+- • Online PR • Social media • Reklama • Search engine • E-mail • Mobile • Online
+- marketing online marketing marketing marketing partnerstwo
+
+## PDF page 012: Formy promocji online
+- Strona internetowa
+- Strona internetowa
+- Dokument HTML udostępniony w Internecie
+- przez serwer www zawierający informacje o
+- organizacji i jej markach. Po stronie hosta
+- użytkownika, strona www jest otwierana i
+- wyświetlana za pomocą przeglądarki
+- internetowej.
+- Rodzaje:
+- Wg nadawcy – strona www organizacji, strona www
+- marki
+- Wg adresatów – klienci finalni, pośrednicy handlowi,
+- pracownicy, inwestorzy, media
+- Wg funkcji – informacyjna, wizerunkowa, sprzedażowa
+
+## PDF page 013: Strona internetowa – istotne elementy
+- Dostosowanie treści do potrzeb użytkowników
+- Optymalizacja pod urządzenia mobilne
+- Przejrzysty układ, łatwa i intuicyjna nawigacja
+- Ułatwienie bezpośredniej reakcji (kontaktu, zakupu)
+- Atrakcyjna prezentacja, spójna z komunikacją w innych mediach
+- Integracja z mediami społecznościowymi
+- Krótki czas ładowania
+- Formy promocji online
+- Strona internetowa
+- Search Engine Marketing (SEM)
+
+## PDF page 014: Search Engine Marketing
+- Pozycjonowanie stron www poprzez:
+- Dostarczanie odpowiedniej treści
+- (SEO)
+- Zachęcanie do wejścia na strony www
+- poprzez płatne działania marketingowe
+- (Paid Search / PPC / SEA)
+- Źródło: Bianchi, A. (2021). Driving consumer engagement in social media: Influencing electronic word of mouth. New York: Routledge 30
+- SEM – Co wpływa na pozycjonowanie?
+- Link building: gromadzenie linków na innych serwisach
+- prowadzących do naszej strony (robot „pająk”)
+- Trust rank: budowanie zaufania Google do strony poprzez
+- media społecznościowe
+- SEO: dostosowanie witryny, aby jak najbardziej ”podobała się”
+- robotom wyszukiwarek
+- Content: zasilanie serwisu treścią wartościową dla
+- użytkowników
+
+## PDF page 015: SEO – Punkty kontrolne
+- Czy strona posiada unikalne treści? (nie kopiujemy!)
+- Czy każdy produkt lub usługa ma własną indywidualną podstronę?
+- Czy serwis oferuje wartość dodaną?
+- Czy portal jest dostępny przez 99,9% czasu? (serwer)
+- Czy na serwerze, na którym jest witryna dozwolony jest dostęp dla robotów Google, Bing,
+- Yahoo oraz innych robotów wyszukiwarek?
+- Czy domena ma historię dłuższą niż trzy lata?
+- Czy w bazie WHOIS ujawnione są dane właściciela domeny?
+- Czy domena została zarejestrowana na dłużej niż rok?
+- Czy do serwisu dodawane są zdjęcia produktów ?
+- Czy serwis ma przyjazne adresy URL?
+- Czy każda podstrona posiada indywidualny znacznik title (tytuł strony)?
+- Czy każda podstrona posiada indywidualny znacznik description (opis)?
+- Czy opisy produktów bądź usług są przygotowane w sposób profesjonalny i
+- kompleksowy (duża ilość treści)?
+- Czy serwis posiada funkcjonalność generowania mapy witryny w postaci pliku XML?
+- Czy mapa witryty (sitemap.xml) zgłoszona jest do Google Search Console?
+- Czy Google Search Console nie zwraca żadnych błędów?
+- Czy z domeny wychodzą linki do powiązanych tematycznie innych stron z wysokim
+- autorytetem?
+- Czy ze wszystkich kont w mediach społecznościowych prowadzą linki do strony?
+- Czy narzędzie PageSpeed Insights pokazuje wartości powyżej 80?
+
+## PDF page 016: SEO – Punkty kontrolne
+- W przypadku serwisów produktowych czy sklepów internetowych zawierających
+- produkty w różnych odmianach mamy pewność, że nie pojawia się skopiowana treść?
+- Czy każde zdjęcie w portalu np. na karcie produktu, podstronie danego produktu czy
+- usługi posiada znacznik ALT?
+- Czy w witrynie jest możliwość dodawania komentarzy?
+- Czy w tekstach na podstronach stosowane są wyróżnienia (pogrubienie, podkreślenie)?
+- Czy w serwisie istnieje menu w postaci HTML (tekstowej)?
+- …..
+- Google Ads – Złota zasada dopasowania
+- Potrzeba
+- Reklama
+- użytkownika
+- Strona
+- internetowa
+
+## PDF page 017: Profil Firmy w Google - zalety
+- Profesjonalna, nowoczesna prezentacja przedsiębiorstwa:
+- pełne informacje, zdjęcia, nowości, opinie
+- Łatwiejszy kontakt z klientami: dane kontaktowe, czat (sms /
+- WhatsApp), rezerwacje
+- Ułatwienie dojazdu: trasa na Google Maps
+- Zachęta do zakupu: promocje sprzedaży
+- Search Engine Marketing - podsumowanie
+- ZALETY:
+- Olbrzymi zasięg
+- Targetowanie
+- Dopasowanie do potrzeb użytkownika (poszukiwanej informacji)
+- Wiarygodność (SEO)
+- Niski koszt i płatność za wyniki
+- WADY:
+- Długi czas oczekiwania na efekty (SEO)
+- Kompleksowość i złożona natura SEO
+- Wiarygodność (Paid Search)
+- Koszt dla kategorii w których jest duża konkurencja
+
+## PDF page 018: Formy promocji online
+- Strona internetowa
+- Search Engine Marketing (SEM)
+- E-mail marketing
+- E-mail marketing
+- Forma marketingu bezpośredniego
+- wykorzystująca pocztę elektroniczną jako
+- narzędzie komunikacji w celu wywołania
+- bezpośredniej reakcji (np. newsletter)
+- Źródło: Opracowanie własne na podstawie Mazurek, G. (red.) (2018). E-marketing. Planowanie, narzędzia, praktyka. Warszawa: Poltext. 40
+
+## PDF page 019: E-mail marketing
+
+## PDF page 020: E-mail marketing – pozyskiwanie adresów
+- Zakup listy adresów email
+- Samodzielne budowanie listy adresów email poprzez:
+- Formularz subskrypcji na własnej stronie www
+- Pop-up z fomularzem
+- Rejestracja w serwisie
+- Kampanie lead generation w mediach społecznościowych
+- Offline (np. w sklepie)
+- Źródło: Opracowanie własne na podstawie Mazurek, G. (red.) (2018). E-marketing. Planowanie, narzędzia, praktyka. Warszawa: Poltext. 43
+- E-mail marketing
+- ZALETY:
+- Targetowanie
+- Budowanie relacji
+- Działania niewidoczne dla konkurencji
+- WADY:
+- Negatywny stosunek użytkowników
+- Konieczność posiadania bazy adresowej i zgody adresata na
+- otrzymywanie informacji
+- Spam
+- Źródło: Opracowanie własne na podstawie Mazurek, G. (red.) (2018). E-marketing. Planowanie, narzędzia, praktyka. Warszawa: Poltext. 44
+
+## PDF page 021: Formy promocji online
+- Strona internetowa
+- Search Engine Marketing (SEM)
+- E-mail marketing
+- Reklama online
+- Reklama online
+- Płatna, bezosobowa forma
+- prezentowania i popierania marek oraz
+- organizacji przez zidentyfikowanego
+- sponsora wykorzystująca rozwiązania
+- graficzne, rich media lub wideo w sieci
+- internetowej.
+- Typy:
+- Reklama display (np. expand billboard,
+- tapeta)
+- Reklama video (np. banner in-stream:
+- pre-roll, mid-roll, post-roll, out-stream)
+- Ogłoszenia (classifieds & directories)
+- Źródło: Opracowanie G. Karasiewicz, Zasady marketingu 2018/19 47
+
+## PDF page 022: Reklama online – łączny czas oglądania (sek.)
+- Źródło: PBC (2017) Badanie zrealizowane z użyciem urządzenia eyetracker przez Kantar Millward Brown (N=200) i GFK Polonia (N=60) 48
+- Reklama online – kryteria targetowania
+- Technologiczne: wyświetlanie reklam osobom posiadającym
+- wybrany rodzaj przeglądarki, systemu operacyjnego, urządzenia
+- (np. mobile)
+- Demograficzne: wykorzystujące kwestionariusze wypełnione
+- przez użytkowników, pozwalające na wyświetlanie reklam
+- osobom ze względu na ich płeć, wiek, miejsce zamieszkania itd.
+- Behawioralne: opierające się na systemach monitorujących
+- zachowanie użytkowników w sieci i dostosowujące reklamę do
+- ich zainteresowań i sposobu użytkowania Internetu
+- Źródło: Kaznowski D. (2007). Nowy marketing w Internecie. Warszawa: Difin 49
+
+## PDF page 023: Reklama online – retargeting
+- Sposób targetowania reklamy, w
+- którym docieramy ponownie do osób,
+- które były już na naszej stronie www i
+- / lub wykonały określoną akcję, np.
+- UZYTKOWNIK WCHODZI NA UZYTKOWNIK KONTYNUUJE BANNERY REKLAMODAWCY
+- dodały produkty do koszyka, ale nie STRONE ALE NIE DOKONUJE NAWIGACJE W INTERNECIE Z WYSWIETLAJA SIE NA INNYCH
+- sfinalizowały transakcji. ZAKUPU ZAPISANYM PLIKIEM COOKIE STRONACH I ZACHECAJA DO ZAKUPU
+- Platforma, która realizuje retargeting
+- (np. DSP lub dedykowane narzędzie do
+- retargetingu) oznacza użytkowników
+- przy pomocy pliku cookie i jest w
+- stanie rozpoznać go kupując reklamę.
+- Zaawansowane narzędzia do
+- retargetingu umożliwiają personalizację
+- kreacji, czyli wyświetlenie
+- użytkownikowi konkretnej treści np.
+- oglądanego ostatnio produktu.
+- Odmiany: site/search/email/social
+- retargeting
+- Źródło: Opracowanie własne na podstawie https://programmatic.pl/slownik-rtb/ 50
+- Reklama online – modele rozliczeń za emisję
+- CEL
+- FLAT FEE – emisja reklamy w określonym czasie np. na stronie głównej
+- Świadomościowy / portalu na tydzień. Najmniej korzystny dla reklamodawcy (brak gwarancji
+- wizerunkowy wyświetlenia reklamy określonej liczbie użytkowników).
+- Dążenie do maksymalizacji zasięgu w
+- grupie docelowej
+- CPM (Cost per mille) – koszt za 1.000 odsłon. Wykorzystywany głównie w
+- kampaniach mających na celu budowanie świadomość i wizerunku marki.
+- Reklamodawca płaci za liczbę odsłon, ale nie wie ilu internautów zauważy
+- jego reklamę.
+- Sprzedażowy
+- Dążenie do minimalizacji kosztów
+- pozyskania klienta
+- Źródło: Opracowanie własne na podstawie: Kaznowski D. (2007). Nowy m arketing w internecie. W arszawa: Difin; M iotk, A. (2016) Nowy PR. Jak internet zm ienil public
+- relations. Lublin: Słowa i M yśli.; Bonek, T. i Sm aga, M . (2013). Biznes na Facebooku i nie tylko. W arszawa: Oficyna a W olters Kluwer business.
+
+## PDF page 024: Korzystanie z Ad Blockers
+- Źródło: WeAreSocial (2025) Digital 2025 https://wearesocial.com/wp-content/uploads/2025/02/GDR-2025-v2.pdf 52
+- Źródło: WeAreSocial (2025) Digital 2025 https://wearesocial.com/wp-content/uploads/2025/02/GDR-2025-v2.pdf 53
+
+## PDF page 025: Reklama online – modele rozliczeń za emisję
+- CEL
+- FLAT FEE – emisja reklamy w określonym czasie np. na stronie głównej
+- Świadomościowy / portalu na tydzień. Najmniej korzystny dla reklamodawcy (brak gwarancji
+- wizerunkowy wyświetlenia reklamy określonej liczbie użytkowników).
+- Dążenie do maksymalizacji zasięgu w
+- grupie docelowej
+- CPM (Cost per mille) – koszt za 1.000 odsłon. Wykorzystywany głównie w
+- kampaniach mających na celu budowanie świadomość i wizerunku marki.
+- Reklamodawca płaci za liczbę odsłon, ale nie wie ilu internautów zauważy
+- jego reklamę.
+- CPC (Cost per click) – koszt za jedno kliknięcie. Powszechny w
+- kampaniach SEM. Reklamodawca płaci tylko za kliknięcia w reklamę.
+- CPA (Cost per action) – model reklamy efektywnościowej.
+- Reklamodawca płaci tylko za określona akcję wykonaną przez
+- użytkownika (np. zapisanie się do newslettera, wzięcie udziału w
+- Sprzedażowy konkursie, polubienie fanpage’a). Odmiany: CPL (cost per lead) i CPS
+- Dążenie do minimalizacji kosztów
+- pozyskania klienta
+- (cost per sales).
+- Źródło: Opracowanie własne na podstawie: Kaznowski D. (2007). Nowy m arketing w internecie. W arszawa: Difin; M iotk, A. (2016) Nowy PR. Jak internet zm ienil public
+- relations. Lublin: Słowa i M yśli.; Bonek, T. i Sm aga, M . (2013). Biznes na Facebooku i nie tylko. W arszawa: Oficyna a W olters Kluwer business.
+- Reklama online - programmatic
+- Automatyzacja zakupu reklamy
+- Tradycyjne podejście polegające na
+- zakupie określonej ilości emisji
+- reklam na podstawie zamówienia
+- zostaje zastąpione technologiami,
+- które dokonują zakupu odsłona po
+- odsłonie, w czasie rzeczywistym
+- (model aukcyjny - RTB) na
+- podstawie ustalonej targetyzacji
+- użytkowników
+- Zastosowanie technologii pozwala
+- znacznie ograniczyć czas i zasoby
+- niezbędne do realizacji emisji
+- reklamy
+- Źródło: Bonek, T. i Smaga, M. (2013). Biznes na Facebooku i nie tylko. Warszawa: Oficyna a Wolters Kluwer business. 55
+
+## PDF page 026: Reklama online
+- ZALETY:
+- Olbrzymi zasięg
+- Targetowanie
+- WADY:
+- Duża ilość reklam – trudność przykucia uwagi użytkownika
+- Negatywne nastawienie użytkowników
+- Korzystanie z adblocków
+- Problemy z wyświetlaniem (w Polsce w 45% reklam online co najmniej
+- 50% reklamy nie jest widoczne przez co najmniej 1 sekundę)
+- Relatywnie wysoki koszt
+- Formy promocji online
+- Strona internetowa
+- Search Engine Marketing (SEM)
+- E-mail marketing
+- Social media marketing
+
+## PDF page 027: Media społecznościowe - udział użytkowników w populacji
+- Źródło: WeAreSocial (2025) Digital 2026 https://datareportal.com/reports/digital-2026-global-overview-report 59
+- Media społecznościowe – udział użytkowników wśród Internautów
+- wg. wieku
+- Źródło: CBOS Kom unikat z badan Nr 60/2025 Odsetki użytkowników Internetu zarejestrowanych w serwisach społecznościowych wśród osób w wieku 60
+
+## PDF page 028: Media społecznościowe - typy
+- WIKIS (np. Wikipedia, wikiHow)
+- BLOGI i MIKROBLOGI (np. X)
+- SPOŁECZNOŚCI TREŚCI (np. YouTube, Instagram, Pinterest, Snapchat)
+- SIECI SPOŁECZNOŚCIOWE (np. Facebook, NK, LinkedIn)
+- FORA DYSKUSYJNE (np. Quora, Reddit, Clubhouse, Moltbook)
+- STRONY Z RECENZJAMI (np. Tripadvisor, Yelp)
+- Media społecznościowe – liczba użytkowników w Polsce
+- wg. platform
+- 27,1 mln użytkowników: 50,8% kobiet, 49,2% mężczyzn
+- 25,7 mln użytkowników: 54,5% kobiet, 45,5% mężczyzn
+- 14 mln użytkowników: 57,5% kobiet, 42,5% mężczyzn
+- 12,4 mln użytkowników: 60,6% kobiet, 39,% mężczyzn
+- 9,5 mln użytkowników: 49,1% kobiet, 50,9% mężczyzn
+- Źródło: Napoleoncat (2026); WeAreSocial (2025) Digital 2026 Poland https://datareportal.com/reports/digital-2026-poland 63
+
+## PDF page 029: Media społecznościowe – kluczowe platformy
+- SOCIAL ENTERTAINMENT INSPIRATION SEARCH PROFESSIONAL
+- Rola NETWORKING & & & NETWORKING
+- & NEWS DISCOVERY ENGAGEMENT EDUCATION
+- Jak konsum enci z niej korzystają?
+- Aktualności od Zabawa, humor i Poszukiwanie Budowanie
+- Autopromocja i
+- znajomych, ucieczka od autoekspresja. informacji i nauka sieci
+- rodziny i rzeczywistości. Upamiętnianie (DIY, kontaktów
+- dotyczące Wyszukiwarka chwil. samokształcenie, zawodowych.
+- zainteresowań. Gen Z. Poszukiwanie treści Zdobywanie
+- Budowanie i Przestrzeń do inspiracji. eksperckie). nowych
+- podtrzymywanie wyrażania Rozrywka i relaks umiejętności.
+- więzi (grupy, kreatywności. (muzyka, filmy). Poszukiwanie
+- Messenger). pracy.
+- Źródło: opracowanie własne na podstawie Accenture (2020) Effective Social Media & Content Strategy [Powerpoint presentation] 64
+- Media społecznościowe jako źródło informacji o markach i
+- produktach
+- Source: WeAreSocial (2025) Digital 2026 https://datareportal.com/reports/digital-2026-global-overview-report 65
+
+## PDF page 030: Korzystanie z mediów społecznościowych wg. wielkości
+- przedsiębiorstwa
+- 90,0%
+- 79,9%
+- 80,0%
+- 70,0%
+- 59,9%
+- 60,0% 55,5%
+- 50,0% 47,0%
+- 42,8%
+- 40,0%
+- 30,4%
+- 30,0% 26,6%
+- 20,0% 16,8%
+- 10,0%
+- 10,0%
+- 0,0%
+- Small (10-49 employees) Medi um (50-249 employees) Large (250 and more
+- employees)
+- social networks blogs and microblogs content communi ties
+- Źródło: GUS (2023) Wykorzystanie technologii informacyjno-komunikacyjnych w jednostkach administracji publicznej, przedsiębiorstwach i gospodarstwach domowych w 2023 roku
+- LinkedIn
+- Engagement On-demand Credibility
+- Community Creating desire
+- Rola Aesthetics product building
+- building Edutainment information and
+- Advocacy Brilliant product Employer
+- Storytelling storytelling
+- storytelling branding
+- • Interakcja z • Storytelling • Zachęcanie • Treści • Ważne
+- Jak m aki z niej korzystają?
+- użytkownikami produktu – użytkowników informacyjne ogłoszenia
+- (np. grupy) autentyczny i do tworzenia i edukacyjne korporacyjne
+- • Influencerzy zgodny z UGC content • Artykuły
+- • Programy trendami • Influencerzy i • Storytelling ekspertów
+- celebryci
+- Ambasadorskie • Treści marki i • Ogłoszenia o
+- • Programy
+- • Interesujące edukacyjne ambasadorskie produktu pracy
+- treści • Influencer • Rozrywka • Influencerzy • Employee
+- • E-commerce marketing • Relacje (Youtuberzy) Advocacy
+
+## PDF page 031: LinkedIn
+- LinkedIn jest drugim najczęściej cytowanym
+- źródłem przez LLM-my.
+- W styczniu 2026 średni udział odpowiedzi w Chat
+- GPT Search, Perplexity, Google AI mode
+- cytujących publikacje na LinkedIn wyniósł 11%. Na
+- drugim miejscu znalazł się YouTube z udziałem
+- niemal 9%. Budowanie świadomości marki na
+- LinkedIn nigdy nie było ważniejsze.
+- Źródło: Semrush (2026) 68
+- Podstawowa cecha skutecznych
+- treści
+- "Zgodnie z istotą marketingu, musimy
+- zaspokoić potrzeby użytkowników, dać im
+- powód, by zwracali uwagę i słuchali"
+- Anna Bianchi
+- Marketing professor, entrepreneur, author
+- Fonte: Bianchi, A. (2021). Driving Consumer Engagement in Social Media: Influencing Electronic Word of Mouth. New York: Routledge 69
+
+## PDF page 032: Dlaczego korzystasz z mediów społecznościowych?
+- INFORMACJA AUTOPROMOCJA
+- - obserwacja znajomych, I - autoekspresja
+- interesujących tematów - budowanie wizerunku
+- - przed dokonaniem zakupu
+- - poszukiwanie inspiracji
+- ROZRYWKA INTERAKCJA
+- - relaks - nawiązywanie i
+- - wypełnienie czasu podtrzymywanie kontaktów
+- - uwolnienie emocji - budowanie poczucia
+- przynależności
+- - poszukiwanie emocjonalnego
+- wsparcia
+- Źródło: Bianchi, A. (2021). Driving consumer engagement in social media: Influencing electronic word of mouth. New York: Routledge 70
+- Treści vs. potrzeby użytkowników
+- Informacje poszukiwane
+- INFORMACJA przez użytkowników
+- INFORMATION
+- oryginalny
+- ekskluzywny
+- AUTOPROMOCJA pozytywny
+- zabawny budzący grozę, strach
+- zaskakujący inspirujący
+- ROZRYWKA ekscytujący opowiadający historię
+- rozczulający
+- temat, który każdy zna
+- INTERAKCJA codzienne czynności
+- pytanie
+
+## PDF page 033: „Nie rób reklamy.
+- Twórz emocje.”
+- Anna Bianchi
+- Marketing professor, entrepreneur, author
+- Typy treści
+- RACJONALNE EMOCJONALNE INTERAKCYJNE
+- • Charakterystyka • Inspiracja (zmysły, • Konkursy
+- produktu (cechy, lifestyle) • Pytania
+- działanie, gama,
+- • Celebyci • Okazje
+- nagrody, tutoriale)
+- • Eventy • Transmisje na
+- • Artykuły z innych
+- platform • Brand (wartości, żywo
+- miejsca,
+- • Opinie
+- dziedzictwo, CSR)
+- • Oferty specjalne
+- (prezenty, rabaty)
+- INFORMACJA AUTOPROMOCJA INTERAKCJA
+- ROZRYWKA ROZRYWKA
+
+## PDF page 034: Typ treści vs. zaangażowanie użytkowników
+- Źródło : Bianchi, A. (2019). The influence of marketing communication in social media on electronic word of mouth. N = 1.040 74
+- Źródło : Bianchi, A. (2019). The influence of marketing communication in social media on electronic word of mouth. N = 1.040 75
+
+## PDF page 035: Rodzaje treści vs. zaangażowanie użytkowników
+- Źródło: Bianchi, A. (2019). The influence of marketing communication in social media on electronic word of mouth. N = 1.040 76
+- Rodzaje treści publikowane przez marki :(
+- Source: Bianchi, A. (2019). The influence of marketing communication in social media on electronic word of mouth. N = 1.040 77
+
+## PDF page 036: „Nie sprzedawaj.
+- Pomagaj.”
+- Anna Bianchi
+- Marketing professor, entrepreneur, author
+- Social media
+- marketing trends
+- 2026
+
+## PDF page 037: 1. BRAND ADVOCACY
+- KOC marketing, Brand Advocates
+- Brand advocacy
+- 85% millenialsów ufa rekomendacjom osób, które znają (Nielsen, 2015)
+- 71% klientów jest bardziej skłonnych kupić markę polecaną przez
+- przyjaciela lub członka rodziny (Forrester, 2020)
+- Programy ambasadorskie mogą generować nawet 3-krotnie większe
+- przychody niż tradycyjne kanały marketingowe
+- Brand advocacy może zwiększyć przychody o 18-25% (Forrester)
+- Każdy dolar zainwestowany w brand advocacy przynosi średni zwrot
+- na poziomie 6 dolarów (Forrester)
+- W 2022 roku tylko 39,3% firm miało programy advocacy. W 2023 roku
+- liczba ta wzrosła do 52,2% i do 62,2% w 2024 roku.
+- Source: Nielsen (2015) Global Trust in Advertising. https://fastercapital.com/articles/The-Impact-of-Customer-Advocacy-on-Business-Growth-and-ROI.html?utm_source=chatgpt.com ; Customer Marketing Alliance (2024) State of
+- Customer Marketing (2024) 81
+
+## PDF page 038: 2. SOCIAL SEARCH
+- e-commerce features: shops, tags, live shopping
+- Social search
+- Source: Nielsen (2015) Global Trust in Advertising. https://fastercapital.com/articles/The-Impact-of-Customer-Advocacy-on-Business-Growth-and-ROI.html?utm_source=chatgpt.com ; Customer Marketing Alliance (2024) State of
+- Customer Marketing (2024) 83
+
+## PDF page 039: Shop/Book now on Facebook
+- Source: https://www.facebook.com/ospedalesanraffaele 84
+- 3. ARTIFICIAL INTELLIGENCE
+- AI generated content and virtual influencers
+
+## PDF page 040: Wykorzystanie AI w marketingu
+- POMYSŁY NA TREŚCI I TWORZENIE TEKSTU (np. Chat GPT)
+- TWORZENIE OBRAZÓW (np. Chat GPT, Midjourney, DALL-E,
+- Leonardo.Ai, KlingAI, Ideogram, Canva, Font)
+- TWORZENIE WIDEO (np. Synthesia, HeyGen, Leonardo.Ai, KlingAI,
+- Runway, Canva, TikTok, Typeface)
+- EFEKTY ORAZ FILTRY OBRAZÓW I WIDEO (np. FaceApp, Lensa AI
+- Pika.art)
+- TWORZENIE MUZYKI I LEKTOR (np. Suno, Eleven Labs)
+- EDYCJA I WSTAWIANIE TEKSTÓW (np. Videoleap, CapCut, VN, InShot,
+- Captions)
+- Social media marketing
+- KOMUNIKACJA MARKETINGOWA (pozytywny wpływ komunikacji w
+- mediach społecznościowych na świadomość marki, wizerunek,
+- sprzedaż)
+- ZARZĄDZANIA RELACJAMI Z KLIENTEM (CRM) (poznanie klienta i jego
+- potrzeb, kontakty, transakcje - odnotowywane w bazach danych)
+- BADANIA MARKETINGOWE
+- ROZWÓJ PRODUKTU (nabywca współtwórcą produktu)
+- DYSTRYBUCJA (social commerce)
+- Źródło: Godey, B., Manthiou, A., Pederzoli, D., Rokka, J., Aiello, G., Donvito, R., & Singh, R. (2016). Social media marketing efforts of luxury brands: Influence on brand equity and consumer behavior. Journal of Business Research, 69(12),
+- 5833–5841. Kumar, A., Bezawada, R., Rishika, R., Janakiraman, R., & Kannan, P. K. (2016). From social to sale: The effects of firm-generated content in social media on customer behavior. Journal of Marketing, 80(1), 7–25. 87
+
+## PDF page 041: Social media marketing
+- ZALETY:
+- Olbrzymi zasięg
+- Targetowanie
+- Łatwość publikacji
+- Łatwość pomiaru wyników
+- Interaktywność
+- Budowanie więzi (stały kontakt)
+- Użytkownicy stają się ambasadorami marki (wiarygodność)
+- WADY:
+- Niski stopień kontroli
+- Wymagają stałego zaangażowania przedsiębiorstwa
+- Ograniczony zasięg postów niesponsorowanych
+- Formy promocji online
+- Strona internetowa
+- Search Engine Marketing (SEM)
+- E-mail marketing
+- Reklama online
+- Mobile marketing
+
+## PDF page 042: Mobile marketing
+- Wszelkie działania umożliwiające komunikację w obie strony, prowadzone przez telefon
+- komórkowy (np. aplikacje mobilne, sms, mms)
+- ZALETY:
+- Geolokalizacja (GPS, beacony, WiFi)
+- Budowanie więzi (stały kontakt - App)
+- Działania niewidoczne dla konkurencji
+- WADY:
+- Konieczność posiadania bazy adresowej
+- Negatywny stosunek użytkowników
+- Formy promocji online
+- Strona internetowa
+- Search Engine Marketing (SEM)
+- E-mail marketing
+- Reklama online
+- Social media marketing
+- Online partnerstwo
+
+## PDF page 043: Online partnerstwo
+- Długookresowa współpraca z podmiotami
+- (wydawcami, sklepami internetowymi)
+- ukierunkowana wspieranie komunikacji i
+- sprzedaż produktów w Internecie (marketing
+- afiliacyjny, sponsoring, co-branding).
+- ZALETY:
+- Opłata za rezultaty
+- WADY:
+- Nieprzewidywalność wyników
+- Ograniczona kontrola
+- Wysoki koszt
+- Formy promocji online
+- Strona internetowa
+- Search Engine Marketing (SEM)
+- E-mail marketing
+- Reklama online
+- Social media marketing
+- Mobile marketing
+- Online Public Relations
+
+## PDF page 044: Online PR
+- Świadome, planowane i ciągłe wysiłki mające na celu ustanowienie i utrzymanie
+- wzajemnego zrozumienia między daną organizacją a jej otoczeniem oraz
+- pozytywnego obrazu organizacji w otoczeniu realizowane poprzez Internet. Np.
+- Artykuły sponsorowane
+- Treści w tekstach zamieszczanych na stronach internetowych (wydawców –
+- portale/wortale)
+- Treści w mediach społecznościowych (pracownicy / niezależne osoby)
+- Influencer czyli kto?
+- „Internet stworzył przestrzeń w
+- której każdy może stać się
+- liderem opinii.”
+- Źródło: Kotarbiński J. (2025) Influencer marketing: czyli ekonomia twórców XXI wieku. Wydawnictwo Naukowe PWN 96
+
+## PDF page 045: Definicja influencera
+- „osoba mająca wpływ na swoją społeczność
+- (niezależnie od jej wielkości) poprzez treści
+- publikowane na swoich profilach social media
+- lub w cyfrowych platformach dystrybucji
+- treści”
+- Źródło: IAB Polska (2021) Przewodnik po influencer marketingu https://www.iab.org.pl/wp-content/uploads/2021/10/INFLUENCER-MARKETING_poradnik-IAB-Polska-2021.pdf
+- Influencer marketing vs. społeczność marki
+- PEWNI LUDZIE MAJĄ
+- WIĘKSZY WPŁYW NIŻ INNI
+- „Świat jest mały” (6 - 19 - 3,57 stopni
+- oddalenia), do każdego można łatwo dotrzeć
+- "zarażając" niewielką grupę ludzi. 1%
+- użytkowników kreuje 90% treści.
+- Opiera się na poszukiwaniu wpływowych oraz
+- popularnych osób w danej branży i
+- współpracy z tymi osobami przy promocji
+- produktu lub marki, przy jednoczesnym
+- wykorzystaniu pewnego rodzaju społeczności
+- tworzącej się wokół danego twórcy.
+- Źródło: Milgram, S. (1967). The Small-World Problem. Psychology Today, 1(1), 61–67; Steyer, A., Garcia-Bardidia, R., & Quester, P. (2006). Online Discussion Groups as Social Networks. Journal of Interactive Advertising, 6(2), 6–52 ; Bhagat, S., Burke, M., Diuk, C., Filiz, I. O., & Edunov, S. (2016). Three and a half degrees
+- of separation. https://research.fb.com/three-and-a-half-degrees-of-separation/. ; Nielsen, J. (2006). The 90-9-1 Rule for Participation Inequality in Social Media and Online Communities. https://www.nngroup.com/articles/participation-inequality/ 98
+
+## PDF page 046: Influencer marketing vs. społeczność marki
+- NIE MA LUDZI O
+- SZCZEGÓLNYM ZNACZENIU
+- Trendy są napędzane przez krytyczną masę
+- ludzi łatwo ulegających wpływowi, którzy
+- „zarażają” innych ludzi łatwo ulegających
+- wpływowi.
+- Rodzina i znajomi są najważniejszymi
+- liderami opinii.
+- Źródło: Smith, T., Coyle, J. R., Lightfoot, E., & Scott, A. (2007). Reconsidering models of influence: The relationship between consumer social networks and word-of-mouth effectiveness. Journal of Advertising Research, 47(4), 387–397 ; Watts, D. J., & Dodds, P. S.
+- (2007). Influentials, Networks, and Public Opinion Formation. Journal of Consumer Research, 34(4), 441–458 ; Sorokin, J. (2013). Rekomendacje na bazie product seeding. Handel Wewnętrzny, 2(343), 34–44 99
+- Typy influencerów
+- Źródło: Influencer marketing – zbiór dobrych praktyk https://influencermarketing.org.pl 100
+
+## PDF page 047: Media społecznościowe we współpracy z influencerami
+- Źródło: Influencer Marketing Hub l (2025) Influencer marketing benchmark report 2025 101
+- Typy influencerów
+- 1M+ MEGA
+- 250K-1M MACRO
+- 100K-250K MEDIUM
+- 10K-100K MICRO
+- 1K-10K NANO
+
+## PDF page 048: Definicja influencer marketingu
+- „forma promocji, w której marki współpracują z
+- osobami zdolnymi do wpływania na percepcję i
+- decyzje swoich obserwatorów w mediach
+- społecznościowych”
+- Źródło: Brown, D. & Hayes, N. (2008) Influencer Marketing: Who Really Influences Your Customers? Oxford: Butterworth-Heinemann 103
+- Udział użytkowników obserwujących influencerów wśród użytkowników
+- mediów społecznościowych w poszczególnych krajach
+- Źródło: WeAreSocial (2025) Digital 2025 https://wearesocial.com/wp-content/uploads/2025/02/GDR-2025-v2.pdf 104
+
+## PDF page 049: Gdzie wpływ
+- influencerów na
+- decyzje zakupowe
+- jest największy?
+- 47% konsumentów w
+- Brazylii dokonało zakupu
+- produktów, ponieważ były
+- reklamowane przez
+- influencerów.
+- Źródło: Statista (2025) https://www.statista.com /chart/24933/share-of-respondents-saying-they-purchased-som ething-because-of-influencers/? 105
+- Udział użytkowników obserwujących influencerów wśród
+- użytkowników mediów społecznościowych
+- Źródło: WeAreSocial (2025) Digital 2025 https://wearesocial.com/wp-content/uploads/2025/02/GDR-2025-v2.pdf 106
+
+## PDF page 050: Kryteria wyboru influencerów
+- Dopasowanie do grupy docelowej
+- Wiarygodność w odniesieniu do danego tematu
+- Dopasowanie do wartości, stylu komunikacji i
+- estetyki marki
+- Liczba obserwujących i poziom zaangażowania
+- Źródło: Aspire (2025) The State of Influencer Marketing 2025 107
+- Typy influencerów a wskaźnik zaangażowania na
+- Instagramie
+- Source: Hypeauditor (2025) State of Influencer Marketing 2025: Trends and Performance Metrics 108
+
+## PDF page 051: Typy influencerów a cele marketingowe
+- Kryteria wyboru influencerów
+- Dopasowanie do grupy docelowej
+- Wiarygodność w odniesieniu do danego tematu
+- Dopasowanie do wartości, stylu komunikacji i estetyki marki
+- Liczba obserwujących i poziom zaangażowania
+- Jakość treści i kreatywność
+- Wcześniejsze współprace z markami i wyłączność
+- Możliwość współpracy (responsywność, oczekiwania finansowe, warunki
+- współpracy)
+- Autentyczność obserwujących i zaangażowania
+
+## PDF page 052: Influencerzy fauszujący liczbę obserwujących
+- Source: Hypeauditor (2025) State of Influencer Marketing 2025: Trends and Performance Metrics 111
+- Tylko 24% użytkowników mediów społecznościowych obserwuje influencerów, a 70%
+- deklaruje, że decyzje zakupowe podejmuje na podstawie rekomendacji członków
+- rodziny czy przyjaciół z sieci”
+- Źródło: WeAreSocial (2025) Digital 2025 https://wearesocial.com/wp-content/uploads/2025/02/GDR-2025-v2.pdf https://www.prnewsonline.com/nano-influencers
+
+## PDF page 053: Zaufanie do reklamy
+- Badanie przeprowadzone w Polsce w 2025 roku
+- pokazuje, że:
+- • 62% konsumentów najbardziej ufa znajomym
+- • 20% rodzinie,
+- • 7% nieznajomym,
+- • a tylko 2% influencerom
+- Żródło: Nielsen (2015) Global Trust in Advertising. Percent of respondents who completely or somewhat trust advertising format.; Bianchi, A. (2025) From Reviews to Conversions: What Drives and
+- Prevents Users from Sharing eWOM on Social Media, Marketing i Rynek, 10/2025, 23-35 113
+- „Nie ma influencerów,
+- wszyscy jesteśmy
+- influencerami”
+- Anna Bianchi
+- Marketing professor, entrepreneur, author
+
+## PDF page 054: Sposoby budowania społeczności online
+- Programy marketingu szeptanego:
+- • Programy wysyłkowe (seeding programs, wysyłka produktu i marketing wirusowy);
+- Żródło: Haenlein, M., & Libai, B. (2017). Seeding, referral, and recommendation. California Management Review, 59(2), 68–91. 115
+
+## PDF page 055: Sposoby budowania społeczności online
+- Programy marketingu szeptanego:
+- • Programy wysyłkowe (seeding programs, wysyłka produktu i marketing wirusowy);
+- • Programy referencyjne (refferal programs; nagrody za polecenia, referencje biznesowe
+- i marketing afiliacyjny);
+- • Programy rekomendacji (recommendation programs; na stronach z recenzjami i w
+- sieciach społecznościowych konkretnych osób)
+- Programy ambasadorskie (brand ambasador / advocacy programs)
+- Źródło: Bianchi, A. (2025) Bringing m arketing com m unications back to its roots: innovation through word of m outh. M arketing i Rynek, 2025(7), 28-35 117
+- Brand advocacy
+- 85% millenialsów ufa rekomendacjom osób, które znają (Nielsen, 2015)
+- 71% klientów jest bardziej skłonnych kupić markę polecaną przez
+- przyjaciela lub członka rodziny (Forrester, 2020)
+- Programy ambasadorskie mogą generować nawet 3-krotnie większe
+- przychody niż tradycyjne kanały marketingowe
+- Brand advocacy może zwiększyć przychody o 18-25% (Forrester)
+- Każdy dolar zainwestowany w brand advocacy przynosi średni zwrot
+- na poziomie 6 dolarów (Forrester)
+- W 2022 roku tylko 39,3% firm miało programy advocacy. W 2023 roku
+- liczba ta wzrosła do 52,2% i do 62,2% w 2024 roku.
+- Source: Nielsen (2015) Global Trust in Advertising. https://fastercapital.com/articles/The-Impact-of-Customer-Advocacy-on-Business-Growth-and-ROI.html?utm_source=chatgpt.com ; Customer Marketing Alliance (2024) State of
+- Customer Marketing (2024) 118
+
+## PDF page 056: Online PR
+- ZALETY:
+- Wiarygodność
+- Pozytywny wpływ na SEO
+- Niski koszt / Brak kosztów
+- WADY:
+- Ograniczona kontrola
+
+## PDF page 057: Udział cyfrowych formatów reklamowych w Polsce
+- Źródło: IAB (2025) https://raportstrategiczny.iab.org.pl/wydatki-na-reklame-online/ 121
+- Multichannel vs. omnichannel
+- Źródło: Juaneda-Ayensa, E., Mosquera, A., & Murillo, Y. S. (2016). Omnichannel customer behavior: Key drivers of technology acceptance and use and their effects on purchase intention. Frontiers in Psychology, 7(JUL), 1–11. 122
+
+## PDF page 058: Pomiar skuteczności działań: Uwaga
+- Kluczowe wskaźniki efektywności (KPI):
+- Zasięg (ilość wyświetleń i unikalnych
+- ATTENTION INTEREST
+- użytkowników, którzy zobaczyli treść)
+- Zapamiętywanie treści
+- Reputacja i wizerunek marki
+- AVE (ekwiwalent reklamowy)
+- ACTION
+- USAGE ADVOCACY
+- Pomiar skuteczności działań: Zainteresowanie
+- Kluczowe wskaźniki efektywności (KPI):
+- ATTENTION INTEREST
+- Czas wyświetlania wideo
+- Liczba reakcji
+- Liczba kliknięć
+- Liczba komentarzy
+- ACTION
+- Wydźwięk komentarzy
+- Liczba zapisów
+- Koszt jednej interakcji (CPI)
+- Click-Trough Rate (CTR) USAGE ADVOCACY
+- Cost per Click (CPC)
+- Liczba obserwujących
+
+## PDF page 059: Pomiar skuteczności działań: Działanie
+- Kluczowe wskaźniki efektywności (KPI):
+- ATTENTION INTEREST
+- Liczba transakcji
+- Liczba leadów (np. zapisów do
+- newslettera, uzupełnionych
+- formularzy z danymi
+- kontaktowymi) ACTION
+- Cost per Sales (CPS)
+- Return on As Spend (ROAS)
+- USAGE ADVOCACY
+- Pomiar skuteczności działań: Użytkowanie
+- Key performance indicators (KPIs)
+- ATTENTION INTEREST
+- Net Promoter Score (NPS)
+- Complaint rate via social channels
+- ACTION
+- USAGE ADVOCACY
+- Source: own elaboration based on https://www.pedowitzgroup.com/resources/customer-journey-map and consultancy practice 126
+
+## PDF page 060: Pomiar skuteczności działań: Advocacy
+- Kluczowe wskaźniki efektywności (KPI):
+- ATTENTION INTEREST
+- Liczba udostępnień
+- Liczba opinii i ich wydźwięk
+- Liczba ocen i ich wartość
+- Liczba treści tworzonych przez ACTION
+- użytkowników (UGC)
+- Advocacy rate (= liczba
+- użytkowników, którzy udostępnili wpis
+- ÷ liczba użytkowników, którzy post ADVOCACY
+- USAGE
+- zobaczyli)
+- Konwersje z poleceń
+- Dziękuję
+- abianchi@wz.uw.edu.pl
+- Dyżur: piątek 18:15 – 19:15 Zoom

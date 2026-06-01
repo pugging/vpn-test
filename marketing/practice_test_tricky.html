@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marketing internetowy — test podchwytliwy</title>
+  <style>
+body{margin:0;background:#f6f7f9;color:#102529;font-family:Arial,sans-serif;font-size:18px}
+.page{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;padding:28px 40px}
+.info{border:1px solid #c7d0d9;border-radius:3px;background:#fff;padding:18px 16px;align-self:start;position:sticky;top:18px}
+.info h3{margin:0 0 18px;font-size:22px}.state,.grade{margin:14px 0}.questionflag{color:#2d7437;margin-top:20px}
+.intro{background:#fff;border:1px solid #c7d0d9;border-radius:8px;margin:24px 40px 0;padding:18px 24px}
+.intro h1{margin:0 0 8px;font-size:24px}.intro p{margin:6px 0;font-size:16px;color:#3a4a52}
+.que{margin-bottom:28px}.formulation{background:#e6f5f7;border-radius:10px;padding:24px 32px}
+.qtext{font-size:22px;line-height:1.25;margin-bottom:24px}.answer{display:grid;gap:14px;max-width:980px}
+.r0,.r1{display:grid;grid-template-columns:22px 34px minmax(0,1fr);align-items:start;gap:14px;min-height:30px}
+input[type=checkbox]{width:18px;height:18px;margin-top:3px}.answernumber{font-weight:700}label{line-height:1.35}
+.feedback{display:none;margin-top:18px;border-radius:8px;padding:16px 20px;background:#fff1d9;color:#98651d;font-size:18px}
+.feedback.visible{display:block}.correct .formulation{background:#e9f8ef}.incorrect .formulation{background:#faeeee}
+.submitbtns{display:flex;align-items:center;gap:12px;padding:0 40px 44px 292px}
+.submitbtns input{border:0;border-radius:4px;background:#0f6cbf;color:white;padding:12px 18px;font-size:16px;cursor:pointer}
+.submitbtns input[name=next]{background:#315f75}#summary{font-weight:700;margin-left:8px;font-size:20px}
+  </style>
+</head>
+<body>
+  <div class="intro">
+    <h1>Marketing internetowy — test podchwytliwy 🪤</h1>
+    <p>20 pytań wielokrotnego wyboru. Małe, precyzyjne i podchwytliwe — uważaj na bliskie liczby i zamienione nazwiska.</p>
+    <p><b>Punktacja:</b> 1 pkt za pytanie tylko gdy zaznaczysz <b>dokładnie</b> wszystkie poprawne odpowiedzi i żadnej błędnej. Niektóre pytania mają jedną poprawną odpowiedź, inne kilka.</p>
+  </div>
+  <form id="quiz-form" class="questionflagsaveform" autocomplete="off">
+    <div id="question-local-1" class="que multichoice deferredfeedback" data-correct="q1_answer0">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">1</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 1: „Meeting needs profitably” — czyje to ujęcie marketingu?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q1_answer0" id="q1_answer0"><span class="answernumber">a.</span><label for="q1_answer0">Philip Kotler</label></div><div class="r1"><input type="checkbox" name="q1_answer1" id="q1_answer1"><span class="answernumber">b.</span><label for="q1_answer1">Peter Drucker</label></div><div class="r0"><input type="checkbox" name="q1_answer2" id="q1_answer2"><span class="answernumber">c.</span><label for="q1_answer2">Grzegorz Mazurek</label></div><div class="r1"><input type="checkbox" name="q1_answer3" id="q1_answer3"><span class="answernumber">d.</span><label for="q1_answer3">Theodore Levitt</label></div><div class="r0"><input type="checkbox" name="q1_answer4" id="q1_answer4"><span class="answernumber">e.</span><label for="q1_answer4">Seth Godin</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: Philip Kotler</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-2" class="que multichoice deferredfeedback" data-correct="q2_answer0">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">2</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 2: „Celem marketingu jest sprawienie, by sprzedawanie stało się zbędne” — kto?</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q2_answer0" id="q2_answer0"><span class="answernumber">a.</span><label for="q2_answer0">Peter Drucker</label></div><div class="r1"><input type="checkbox" name="q2_answer1" id="q2_answer1"><span class="answernumber">b.</span><label for="q2_answer1">Philip Kotler</label></div><div class="r0"><input type="checkbox" name="q2_answer2" id="q2_answer2"><span class="answernumber">c.</span><label for="q2_answer2">Grzegorz Mazurek</label></div><div class="r1"><input type="checkbox" name="q2_answer3" id="q2_answer3"><span class="answernumber">d.</span><label for="q2_answer3">David Ogilvy</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: Peter Drucker</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-3" class="que multichoice deferredfeedback" data-correct="q3_answer0">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">3</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 3: Definicja e-marketingu („proces planowania… działań marketingowych w Internecie…”) pochodzi od:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q3_answer0" id="q3_answer0"><span class="answernumber">a.</span><label for="q3_answer0">Grzegorz Mazurek</label></div><div class="r1"><input type="checkbox" name="q3_answer1" id="q3_answer1"><span class="answernumber">b.</span><label for="q3_answer1">Philip Kotler</label></div><div class="r0"><input type="checkbox" name="q3_answer2" id="q3_answer2"><span class="answernumber">c.</span><label for="q3_answer2">Ewa Frąckiewicz</label></div><div class="r1"><input type="checkbox" name="q3_answer3" id="q3_answer3"><span class="answernumber">d.</span><label for="q3_answer3">Dariusz Kaznowski</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: Grzegorz Mazurek</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-4" class="que multichoice deferredfeedback" data-correct="q4_answer0,q4_answer1">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">4</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 4: Reklama online – łączny czas oglądania (PBC 2017). Zaznacz prawidłowe wartości:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q4_answer0" id="q4_answer0"><span class="answernumber">a.</span><label for="q4_answer0">kontent internetowy: 0,90 s</label></div><div class="r1"><input type="checkbox" name="q4_answer1" id="q4_answer1"><span class="answernumber">b.</span><label for="q4_answer1">kontent prasowy: 1,17 s</label></div><div class="r0"><input type="checkbox" name="q4_answer2" id="q4_answer2"><span class="answernumber">c.</span><label for="q4_answer2">kontent internetowy: 1,17 s</label></div><div class="r1"><input type="checkbox" name="q4_answer3" id="q4_answer3"><span class="answernumber">d.</span><label for="q4_answer3">kontent prasowy: 0,90 s</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: kontent internetowy: 0,90 s, kontent prasowy: 1,17 s</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-5" class="que multichoice deferredfeedback" data-correct="q5_answer0">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">5</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 5: Udział cyfrowych formatów reklamowych w Polsce (IAB) — największy udział ma:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q5_answer0" id="q5_answer0"><span class="answernumber">a.</span><label for="q5_answer0">SEM — 29,2%</label></div><div class="r1"><input type="checkbox" name="q5_answer1" id="q5_answer1"><span class="answernumber">b.</span><label for="q5_answer1">Display — 25,5%</label></div><div class="r0"><input type="checkbox" name="q5_answer2" id="q5_answer2"><span class="answernumber">c.</span><label for="q5_answer2">Ogłoszenia — 20,3%</label></div><div class="r1"><input type="checkbox" name="q5_answer3" id="q5_answer3"><span class="answernumber">d.</span><label for="q5_answer3">Wideo — 19,2%</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: SEM — 29,2%</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-6" class="que multichoice deferredfeedback" data-correct="q6_answer0,q6_answer1">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">6</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 6: Media społecznościowe w Polsce (DataReportal). Zaznacz prawdziwe:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q6_answer0" id="q6_answer0"><span class="answernumber">a.</span><label for="q6_answer0">27,1 mln użytkowników</label></div><div class="r1"><input type="checkbox" name="q6_answer1" id="q6_answer1"><span class="answernumber">b.</span><label for="q6_answer1">71,3% populacji</label></div><div class="r0"><input type="checkbox" name="q6_answer2" id="q6_answer2"><span class="answernumber">c.</span><label for="q6_answer2">17,1 mln użytkowników</label></div><div class="r1"><input type="checkbox" name="q6_answer3" id="q6_answer3"><span class="answernumber">d.</span><label for="q6_answer3">61,3% populacji</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: 27,1 mln użytkowników, 71,3% populacji</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-7" class="que multichoice deferredfeedback" data-correct="q7_answer0">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">7</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 7: Zaliczenie — minimalny wynik testu wymagany do zaliczenia:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q7_answer0" id="q7_answer0"><span class="answernumber">a.</span><label for="q7_answer0">36/70 pkt</label></div><div class="r1"><input type="checkbox" name="q7_answer1" id="q7_answer1"><span class="answernumber">b.</span><label for="q7_answer1">35/70 pkt</label></div><div class="r0"><input type="checkbox" name="q7_answer2" id="q7_answer2"><span class="answernumber">c.</span><label for="q7_answer2">51/70 pkt</label></div><div class="r1"><input type="checkbox" name="q7_answer3" id="q7_answer3"><span class="answernumber">d.</span><label for="q7_answer3">30/70 pkt</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: 36/70 pkt</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-8" class="que multichoice deferredfeedback" data-correct="q8_answer0">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">8</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 8: Zaliczenie — ocena bardzo dobra (5) odpowiada przedziałowi:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q8_answer0" id="q8_answer0"><span class="answernumber">a.</span><label for="q8_answer0">91–100 pkt</label></div><div class="r1"><input type="checkbox" name="q8_answer1" id="q8_answer1"><span class="answernumber">b.</span><label for="q8_answer1">90–100 pkt</label></div><div class="r0"><input type="checkbox" name="q8_answer2" id="q8_answer2"><span class="answernumber">c.</span><label for="q8_answer2">81–90 pkt</label></div><div class="r1"><input type="checkbox" name="q8_answer3" id="q8_answer3"><span class="answernumber">d.</span><label for="q8_answer3">71–80 pkt</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: 91–100 pkt</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-9" class="que multichoice deferredfeedback" data-correct="q9_answer0,q9_answer1">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">9</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 9: Model PESO — do EARNED MEDIA należą:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q9_answer0" id="q9_answer0"><span class="answernumber">a.</span><label for="q9_answer0">Online PR</label></div><div class="r1"><input type="checkbox" name="q9_answer1" id="q9_answer1"><span class="answernumber">b.</span><label for="q9_answer1">SEM (SEO)</label></div><div class="r0"><input type="checkbox" name="q9_answer2" id="q9_answer2"><span class="answernumber">c.</span><label for="q9_answer2">Reklama online</label></div><div class="r1"><input type="checkbox" name="q9_answer3" id="q9_answer3"><span class="answernumber">d.</span><label for="q9_answer3">Strona internetowa</label></div><div class="r0"><input type="checkbox" name="q9_answer4" id="q9_answer4"><span class="answernumber">e.</span><label for="q9_answer4">Social media</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: Online PR, SEM (SEO)</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-10" class="que multichoice deferredfeedback" data-correct="q10_answer0,q10_answer1,q10_answer2">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">10</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 10: Model PESO — do OWNED MEDIA należą:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q10_answer0" id="q10_answer0"><span class="answernumber">a.</span><label for="q10_answer0">Strona internetowa</label></div><div class="r1"><input type="checkbox" name="q10_answer1" id="q10_answer1"><span class="answernumber">b.</span><label for="q10_answer1">E-mail marketing</label></div><div class="r0"><input type="checkbox" name="q10_answer2" id="q10_answer2"><span class="answernumber">c.</span><label for="q10_answer2">Mobile marketing</label></div><div class="r1"><input type="checkbox" name="q10_answer3" id="q10_answer3"><span class="answernumber">d.</span><label for="q10_answer3">Social media</label></div><div class="r0"><input type="checkbox" name="q10_answer4" id="q10_answer4"><span class="answernumber">e.</span><label for="q10_answer4">Online PR</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: Strona internetowa, E-mail marketing, Mobile marketing</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-11" class="que multichoice deferredfeedback" data-correct="q11_answer0">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">11</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 11: Bianchi (2019) — najwyższy WSKAŹNIK UDOSTĘPNIEŃ (share rate) ma kategoria:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q11_answer0" id="q11_answer0"><span class="answernumber">a.</span><label for="q11_answer0">Celebrities (0,244)</label></div><div class="r1"><input type="checkbox" name="q11_answer1" id="q11_answer1"><span class="answernumber">b.</span><label for="q11_answer1">Live transmissions (0,050)</label></div><div class="r0"><input type="checkbox" name="q11_answer2" id="q11_answer2"><span class="answernumber">c.</span><label for="q11_answer2">External articles (0,169)</label></div><div class="r1"><input type="checkbox" name="q11_answer3" id="q11_answer3"><span class="answernumber">d.</span><label for="q11_answer3">Contests (0,113)</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: Celebrities (0,244)</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-12" class="que multichoice deferredfeedback" data-correct="q12_answer0">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">12</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 12: Bianchi (2019) — najwyższy WSKAŹNIK KOMENTARZY (comment rate) ma kategoria:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q12_answer0" id="q12_answer0"><span class="answernumber">a.</span><label for="q12_answer0">Live transmissions (0,283)</label></div><div class="r1"><input type="checkbox" name="q12_answer1" id="q12_answer1"><span class="answernumber">b.</span><label for="q12_answer1">Celebrities (0,040)</label></div><div class="r0"><input type="checkbox" name="q12_answer2" id="q12_answer2"><span class="answernumber">c.</span><label for="q12_answer2">Contests (0,123)</label></div><div class="r1"><input type="checkbox" name="q12_answer3" id="q12_answer3"><span class="answernumber">d.</span><label for="q12_answer3">Product characteristics (0,031)</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: Live transmissions (0,283)</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-13" class="que multichoice deferredfeedback" data-correct="q13_answer0,q13_answer1,q13_answer2">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">13</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 13: Modele rozliczeń reklamy online — zaznacz prawidłowe dopasowania:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q13_answer0" id="q13_answer0"><span class="answernumber">a.</span><label for="q13_answer0">CPM — koszt za 1000 odsłon</label></div><div class="r1"><input type="checkbox" name="q13_answer1" id="q13_answer1"><span class="answernumber">b.</span><label for="q13_answer1">CPC — koszt za kliknięcie</label></div><div class="r0"><input type="checkbox" name="q13_answer2" id="q13_answer2"><span class="answernumber">c.</span><label for="q13_answer2">CPA — koszt za określoną akcję</label></div><div class="r1"><input type="checkbox" name="q13_answer3" id="q13_answer3"><span class="answernumber">d.</span><label for="q13_answer3">CPM — koszt za kliknięcie</label></div><div class="r0"><input type="checkbox" name="q13_answer4" id="q13_answer4"><span class="answernumber">e.</span><label for="q13_answer4">Flat fee — płatność za 1000 odsłon</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: CPM — koszt za 1000 odsłon, CPC — koszt za kliknięcie, CPA — koszt za określoną akcję</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-14" class="que multichoice deferredfeedback" data-correct="q14_answer0,q14_answer1">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">14</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 14: Odmiany modelu CPA (cost per action) to:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q14_answer0" id="q14_answer0"><span class="answernumber">a.</span><label for="q14_answer0">CPL — cost per lead</label></div><div class="r1"><input type="checkbox" name="q14_answer1" id="q14_answer1"><span class="answernumber">b.</span><label for="q14_answer1">CPS — cost per sales</label></div><div class="r0"><input type="checkbox" name="q14_answer2" id="q14_answer2"><span class="answernumber">c.</span><label for="q14_answer2">CPC — cost per click</label></div><div class="r1"><input type="checkbox" name="q14_answer3" id="q14_answer3"><span class="answernumber">d.</span><label for="q14_answer3">CPM — cost per mille</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: CPL — cost per lead, CPS — cost per sales</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-15" class="que multichoice deferredfeedback" data-correct="q15_answer0,q15_answer1,q15_answer2">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">15</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 15: Kryteria targetowania reklamy online (Kaznowski 2007):</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q15_answer0" id="q15_answer0"><span class="answernumber">a.</span><label for="q15_answer0">technologiczne</label></div><div class="r1"><input type="checkbox" name="q15_answer1" id="q15_answer1"><span class="answernumber">b.</span><label for="q15_answer1">demograficzne</label></div><div class="r0"><input type="checkbox" name="q15_answer2" id="q15_answer2"><span class="answernumber">c.</span><label for="q15_answer2">behawioralne</label></div><div class="r1"><input type="checkbox" name="q15_answer3" id="q15_answer3"><span class="answernumber">d.</span><label for="q15_answer3">psychograficzne</label></div><div class="r0"><input type="checkbox" name="q15_answer4" id="q15_answer4"><span class="answernumber">e.</span><label for="q15_answer4">geolokalizacyjne</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: technologiczne, demograficzne, behawioralne</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-16" class="que multichoice deferredfeedback" data-correct="q16_answer0,q16_answer1,q16_answer2">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">16</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 16: Korzystanie z ad blockerów (Digital 2025). Zaznacz prawdziwe:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q16_answer0" id="q16_answer0"><span class="answernumber">a.</span><label for="q16_answer0">Polska ~32%</label></div><div class="r1"><input type="checkbox" name="q16_answer1" id="q16_answer1"><span class="answernumber">b.</span><label for="q16_answer1">średnia światowa ~31%</label></div><div class="r0"><input type="checkbox" name="q16_answer2" id="q16_answer2"><span class="answernumber">c.</span><label for="q16_answer2">najniższy wskaźnik: Ghana (~6,6%)</label></div><div class="r1"><input type="checkbox" name="q16_answer3" id="q16_answer3"><span class="answernumber">d.</span><label for="q16_answer3">Polska ~21%</label></div><div class="r0"><input type="checkbox" name="q16_answer4" id="q16_answer4"><span class="answernumber">e.</span><label for="q16_answer4">najwyższy wskaźnik: Japonia</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: Polska ~32%, średnia światowa ~31%, najniższy wskaźnik: Ghana (~6,6%)</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-17" class="que multichoice deferredfeedback" data-correct="q17_answer0,q17_answer1,q17_answer2">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">17</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 17: Typy influencerów wg liczby obserwujących (piramida). Zaznacz prawidłowe:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q17_answer0" id="q17_answer0"><span class="answernumber">a.</span><label for="q17_answer0">NANO: 1K–10K</label></div><div class="r1"><input type="checkbox" name="q17_answer1" id="q17_answer1"><span class="answernumber">b.</span><label for="q17_answer1">MEGA: 1M+</label></div><div class="r0"><input type="checkbox" name="q17_answer2" id="q17_answer2"><span class="answernumber">c.</span><label for="q17_answer2">MICRO: 10K–100K</label></div><div class="r1"><input type="checkbox" name="q17_answer3" id="q17_answer3"><span class="answernumber">d.</span><label for="q17_answer3">MACRO: 100K–250K</label></div><div class="r0"><input type="checkbox" name="q17_answer4" id="q17_answer4"><span class="answernumber">e.</span><label for="q17_answer4">MEDIUM: 250K–1M</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: NANO: 1K–10K, MEGA: 1M+, MICRO: 10K–100K</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-18" class="que multichoice deferredfeedback" data-correct="q18_answer0,q18_answer1">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">18</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 18: Zaangażowanie a wielkość influencera (HypeAuditor). Zaznacz prawdziwe:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q18_answer0" id="q18_answer0"><span class="answernumber">a.</span><label for="q18_answer0">najwyższe ER mają nano-influencerzy</label></div><div class="r1"><input type="checkbox" name="q18_answer1" id="q18_answer1"><span class="answernumber">b.</span><label for="q18_answer1">najwyższy odsetek fałszowania liczby obserwujących mają mega/celebrities</label></div><div class="r0"><input type="checkbox" name="q18_answer2" id="q18_answer2"><span class="answernumber">c.</span><label for="q18_answer2">najwyższe ER mają mega-influencerzy</label></div><div class="r1"><input type="checkbox" name="q18_answer3" id="q18_answer3"><span class="answernumber">d.</span><label for="q18_answer3">fałszowanie obserwujących najczęstsze u nano</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: najwyższe ER mają nano-influencerzy, najwyższy odsetek fałszowania liczby obserwujących mają mega/celebrities</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-19" class="que multichoice deferredfeedback" data-correct="q19_answer0,q19_answer1,q19_answer2">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">19</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 19: Bianchi jest recenzentką czasopism naukowych:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q19_answer0" id="q19_answer0"><span class="answernumber">a.</span><label for="q19_answer0">„Computers in Human Behavior”</label></div><div class="r1"><input type="checkbox" name="q19_answer1" id="q19_answer1"><span class="answernumber">b.</span><label for="q19_answer1">„Journal of Research in Interactive Marketing”</label></div><div class="r0"><input type="checkbox" name="q19_answer2" id="q19_answer2"><span class="answernumber">c.</span><label for="q19_answer2">„Journal of Marketing Communications”</label></div><div class="r1"><input type="checkbox" name="q19_answer3" id="q19_answer3"><span class="answernumber">d.</span><label for="q19_answer3">„Journal of Marketing”</label></div><div class="r0"><input type="checkbox" name="q19_answer4" id="q19_answer4"><span class="answernumber">e.</span><label for="q19_answer4">„Harvard Business Review”</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: „Computers in Human Behavior”, „Journal of Research in Interactive Marketing”, „Journal of Marketing Communications”</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="question-local-20" class="que multichoice deferredfeedback" data-correct="q20_answer0,q20_answer1,q20_answer2">
+      <div class="page">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">20</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie 20: Media społecznościowe jako źródło informacji o markach (Digital 2026). Zaznacz prawdziwe:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q20_answer0" id="q20_answer0"><span class="answernumber">a.</span><label for="q20_answer0">Polska ~61%</label></div><div class="r1"><input type="checkbox" name="q20_answer1" id="q20_answer1"><span class="answernumber">b.</span><label for="q20_answer1">średnia światowa ~72%</label></div><div class="r0"><input type="checkbox" name="q20_answer2" id="q20_answer2"><span class="answernumber">c.</span><label for="q20_answer2">najwyżej: Nigeria (~99%)</label></div><div class="r1"><input type="checkbox" name="q20_answer3" id="q20_answer3"><span class="answernumber">d.</span><label for="q20_answer3">Polska ~72%</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź: Polska ~61%, średnia światowa ~72%, najwyżej: Nigeria (~99%)</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="submitbtns">
+      <input type="submit" value="Sprawdź">
+      <input type="button" name="next" value="następna strona">
+      <span id="summary"></span>
+    </div>
+  </form>
+  <script>
+const sorted = (items) => items.slice().sort();
+document.querySelector("#quiz-form").addEventListener("submit", (event) => {
+  event.preventDefault();
+  let correctCount = 0;
+  const questions = [...document.querySelectorAll(".que")];
+  for (const block of questions) {
+    const expected = sorted(block.dataset.correct.split(","));
+    const checked = sorted([...block.querySelectorAll("input:checked")].map((input) => input.id));
+    const isCorrect = checked.length === expected.length && checked.every((id, index) => id === expected[index]);
+    if (isCorrect) correctCount += 1;
+    block.querySelector(".state").textContent = isCorrect ? "Poprawnie" : "Niepoprawnie";
+    block.querySelector(".grade").textContent = `Punkty: ${isCorrect ? "1,00" : "0,00"} z 1,00`;
+    block.querySelector(".feedback").classList.add("visible");
+    block.classList.toggle("correct", isCorrect);
+    block.classList.toggle("incorrect", !isCorrect);
+  }
+  const s = document.querySelector("#summary");
+  s.textContent = `Wynik: ${correctCount}/${questions.length}`;
+  window.scrollTo({top:0,behavior:"smooth"});
+});
+document.querySelector('input[name="next"]').addEventListener("click", (event) => {
+  event.currentTarget.name = "finish";
+  event.currentTarget.value = "zakończ podejście";
+});
+  </script>
+</body>
+</html>

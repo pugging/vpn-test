@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz Cursor Assistant Options</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 28px;
+      color: #172026;
+      font: 14px/1.45 Arial, sans-serif;
+      background: #f7f8fa;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid #d9dee5;
+      border-radius: 8px;
+      padding: 24px;
+    }
+    h1 {
+      margin: 0 0 18px;
+      font-size: 22px;
+    }
+    label {
+      display: block;
+      margin: 16px 0 6px;
+      font-weight: 700;
+    }
+    input,
+    textarea {
+      box-sizing: border-box;
+      width: 100%;
+      border: 1px solid #b9c2cc;
+      border-radius: 6px;
+      padding: 10px 12px;
+      font: inherit;
+    }
+    textarea {
+      min-height: 74px;
+      resize: vertical;
+    }
+    button {
+      margin-top: 18px;
+      border: 0;
+      border-radius: 6px;
+      padding: 10px 14px;
+      background: #175ddc;
+      color: #fff;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    #status {
+      min-height: 20px;
+      margin-top: 12px;
+      color: #1d6f42;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Quiz Cursor Assistant</h1>
+
+    <label for="geminiApiKey">Gemini API Key</label>
+    <input id="geminiApiKey" type="password" autocomplete="off">
+
+    <label for="modelChain">Gemini models, fallback order</label>
+    <textarea id="modelChain" spellcheck="false">gemini-3.1-pro,gemini-3.5-flash,gemini-2.5-flash</textarea>
+
+    <label for="triggerWords">Trigger words, comma-separated</label>
+    <input id="triggerWords" type="text" value="pytanie,питание">
+
+    <label for="cursorStyle">Cursor style for matched answers</label>
+    <input id="cursorStyle" type="text" value="pointer">
+
+    <button id="save" type="button">Save</button>
+    <div id="status" role="status"></div>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,1164 @@
+================================================================================
+BAZA WIEDZY - WSZYSTKIE PYTANIA I ODPOWIEDZI (UPDATED)
+145 pytań z poprawnymi odpowiedziami
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 1
+────────────────────────────────────────────────────────────────────────────────
+Bankowość elektroniczna to:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → kompleksowe, realizowane w formie zdalnej rozwiązanie z pogranicza zarządzania i informatyki, skierowane do szeroko rozumianego klienta usług bankowych, nie tylko obsługujące, ale i wspomagające zarządzanie jego finansami
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 2
+────────────────────────────────────────────────────────────────────────────────
+W procesie ETL, Ekstrakcja danych (data extracting lub data acquisition)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → oznacza pobieranie danych z różnych źródeł w celu zasilania hurtowni danych
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 3
+────────────────────────────────────────────────────────────────────────────────
+W obszarze systemów wirtualnej rzeczywistości, Systemy wirtualnej rzeczywistości częściowo pochłaniająca (ang. semi-immersive) charakteryzuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wykorzystują duże projektory lub ekrany, które otaczają użytkownika. Mają swoje zastosowanie, gdy potrzebna jest współpraca wielu użytkowników
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 4
+────────────────────────────────────────────────────────────────────────────────
+W obszarze rozwiązań chmury obliczeniowej, do modeli usług należą: (III)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie odpowiedzi merytoryczne są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 5
+────────────────────────────────────────────────────────────────────────────────
+W pełnym cyklu życia danych w etapie: Usuwanie i wycofywanie danych, które ze zdań oddaje jego charakter:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → poufność, integralność, autentyczność, niezaprzeczalność, dostępność, niezawodność
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 6
+────────────────────────────────────────────────────────────────────────────────
+Model danych to:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → zbiór ogólnych zasad opisu i posługiwania się danymi w bazie danych
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 7
+────────────────────────────────────────────────────────────────────────────────
+W kontekście udostępniania bankowości elektronicznej wyodrębnia się modele banków:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → model wielokanałowy, model banku wirtualnego, model banku–supermarketu finansowego, model internetowego supermarketu finansowo-usługowego, model internetowego banku niszowego
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 8
+────────────────────────────────────────────────────────────────────────────────
+Do typów rzeczywistości wirtualnej należą:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie merytoryczne odpowiedzi są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 9
+────────────────────────────────────────────────────────────────────────────────
+W celach polityki BI cel: Uporządkowanie procesów zarządzania danymi oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → jakie informacje zbierać, jak je przechowywać i kto i na jakich zasadach powinien mieć do nich dostęp
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 10
+────────────────────────────────────────────────────────────────────────────────
+O oprogramowaniu dedykowanym mówi się
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → gdy jest ono pisane na zamówienie dla konkretnej organizacji
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 11
+────────────────────────────────────────────────────────────────────────────────
+W terminologia bezpieczeństwa komputerowego pojęcie: Zasób systemu (aktywa, dobro) (ang. system resource, asset) oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → Główna aplikacja, ogólny system wspomagania, program o dużym znaczeniu, instalacja fizyczna, system o krytycznym znaczeniu dla misji, personel, wyposażenie lub grupa logicznie powiązanych systemów
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 12
+────────────────────────────────────────────────────────────────────────────────
+Przetwarzania we mgle, mgła obliczeniowa (fog networking lub fogging) służy do:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → zdecentralizowaną infrastrukturą informatyczną, w której dane, ich przetwarzanie i przechowywanie oraz aplikacje są rozproszone w optymalnych lokalizacjach pomiędzy źródłem danych a chmurą
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 13
+────────────────────────────────────────────────────────────────────────────────
+W pełnym cyklu życia danych w etapie: Przechowywanie i archiwizacja danych, które ze zdań oddaje jego charakter:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → Organizacje muszą ustalić jasne wytyczne dotyczące tego, jakie dane powinny być archiwizowane i jak długo powinny być przechowywane
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 14
+────────────────────────────────────────────────────────────────────────────────
+W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: pulpit jako usługa (ang. Desktop as a Service, DaaS) charakteryzuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → dzięki wykorzystaniu HTML 5 użytkownik może korzystać z wirtualnego komputera stacjonarnego za pośrednictwem chmury
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 15
+────────────────────────────────────────────────────────────────────────────────
+System operacyjny (operating system) jest:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → kluczowym oprogramowaniem systemowym, które kontroluje wykonywanie programów komputerowych, stanowiąc interfejs między użytkownikiem a zasobami sprzętowymi komputer
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 16
+────────────────────────────────────────────────────────────────────────────────
+Wśród podstawowych typów licencji (na oprogramowanie) licencja typu: komercyjna oznacza
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → oznaczająca, że wraz z zakupem użytkownik nabywa prawo do użytkowania programu, ale najczęściej nie może go samodzielnie modyfikować
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 17
+────────────────────────────────────────────────────────────────────────────────
+Do cech charakterystycznych technologii przetwarzania we mgle (ang. Fog Computing) można zaliczyć: (I)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie odpowiedzi merytoryczne są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 18
+────────────────────────────────────────────────────────────────────────────────
+Czy definicja pojęcia Big Data jest prawdziwa: traktują big data jako zbiory danych, którymi nie można zarządzać za pomocą obecnych metod eksploracji lub narzędzi programistycznych ze względu na ich duży rozmiar i złożoność:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → tak
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 19
+────────────────────────────────────────────────────────────────────────────────
+Do kluczowych problemów w obszarze danych i systemów komputerowych można zaliczyć: (II)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie odpowiedzi merytoryczne są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 20
+────────────────────────────────────────────────────────────────────────────────
+Oprogramowanie użytkowe obejmuje aplikacje:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → z którymi użytkownik ma bezpośredni kontakt. Działają pod kontrolą systemu operacyjnego i pozwalają na wykonywanie okreś­lonych zadań
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 21
+────────────────────────────────────────────────────────────────────────────────
+Własność Hurtowni danych: Integracja danych oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → że dane składowane w hurtowni danych muszą zostać zintegrowane, ponieważ najczęściej pochodzą z różnych systemów transakcyjnych organizacji
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 22
+────────────────────────────────────────────────────────────────────────────────
+W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: kolokacja charakteryzuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → to usługa polegająca na przekazaniu wyspecjalizowanej firmie serwerów lub innych urządzań teleinformatycznych do dedykowanych i specjalnie dostosowanych do tego celu centrów danych (ang. data center)
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 23
+────────────────────────────────────────────────────────────────────────────────
+Ze względu na zastosowane rozwiązania chmurowe można podzielić na następujące typy: (I)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie merytoryczne odpowiedzi są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 24
+────────────────────────────────────────────────────────────────────────────────
+W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: dane jako usługa (ang. Data as a Service, DaaS) charakteryzuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → to usługa, która agreguje surowe dane wykrywane przez czujniki i urządzenia rozwiązania Internetu rzeczy (IoT)
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 25
+────────────────────────────────────────────────────────────────────────────────
+Do cech charakterystycznych technologii przetwarzania we mgle (ang. Fog Computing) można zaliczyć: (III)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie odpowiedzi merytoryczne są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 26
+────────────────────────────────────────────────────────────────────────────────
+W procesie ETL, Transformacja danych (data transforming)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → czyli przekształcanie, oznacza najczęściej uśrednianie oczyszczonych danych do postaci wymaganych przez hurtownię
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 27
+────────────────────────────────────────────────────────────────────────────────
+W terminologia bezpieczeństwa komputerowego pojęcie: Słabość (czuły punkt, ang. vulnerability) oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → Niedomaganie w systemie informacyjnym, słabość procedur bezpieczeństwa systemu, kontroli wewnętrznej lub implementacja, która może być wykorzystana lub uruchomiona przez źródło zagrożenia
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 28
+────────────────────────────────────────────────────────────────────────────────
+W pełnym cyklu życia danych, etap: Użycie danych:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → etap ten obejmuje analizowane w celu wydobycia informacji, które wypływają na strategie i operacje biznesowe
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 29
+────────────────────────────────────────────────────────────────────────────────
+W pełnym cyklu życia danych, etap: Przechowywanie i archiwizacja danych:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → b. obejmuje przenoszenie danych do bezpiecznego środowiska pamięci masowej
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 30
+────────────────────────────────────────────────────────────────────────────────
+System BI może wspierać decyzje zarządcze na dwa sposoby:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → dostarczając informacji decydentowi, proponując decyzje zarządcze
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 31
+────────────────────────────────────────────────────────────────────────────────
+Bankowość elektroniczną w podziale na kategorie: typ modelu, model banku–supermarketu finansowego (agencji usług finansowych) definiuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → polega na przyjęciu przez bank roli doradcy i pośrednika finansowego z własnych serwisów bankowości elektronicznej
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 32
+────────────────────────────────────────────────────────────────────────────────
+W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: komunikacja jako usługa (ang. Communication as a Service, CaaS) charakteryzuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → to rozwiązanie komunikacyjne dla przedsiębiorstw zlecane na zewnątrz, które można dzierżawić od jednego dostawcy
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 33
+────────────────────────────────────────────────────────────────────────────────
+W procesie ETL, Czyszczenie danych (data cleansing)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → inaczej zwane płukaniem danych, oznacza usuwanie nadmiarowości czy też niejednoznaczności pobranych danych
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 34
+────────────────────────────────────────────────────────────────────────────────
+W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: funkcja jako usługa (ang. Function as a Service, FaaS) charakteryzuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → w modelu tym wykorzystywane są fragmentach kodów programów, których podstawą jest system zarządzający zadaniami infrastruktury
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 35
+────────────────────────────────────────────────────────────────────────────────
+W terminologia bezpieczeństwa komputerowego pojęcie: Ryzyko (ang. risk) oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → Miara narażenia danej jednostki na potencjalne okoliczności lub zdarzenie i zazwyczaj funkcja 1) szkodliwego wpływu, jaki wystąpienie takich okoliczności lub zdarzeń może wywołać oraz 2) prawdopodobieństwo ich wystąpienia
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 36
+────────────────────────────────────────────────────────────────────────────────
+Do funkcji bazy danych należą:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → rozporoszona platforma obliczeniowa, dzięki której możliwy jest łatwiejszy dostęp do danych dla aplikacji działających w organizacji, a co za tym idzie przyspieszenie ich analizy i np. formułowania wniosków i podejmowania decyzji
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 37
+────────────────────────────────────────────────────────────────────────────────
+Pośród zadań, z którymi ma do czynienia kadra zarządzająca NADZÓR można zdefiniować jako:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → standardowe działania związane z kierowaniem podległymi procesami biznesowymi oraz podwładnymi
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 38
+────────────────────────────────────────────────────────────────────────────────
+Do grupy oprogramowania systemowego (system software) są zaliczane przede wszystkim:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie odpowiedzi merytoryczne są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 39
+────────────────────────────────────────────────────────────────────────────────
+W obszarze bezpieczeństwa systemów komputerowych atrybut: niezaprzeczalność oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → gwarancja, iż osoba nadająca lub odbierająca komunikat nie może wyprzeć się faktu wykonania takiej czynności
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 40
+────────────────────────────────────────────────────────────────────────────────
+Baza danych definiowana jest jako:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → zbiór powiązanych ze sobą danych, zapisanych w ściśle określony sposób w strukturach odpowiadających założonemu modelowi danych
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 41
+────────────────────────────────────────────────────────────────────────────────
+Wśród podstawowych typów licencji (na oprogramowanie) licencja typu: freeware oznacza
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → kiedy programy są oferowane za darmo, ale użytkownik nie może ich modyfikować
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 42
+────────────────────────────────────────────────────────────────────────────────
+Typ chmury obliczeniowej: chmura hybrydowa (ang. hybrid cloud) definiuje się jako:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → celem zastosowania tego modelu jest efektywne połączenie usług zainstalowanych lokalnie oraz usług świadczonych w chmurze prywatnej i w chmurze publicznej w celu obsługi całego przedsiębiorstwa
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 43
+────────────────────────────────────────────────────────────────────────────────
+Bezpieczeństwo komputerowe (ang. computer security) to:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → środki i regulacje zapewniające poufność, nienaruszalność i dostępność aktywów (dóbr) systemu informacyjnego, w tym sprzętu, oprogramowania, programów fabrycznie wbudowanych (ang. firmware) oraz przetwarzanych, przechowywanych i komunikowanych informacji
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 44
+────────────────────────────────────────────────────────────────────────────────
+W obszarze bezpieczeństwa systemów komputerowych atrybut: dostępność oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → d. gwarancja stałego dostępu do systemu bankowości elektronicznej opartego na rozwiązaniu autoryzującym
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 45
+────────────────────────────────────────────────────────────────────────────────
+Licencja (w obszarach oprogramowania)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie odpowiedzi merytoryczne są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 46
+────────────────────────────────────────────────────────────────────────────────
+Która definicja pojęcia informacje jest poprawna?
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → to dane, które przetwarza się tak, by nabrały dla odbiorcy znaczenia
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 47
+────────────────────────────────────────────────────────────────────────────────
+Do głównych modele baz danych zalicza się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → tylko: hierarchiczne, sieciowe, relacyjne, obiektowy, obiektowy-relacyjny
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 48
+────────────────────────────────────────────────────────────────────────────────
+W obszarze baz danych: Hierarchiczny model bazy danych opisuje się jako:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → Dane w tym typie bazy mają strukturę hierarchiczną, a typowy diagram ma kształt odwróconego drzewa. Pojedyncza tabela w bazie danych pełni rolę korzeni odwróconego drzewa, a inne tabele są gałęziami wyrastającymi z tych korzeni
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 49
+────────────────────────────────────────────────────────────────────────────────
+W obszarze systemów wirtualnej rzeczywistości, Systemy wirtualnej rzeczywistości zbiorowej (ang. collaborative) charakteryzuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → c. rozwiązanie to, chociaż spełnia pierwsze cztery z kryteriów definiujących wirtualną rzeczywistość (wiarygodne, interaktywne, stworzone komputerowo i możliwe do eksploracji), ale nie spełniają piątego - nie jest w pełni immersyjna
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 50
+────────────────────────────────────────────────────────────────────────────────
+Do atrybuty bezpieczeństwa systemów komputerowych należą:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → poufność, integralność, autentyczność, niezaprzeczalność, dostępność, niezawodność
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 51
+────────────────────────────────────────────────────────────────────────────────
+Big Data w ujęciu najwęższym może być ono rozumiane jako:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wyłącznie jako właściwe dane
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 52
+────────────────────────────────────────────────────────────────────────────────
+Big Data, w charakterystyce: wizualizacja (ang. visualization) oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → jest graficzną prezentacją surowych danych (ang. raw data). Dopiero dzięki niej dane mogą zostać praktycznie wykorzystane
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 53
+────────────────────────────────────────────────────────────────────────────────
+W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: integracja aplikacji jako usługa (ang. Integration Platform as a Service, IPaas) charakteryzuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → w modelu tym dostarczane jest rozwiązanie, które umożliwia integrację aplikacji i danych niezależnie od tego, gdzie się one fizycznie znajdują
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 54
+────────────────────────────────────────────────────────────────────────────────
+W obszarze baz danych: Sieciowy model baz danych opisuje się jako:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → Węzeł przedstawia kolekcję rekordów, a zestaw struktur ustala i prezentuje zależność w sieciowej bazie danych
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 55
+────────────────────────────────────────────────────────────────────────────────
+W pełnym cyklu życia danych w etapie: Tworzenie lub gromadzenie danych, które ze zdań oddaje jego charakter:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → Ta początkowa faza jest krytyczna, ponieważ jakość i trafność zebranych danych stanowią podstawę dla kolejnych etapów
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 56
+────────────────────────────────────────────────────────────────────────────────
+Do czterech podstawowe źródeł koncepcji i narzędzi BI należą:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → statystyka i ekonometria; badania operacyjne; sztuczna inteligencja; technologie baz danych
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 57
+────────────────────────────────────────────────────────────────────────────────
+Co oznacza ETL (ang. Extracting, Transforming i Loading)?
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → jest to proces przenoszenia danych do hurtowni danych, przy uwzględnieniu wielu wymagań jakościowych związanych z integracją i ujednolicaniem danych pochodzących z wielu źródeł
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 58
+────────────────────────────────────────────────────────────────────────────────
+Rozwiązywanie problemów źle ustrukturalizowanych BI może wspierać poprzez ich:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → racjonalizowanie – tj. poprzez dostarczanie odpowiednich informacji
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 59
+────────────────────────────────────────────────────────────────────────────────
+Do cech charakterystycznych technologii przetwarzania we mgle (ang. Fog Computing) można zaliczyć: (IV)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie odpowiedzi merytoryczne są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 60
+────────────────────────────────────────────────────────────────────────────────
+W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: oprogramowanie jako usługa (ang. Software as a Service, SaaS) charakteryzuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → jest modelem udostępniania oprogramowania, często na serwerach wytwórcy oprogramowania, w którym aplikacje udostępniane są (hostowane) przez dostawcę lub usługodawcę i udostępniane klientom z wykorzystaniem sieci Internet
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 61
+────────────────────────────────────────────────────────────────────────────────
+Bankowość elektroniczną w podziale na kategorie: typ modelu, model banku–supermarketu finansowo-usługowego definiuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → można traktować jako następną fazę rozwoju omówionego już modelu banku–supermarketu finansowego. Dotychczasowe usługi bankowe są poszerzone o inne, dodatkowe zwyczajowo niekojarzone z bankiem, np. lekarz, hydraulik
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 62
+────────────────────────────────────────────────────────────────────────────────
+Własność Hurtowni danych: Zawieranie wymiaru czasowego oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → pozwala na gromadzenie danych zmieniających się w czasie, uporządkowanych chronologicznie
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 63
+────────────────────────────────────────────────────────────────────────────────
+W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: urządzenie jako usługa (ang. Device as a Service, DaaS) charakteryzuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → oparta na subskrypcji, która zapewnia klientom szeroką gamę urządzeń końcowych i wsparcie w zarządzaniu pomocą techniczną razem w pakiecie
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 64
+────────────────────────────────────────────────────────────────────────────────
+Współczesne systemy operacyjne składają się z: (III)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → b. systemu plików, definiujący sposób zapisu struktury danych na nośniku
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 65
+────────────────────────────────────────────────────────────────────────────────
+Które ze zdań charakteryzujących BI jest poprawne:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → dostarczanie właściwych informacji właściwym osobom we właściwym czasie w celu wspomagania lepszego podejmowania decyzji i uzyskiwania przewagi konkurencyjnej
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 66
+────────────────────────────────────────────────────────────────────────────────
+Typ chmury obliczeniowej: wielochmura (ang. multicloud) definiuje się jak:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → w tym modelu możliwe jest korzystnie z usług więcej niż jednego dostawcy chmury publicznej
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 67
+────────────────────────────────────────────────────────────────────────────────
+W obszarze systemów wirtualnej rzeczywistości, Systemy wirtualnej rzeczywistości - rozszerzona rzeczywistość (ang. augmented reality, AR) charakteryzuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → są udoskonalonymi wersjami środowiska rzeczywistego. W jej realizacjach wykorzystuje się cyfrowe elementy wizualne, dźwiękowe i inne bodźce zmysłowe. Wykorzystuje się w niej technologię holograficzną
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 68
+────────────────────────────────────────────────────────────────────────────────
+W terminologia bezpieczeństwa komputerowego pojęcie: Przeciwdziałanie (środki zaradcze, ang. countermeasure) oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → Urządzenie lub techniki, których celem jest uniemożliwienie skuteczności niepożądanych, nieprzyjacielskich działań albo zapobieżenie szpiegostwu, sabotażowi, nieupoważnionemu dostępowi do i (lub) wykorzystaniu wrażliwych informacji lub systemów informacyjnych
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 69
+────────────────────────────────────────────────────────────────────────────────
+W obszarze rozwiązań chmury obliczeniowej, do modeli usług należą: (I)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie odpowiedzi merytoryczne są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 70
+────────────────────────────────────────────────────────────────────────────────
+Ze względu na zastosowane rozwiązania chmurowe można podzielić na następujące typy: (II)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie merytoryczne odpowiedzi są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 71
+────────────────────────────────────────────────────────────────────────────────
+W obszarze systemów wirtualnej rzeczywistości, Systemy wirtualnej rzeczywistości oparte na Internecie (ang. web-based VR, WebVR) charakteryzuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → rozwiązane te zrealizowane w koncepcji 360 stopni są dostępne przez przeglądarkę internetowej. Mogą być osadzone w stronie internetowej lub być oddzielnym serwisem, czy zrealizowane jako „popup” (wyskakujące okienko)
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 72
+────────────────────────────────────────────────────────────────────────────────
+W terminologia bezpieczeństwa komputerowego pojęcie: Polityka bezpieczeństwa (zasady bezpieczeństwa, ang. security policy) oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → Zbiór kryteriów zapewniania usług bezpieczeństwa; definiuje i ogranicza działania w zakresie przetwarzania danych w celu utrzymania stanu bezpieczeństwa systemów i danych
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 73
+────────────────────────────────────────────────────────────────────────────────
+Big Data, w charakterystyce: zmienność (ang. variability) oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → odnosi się do zmian prędkości przepływu danych, jej okresowych szczytów i spadków, co może być istotne szczególnie w przypadku danych strumieniowych
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 74
+────────────────────────────────────────────────────────────────────────────────
+W obszarze bezpieczeństwa systemów komputerowych atrybut: integralność oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → gwarancja, iż dane przesyłane w czasie transakcji elektronicznej nie zostaną przez nikogo zmodyfikowane
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 75
+────────────────────────────────────────────────────────────────────────────────
+W pełnym cyklu życia danych, etap: Usuwanie i wycofywanie danych:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → obejmuje bezpieczne usuwanie danych, które nie są już potrzebne lub przekroczyły okres przechowywania
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 76
+────────────────────────────────────────────────────────────────────────────────
+Typ chmury obliczeniowej: chmura publiczna (ang. public cloud) definiuje się jako:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → jest definiowana jako grupa usług obliczeniowych oferowanych przez różnych dostawców dla innych firm z wykorzystaniem publicznego Internetu
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 77
+────────────────────────────────────────────────────────────────────────────────
+Przy braku zastosowania rozwiązań Business Intelligence menedżerowie:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → mają fragmentaryczną wiedzę o swoich firmach i podejmując decyzje, często zdają się na intuicję
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 78
+────────────────────────────────────────────────────────────────────────────────
+Typ chmury obliczeniowej: chmura krawędziowa (ang. edge cloud) definiuje się jako:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → to rodzaj infrastruktury, która umożliwia przetwarzanie danych blisko źródła ich powstawania. Rozwiązanie to jest istotne w kontekście technologii Internetu rzeczy i technologii 5G
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 79
+────────────────────────────────────────────────────────────────────────────────
+Systemy przetwarzania w chmurze mogą być zdefiniowane, jako:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → rozproszone, skalowalne zasoby IT, o charakterze konfigurowalnym, dostępne na żądanie
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 80
+────────────────────────────────────────────────────────────────────────────────
+W terminologia bezpieczeństwa komputerowego pojęcie: Zagrożenie (ang. threat) oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → Dowolna okoliczność lub zdarzenie o potencjalnie wrogim wpływie na działania organizacyjne (w tym na misję, funkcje, wizerunek lub reputację), aktywa organizacyjne, osoby, inne organizacje lub naród (na obywateli, społeczeństwo, ang. Nation) za pośrednictwem systemu informacyjnego w drodze nieupoważnionego dostępu, uszkodzenia, ujawnienia, modyfikacji informacji i (lub) odmowy świadczenia usług
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 81
+────────────────────────────────────────────────────────────────────────────────
+W celach polityki BI cel: Wsparcie informacyjne dla obecnych i nowych procesów biznesowych w firmie oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → jakiej informacji potrzebują pracownicy, aby podejmowali możliwie najlepsze decyzje
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 82
+────────────────────────────────────────────────────────────────────────────────
+Do cech charakterystycznych technologii przetwarzania we mgle (ang. Fog Computing) można zaliczyć: (II)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie odpowiedzi merytoryczne są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 83
+────────────────────────────────────────────────────────────────────────────────
+W terminologia bezpieczeństwa komputerowego pojęcie: Atak (ang. attack) oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → Wszelkiego rodzaju złośliwe (nikczemne) działanie, mające na celu gromadzenie, uszkodzenie, unieruchomienie, pogorszenie lub zniszczenie zasobów systemu informacyjnego lub samych informacji
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 84
+────────────────────────────────────────────────────────────────────────────────
+W pełnym cyklu życia danych w etapie: Użycie danych, które ze zdań oddaje jego charakter:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → Właściwe zasady użytkowania pomagają maksymalizować wartość uzyskaną z danych, jednocześnie minimalizując ryzyko związane z nieautoryzowanym dostępem lub niewłaściwym użyciem
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 85
+────────────────────────────────────────────────────────────────────────────────
+Typ chmury obliczeniowej: chmura internetowa (ang. internet cloud) definiuje się jako:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → c. definicja chmury internetowej nie została jeszcze ostatecznie sformułowana ze względu na fakt, iż producenci rozwiązań dodają nowe funkcjonalności
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 86
+────────────────────────────────────────────────────────────────────────────────
+Big Data, w charakterystyce: szybkość zmian (ang. velocity) oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → rozumiana jako duża zmienność i dynamika przetwarzanych danych, dotyczy danych generowanych w bardzo krótkich odstępach czasu, w szczególności takich, których wykorzystanie powinno nastąpić wkrótce po ich pojawieniu się lub aktualizacji
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 87
+────────────────────────────────────────────────────────────────────────────────
+Sposób działania hurtowni danych obejmuje etapy: (I)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie odpowiedzi merytorycznych są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 88
+────────────────────────────────────────────────────────────────────────────────
+Do typów rzeczywistości wirtualnej należą:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie merytoryczne odpowiedzi są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 89
+────────────────────────────────────────────────────────────────────────────────
+W terminologia bezpieczeństwa komputerowego pojęcie: Przeciwnik (czynnik zagrożenia, ang. adversary, threat agent) oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → Osoba, grupa, organizacja lub rząd prowadzące lub zamierzające prowadzić szkodliwe działania
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 90
+────────────────────────────────────────────────────────────────────────────────
+W obszarze rozwiązań chmury obliczeniowej, do modeli usług należą: (II)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie odpowiedzi merytoryczne są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 91
+────────────────────────────────────────────────────────────────────────────────
+Pełny cykl życia danych odnosi się do
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → sekwencji etapów, przez które przechodzą dane od ich początkowego utworzenia lub przechwycenia do ostatecznego usunięcia
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 92
+────────────────────────────────────────────────────────────────────────────────
+Oprogramowanie (ang. software) to:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → program komputerowy wraz z towarzyszącą mu dokumentacją oraz plikami konfiguracyjnymi, niezbędnymi do prawidłowego funkcjonowania programu
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 93
+────────────────────────────────────────────────────────────────────────────────
+Pośród zadań, z którymi ma do czynienia kadra zarządzająca rozwiązywanie zadań (problemów) źle ustrukturalizowanych (ill-structured), można zdefiniować jako:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → decyzje nieprogramowalne, podejmowane zwykle w warunkach niepewności, które dotyczą spraw nowych, kiedy nie występuje ustalony schemat postępowania oraz nie są znane ich następstwa, nie ma też gotowej metody rozwiązania
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 94
+────────────────────────────────────────────────────────────────────────────────
+Hurtownia danych (data warehouse) to:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → baza danych, charakteryzująca się właściwościami: uporządkowanie tematyczne; nieulotność danych; integracja danych; zawieranie wymiaru czasowego
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 95
+────────────────────────────────────────────────────────────────────────────────
+W obszarze rozwiązań chmury obliczeniowej, do modeli usług należą: (IV)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie odpowiedzi merytoryczne są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 96
+────────────────────────────────────────────────────────────────────────────────
+Bankowość elektroniczną w podziale na kategorie: typ modelu, model banku wirtualnego (ang. clicks only) definiuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → polega na prowadzaniu działalności banku wyłącznie z wykorzystaniem kanału bankowości elektronicznej. Wyznacznikiem tego typu modelu jest decyzja banku o rezygnacji ze świadczenia usług z wykorzystaniem sieci oddziałów stacjonarnych. Głównym kanałem dystrybucji staje się publiczna sieć Internet
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 97
+────────────────────────────────────────────────────────────────────────────────
+Współczesne systemy operacyjne składają się z: (II)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → interpretatora poleceń, obecnie będący najczęściej graficznym interfejsem użytkownika
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 98
+────────────────────────────────────────────────────────────────────────────────
+Własność Hurtowni danych: Uporządkowanie tematyczne oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wskazuje, że dane dotyczą pewnego tematu (np. sprzedaży), a nie czynności (np. obsługiwanie zamówień)
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 99
+────────────────────────────────────────────────────────────────────────────────
+W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: platforma jako usługa (ang. Platform as a Service, PaaS) charakteryzuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → jest definiowana, jako udostępnianie infrastruktury tak by klient mógł wdrożyć własną infrastrukturę chmurową
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 100
+────────────────────────────────────────────────────────────────────────────────
+Big Data, w charakterystyce: różnorodność (ang. variety) oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → przetwarzanych danych, choć może wiązać się z bardzo dużą liczbą różnego typu atrybutów dobrze ustrukturyzowanych danych (inaczej nazywanych strukturalnymi), takich jak dane tabelaryczne w relacyjnych bazach lub w arkuszach kalkulacyjnych, to dotyczy przede wszystkim różnorodnych danych nieustrukturyzowanych
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 101
+────────────────────────────────────────────────────────────────────────────────
+Skuteczne zarządzanie cyklem życia danych:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie odpowiedzi merytoryczne są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 102
+────────────────────────────────────────────────────────────────────────────────
+Big Data, w charakterystyce: wartość (ang. value) oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → która odnosi się do użyteczności danych i praktycznej możliwości ich wykorzystania, a w konsekwencji generowania istotnej wartości dla organizacji
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 103
+────────────────────────────────────────────────────────────────────────────────
+Do cech charakterystycznych technologii przetwarzania we mgle (ang. Fog Computing) można zaliczyć: (V)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie odpowiedzi merytoryczne są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 104
+────────────────────────────────────────────────────────────────────────────────
+W pełnym cyklu życia danych, etap: Tworzenie lub gromadzenie danych:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → oznacza punkt wejścia dla procesów zarządzania danymi
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 105
+────────────────────────────────────────────────────────────────────────────────
+Typ chmury obliczeniowej: chmura prywatna (ang. private cloud) definiuje się jako:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → model chmury prywatnej, w przeciwieństwie do publicznej, oferuje zasoby obliczeniowe wykorzystywane przez jedną organizację
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 106
+────────────────────────────────────────────────────────────────────────────────
+Do kluczowych problemów w obszarze danych i systemów komputerowych można zaliczyć: (I)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie odpowiedzi merytoryczne są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 107
+────────────────────────────────────────────────────────────────────────────────
+Big Data, w charakterystyce: duży wolumen (ang. volume) oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → bardzo duży wolumen przetwarzanych danych wynika przede wszystkim z coraz szybszego przyrostu danych dostępnych w postaci cyfrowej, które mogą potencjalnie zostać wykorzystane na potrzeby przetwarzania
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 108
+────────────────────────────────────────────────────────────────────────────────
+Big Data, w charakterystyce: wiarygodność (ang. veracity) oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wynika z niskiej jakości pozyskiwanych danych masowych, a w szczególności z takich problemów, jak ich niekompletność oraz występujące w nich błędy i szumy
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 109
+────────────────────────────────────────────────────────────────────────────────
+Oprogramowanie systemowe (system software) to
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → zestaw programów tworzących środowisko pozwalające programom komputerowym na działanie
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 110
+────────────────────────────────────────────────────────────────────────────────
+Czy definicja pojęcia Big Data jest prawdziwa: big data rozumiane jest jako zbiory informacji, które są zbyt duże lub zbyt złożone, aby wykorzystywać standardowe metody ich przechowywania, przetwarzania i analizy:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → tak
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 111
+────────────────────────────────────────────────────────────────────────────────
+Współczesne systemy operacyjne składają się z: (I)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → jądra systemu, które rezyduje w pamięci operacyjnej komputera
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 112
+────────────────────────────────────────────────────────────────────────────────
+Systemy przetwarzania w chmurze mogą być zdefiniowane, jako dostęp na żądanie do:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → zasobów obliczeniowych serwerów fizycznych lub wirtualnych, przechowywania danych, możliwości sieciowych, narzędzi do tworzenia oprogramowania, narzędzi analitycznych za pośrednictwem Internetu
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 113
+────────────────────────────────────────────────────────────────────────────────
+W pełnym cyklu życia danych w etapie: Przechowywanie danych, które ze zdań oddaje jego charakter:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → Wdrożenie solidnych procesów tworzenia kopii zapasowych i odzyskiwania jest niezbędne do zabezpieczenia się przed utratą danych
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 114
+────────────────────────────────────────────────────────────────────────────────
+W obszarze zadań, z którymi ma do czynienia kadra zarządzająca domeną Business Intelligence jest:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → a. nadzór, rozwiązywanie zadań (problemów) dobrze ustrukturalizowanych (well-structured)
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 115
+────────────────────────────────────────────────────────────────────────────────
+W obszarze baz danych: Model relacyjnych baz danych opisuje się jako:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → Relacyjna baza danych przechowuje dane w relacjach, które są przez użytkowników postrzegane jako tabele. Każda relacja składa się z krotek, zwanych rekordami, oraz atrybutów, zwanych polami
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 116
+────────────────────────────────────────────────────────────────────────────────
+Pośród zadań, z którymi ma do czynienia kadra zarządzająca rozwiązywanie zadań (problemów) dobrze ustrukturalizowanych (well-structured), można zdefiniować jako:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → decyzje programowalne, które mają charakter rutynowy i powtarzalny oraz dla których opracowano ścisłe procedury służące do ich podejmowania
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 117
+────────────────────────────────────────────────────────────────────────────────
+Ze względu na zastosowane rozwiązania chmurowe można podzielić na siedem typów: (IV)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie merytoryczne odpowiedzi są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 118
+────────────────────────────────────────────────────────────────────────────────
+System zarządzania bazą danych (SZBD) (database management system, DBMS) to:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → uniwersalne oprogramowanie, które ułatwia definiowanie, konstruowanie, manipulowanie i udostępnianie baz danych dla aplikacji i użytkowników
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 119
+────────────────────────────────────────────────────────────────────────────────
+W celach polityki BI cel: Zwiększenie efektywności wykorzystania zasobów przedsiębiorstwa oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → d. wdrożenie procesów analitycznych, które będą wspierały decyzje i działania strategiczne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 120
+────────────────────────────────────────────────────────────────────────────────
+Bankowość elektroniczną w podziale na kategorie: typ modelu, model wielokanałowy (ang. bricks and clicks) definiuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → charakteryzuje się udostępnianiem przez bank klientowi wszystkich (lub najważniejszych) kanałów dystrybucji. Banki działające zgodnie a tym modelem wykorzystują, obok typowego kanału dystrybucji do których należy sieci placówek bankowych, także szereg elektronicznych kanałów dystrybucji produktów i usług
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 121
+────────────────────────────────────────────────────────────────────────────────
+Przetwarzanie brzegowe (ang. Edge Computing, EC) jest to:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → d. rozporoszona platforma obliczeniowa, dzięki której możliwy jest łatwiejszy dostęp do danych dla aplikacji działających w organizacji, a co za tym idzie przyspieszenie ich analizy i np. formułowania wniosków i podejmowania decyzji
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 122
+────────────────────────────────────────────────────────────────────────────────
+W obszarze systemów wirtualnej rzeczywistości, Systemy wirtualnej rzeczywistości niepochłaniającej (nieimmersyjna) (ang. non-immersive) charakteryzuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → ten typ VR odnosi się zazwyczaj do symulowanego środowiska 3D, do którego dostęp uzyskuje się za pomocą ekranu komputera. Środowisko może również generować dźwięk, w zależności od programu
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 123
+────────────────────────────────────────────────────────────────────────────────
+W obszarze systemów wirtualnej rzeczywistości, Systemy wirtualnej rzeczywistości w pełni pochłaniająca (ang. fully immersive) charakteryzuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → czasami nazywana także w pełni zanurzona, jest zrealizowana przy wykorzystaniu urządzania montowanego na głownie – gogle wirtualnej rzeczywistości (ang. head-mounted device, HMD) w celu odizolowania się od świata rzeczywistego i zwiększenia poczucia pochłonięcia (zanurzenia)
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 124
+────────────────────────────────────────────────────────────────────────────────
+Wśród podstawowych typów licencji (na oprogramowanie) licencja typu: shareware oznacza
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → gdy oferowany program jest rozpowszechniany za darmo z pewnym ograniczeniem, najczęściej czasowym lub funkcjonalnym; po upływie określonego w licencji czasu należy program wykupić lub zaprzestać używania; ewentualnie program trzeba wykupić w celu zwiększenia jego funkcjonalności
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 125
+────────────────────────────────────────────────────────────────────────────────
+Do cele polityki Business Intelligence należą:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → Uporządkowanie procesów zarządzania danymi, Wsparcie informacyjne dla obecnych i nowych procesów biznesowych w firmie, Zwiększenie efektywności wykorzystania zasobów przedsiębiorstwa
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 126
+────────────────────────────────────────────────────────────────────────────────
+W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: infrastruktura jako usługa (ang. Infrastructure as a Service, IaaS) charakteryzuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → realizowana jest z wykorzystaniem dostarczania kombinacji elementów: usług (hostingu), sprzętu i podstawowych usług niezbędnych do uruchomienia usługi chmury obliczeniowej
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 127
+────────────────────────────────────────────────────────────────────────────────
+Big Data charakteryzowane jest przez pojęcia:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → duży wolumen (ang. volume); szybkość zmian (ang. velocity); różnorodność (ang. variety); wiarygodność (ang. veracity); wartość (ang. valué); zmienność (ang. variability); kompleksowość (ang. complexity); wizualizację (ang. visualization)
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 128
+────────────────────────────────────────────────────────────────────────────────
+Wśród podstawowych typów licencji (na oprogramowanie) licencja typu: open-source oznacza
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → inaczej oprogramowanie wolne, oznacza pełne możliwości nie tylko korzystania z oprogramowania, lecz także jego modyfikacji
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 129
+────────────────────────────────────────────────────────────────────────────────
+Własność Hurtowni danych: Nieulotność danych oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → brak możliwości przeprowadzania zmian na danych już wprowadzonych do hurtowni.
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 130
+────────────────────────────────────────────────────────────────────────────────
+Do podstawowych typów licencji (na oprogramowanie) zalicza się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → komercyjna, shareware, freeware, open-source
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 131
+────────────────────────────────────────────────────────────────────────────────
+W obszarze bezpieczeństwa systemów komputerowych atrybut: autentyczność oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → gwarancja, iż osoba autoryzująca transakcję jest faktycznie tą, za kogo się podaj
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 132
+────────────────────────────────────────────────────────────────────────────────
+Sposób działania hurtowni danych obejmuje etapy: (II)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie odpowiedzi merytorycznych są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 133
+────────────────────────────────────────────────────────────────────────────────
+Czy definicja pojęcia Big Data jest prawdziwa: termin big data odniosła do zbiorów danych, których rozmiary przekraczają możliwości typowych narzędzi bazodanowych w zakresie gromadzenia, przechowywania, zarządzania i analizowania tych danych.
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → tak
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 134
+────────────────────────────────────────────────────────────────────────────────
+Big Data, w charakterystyce: kompleksowość (ang. complexity) oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wynika zaś z faktu, że duże zbiory danych pochodzące z wielu źródeł wymagają łączenia, dopasowywania, czyszczenia i przekształcania
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 135
+────────────────────────────────────────────────────────────────────────────────
+O oprogramowaniu generyczne mówi się
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → gdy jest wytwarzane przez firmy komputerowe i oferowane do sprzedaży
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 136
+────────────────────────────────────────────────────────────────────────────────
+Typ chmury obliczeniowej: chmura społecznościowa (ang. community cloud) definiuje się jako:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → jest infrastrukturą współdzieloną przez klika organizacji. W rozwiązaniu tym wspierana jest konkretna społeczność mająca wspólne cechy, do których można zaliczyć: cele organizacyjne, wymagania biznesowe, wymagania kompatybilności, jurysdykcję czy względy polityczne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 137
+────────────────────────────────────────────────────────────────────────────────
+Pełny cykl życia danych obejmuje:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → tworzenie lub gromadzenie danych, przechowywanie danych, użycie danych, przechowywanie i archiwizacja danych, usuwanie i wycofywanie danych
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 138
+────────────────────────────────────────────────────────────────────────────────
+Ze względu na zastosowane rozwiązania chmurowe można podzielić na następujące typy: (III)
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → wszystkie merytoryczne odpowiedzi są poprawne
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 139
+────────────────────────────────────────────────────────────────────────────────
+Bankowość elektroniczna dzieli się na:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → bankowość internetowa, bankowość terminalowa, bankowość telefoniczna, bankowość modemowa, bankowość telewizyjna, bankowość mobilna
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 140
+────────────────────────────────────────────────────────────────────────────────
+Czy zdanie „Wykorzystywanie technologii analitycznych może stać się kluczowym elementem do uzyskiwania trwałej przewagi konkurencyjnej” jest prawdziwe?
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → prawdziwe
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 141
+────────────────────────────────────────────────────────────────────────────────
+W obszarze bezpieczeństwa systemów komputerowych atrybut: poufność oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → gwarancja, iż dostęp do zbieranych, przetwarzanych i przechowywanych danych w konkretnym systemie mają tylko i wyłącznie osoby do tego uprawnione
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 142
+────────────────────────────────────────────────────────────────────────────────
+W obszarze bezpieczeństwa systemów komputerowych atrybut: niezawodność oznacza:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → gwarancja, że system działa w sposób taki jak się od niego oczekuje
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 143
+────────────────────────────────────────────────────────────────────────────────
+Która definicja pojęcia dane jest poprawna?
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → to fakty, zdarzenia, transakcje, które zostały zapisane. Stanowią one surowy materiał wejściowy, z którego produkowane są informacje
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 144
+────────────────────────────────────────────────────────────────────────────────
+W pełnym cyklu życia danych, etap: Przechowywanie danych:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → a. etap obejmuje przechowywanie danych w bazach danych, magazynach danych, jeziorach danych lub rozwiązaniach do przechowywania w chmurze i przetwarzanie ich w celu uzyskania użytecznych informacji
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE 145
+────────────────────────────────────────────────────────────────────────────────
+W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: mobilność jako usługa (ang. Mobility as a Service, MaaS) charakteryzuje się:
+
+✓ POPRAWNA ODPOWIEDŹ:
+  → celem tego typu rozwiązań jest dostarczenie w jednej aplikacji możliwości wyznaczenia różnych środków transportu od startu podróży do końca

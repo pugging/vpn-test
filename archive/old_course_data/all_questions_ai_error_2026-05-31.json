@@ -1,0 +1,118 @@
+[
+  {
+    "page": 1,
+    "question": "Pytanie 1: E-marketing to:",
+    "options": [
+      "a.\nwyłącznie płatna reklama w mediach społecznościowych",
+      "b.\nproces planowania, organizowania i realizacji działań marketingowych w Internecie, którego celem jest zaspokojenie potrzeb klientów przy równoczesnym osiąganiu celów organizacji",
+      "c.\ntechniczna optymalizacja serwera www",
+      "d.\nsprzedaż osobista prowadzona wyłącznie offline"
+    ],
+    "ai_answer": "Error: GEMINI_API_KEY не задан. Добавь его в .env или переменную окружения."
+  },
+  {
+    "page": 1,
+    "question": "Pytanie 2: Stary model procesu decyzyjnego nabywcy obejmuje:",
+    "options": [
+      "a.\nświadomość",
+      "b.\nposzukiwanie informacji",
+      "c.\nocenę alternatyw",
+      "d.\nzakup",
+      "e.\nambasadorstwo jako osobny etap"
+    ],
+    "ai_answer": "Error: GEMINI_API_KEY не задан. Добавь его в .env или переменную окружения."
+  },
+  {
+    "page": 1,
+    "question": "Pytanie 3: W nowym modelu po etapie świadomości pojawiają się:",
+    "options": [
+      "a.\nzainteresowanie",
+      "b.\nzakup",
+      "c.\nużytkowanie",
+      "d.\nambasadorstwo",
+      "e.\nmagazynowanie"
+    ],
+    "ai_answer": "Error: GEMINI_API_KEY не задан. Добавь его в .env или переменную окружения."
+  },
+  {
+    "page": 1,
+    "question": "Pytanie 4: Do specyfiki promocji online należą:",
+    "options": [
+      "a.\nolbrzymi zasięg",
+      "b.\ndwustronny, interaktywny kontakt z konsumentem",
+      "c.\nmierzalność",
+      "d.\nbrak możliwości targetowania",
+      "e.\nograniczenie do jednego miejsca i czasu"
+    ],
+    "ai_answer": "Error: GEMINI_API_KEY не задан. Добавь его в .env или переменную окружения."
+  },
+  {
+    "page": 1,
+    "question": "Pytanie 5: Model PESO obejmuje media:",
+    "options": [
+      "a.\npaid",
+      "b.\nearned",
+      "c.\nshared",
+      "d.\nowned",
+      "e.\noffline"
+    ],
+    "ai_answer": "Error: GEMINI_API_KEY не задан. Добавь его в .env или переменную окружения."
+  },
+  {
+    "page": 1,
+    "question": "Pytanie 6: SEM obejmuje:",
+    "options": [
+      "a.\nSEO",
+      "b.\npaid search",
+      "c.\nwyłącznie e-mail marketing",
+      "d.\ndruk katalogów"
+    ],
+    "ai_answer": "Error: GEMINI_API_KEY не задан. Добавь его в .env или переменную окружения."
+  },
+  {
+    "page": 1,
+    "question": "Pytanie 7: Retargeting polega na:",
+    "options": [
+      "a.\nwysyłaniu tej samej wiadomości do całej bazy bez segmentacji",
+      "b.\nponownym docieraniu z reklamą do osób, które były już na stronie www lub wykonały określoną akcję",
+      "c.\nwyłącznie pozycjonowaniu organicznym strony",
+      "d.\nzmianie logo marki w mediach społecznościowych"
+    ],
+    "ai_answer": "Error: GEMINI_API_KEY не задан. Добавь его в .env или переменную окружения."
+  },
+  {
+    "page": 1,
+    "question": "Pytanie 8: Kryteria wyboru influencerów to między innymi:",
+    "options": [
+      "a.\ndopasowanie do grupy docelowej",
+      "b.\nwiarygodność w odniesieniu do danego tematu",
+      "c.\npoziom zaangażowania",
+      "d.\nbrak autentyczności obserwujących",
+      "e.\nzupełny brak zgodności z wartościami marki"
+    ],
+    "ai_answer": "Error: GEMINI_API_KEY не задан. Добавь его в .env или переменную окружения."
+  },
+  {
+    "page": 1,
+    "question": "Pytanie 9: Do KPI na etapie zainteresowania należą:",
+    "options": [
+      "a.\nliczba kliknięć",
+      "b.\nliczba komentarzy",
+      "c.\nCTR",
+      "d.\nCPC",
+      "e.\nstan magazynowy"
+    ],
+    "ai_answer": "Error: GEMINI_API_KEY не задан. Добавь его в .env или переменную окружения."
+  },
+  {
+    "page": 1,
+    "question": "Pytanie 10: Advocacy rate to:",
+    "options": [
+      "a.\nkoszt jednego kliknięcia w reklamę",
+      "b.\nliczba użytkowników, którzy udostępnili wpis, podzielona przez liczbę użytkowników, którzy post zobaczyli",
+      "c.\nliczba wyświetleń reklamy w modelu CPM",
+      "d.\nliczba wszystkich użytkowników Internetu w kraju"
+    ],
+    "ai_answer": "Error: GEMINI_API_KEY не задан. Добавь его в .env или переменную окружения."
+  }
+]

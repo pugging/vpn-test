@@ -1,0 +1,112 @@
+[
+  {
+    "page": 29,
+    "question": "W pełnym cyklu życia danych, etap: Przechowywanie i archiwizacja danych:",
+    "options": [
+      "a.\netap ten obejmuje analizowane w celu wydobycia informacji, które wypływają na strategie i operacje biznesowe",
+      "b.\nobejmuje przenoszenie danych do bezpiecznego środowiska pamięci masowej",
+      "c.\netap obejmuje przechowywanie danych w bazach danych, magazynach danych, jeziorach danych lub rozwiązaniach do przechowywania w chmurze i przetwarzanie ich w celu uzyskania użytecznych informacji",
+      "d.\nobejmuje bezpieczne usuwanie danych, które nie są już potrzebne lub przekroczyły okres przechowywania"
+    ],
+    "ai_answer": "etap obejmuje przechowywanie danych w bazach danych, magazynach danych, jeziorach danych lub rozwiązaniach do przechowywania w chmurze i przetwarzanie ich w celu uzyskania użytecznych informacji"
+  },
+  {
+    "page": 44,
+    "question": "W obszarze bezpieczeństwa systemów komputerowych atrybut: dostępność oznacza:",
+    "options": [
+      "a.\ngwarancja, że system działa w sposób taki jak się od niego oczekuje",
+      "b.\ngwarancja, iż dane przesyłane w czasie transakcji elektronicznej nie zostaną przez nikogo zmodyfikowane",
+      "c.\ngwarancja, iż dostęp do zbieranych, przetwarzanych i przechowywanych danych w konkretnym systemie mają tylko i wyłącznie osoby do tego uprawnione",
+      "d.\ngwarancja stałego dostępu do systemu bankowości elektronicznej opartego na rozwiązaniu autoryzującym"
+    ],
+    "ai_answer": "gwarancja, że system działa w sposób taki jak się od niego oczekuje"
+  },
+  {
+    "page": 49,
+    "question": "W obszarze systemów wirtualnej rzeczywistości, Systemy wirtualnej rzeczywistości zbiorowej (ang. collaborative) charakteryzuje się:",
+    "options": [
+      "a.\nczasami nazywana także w pełni zanurzona, jest zrealizowana przy wykorzystaniu urządzania montowanego na głownie – gogle wirtualnej rzeczywistości (ang. head-mounted device, HMD) w celu odizolowania się od świata rzeczywistego i zwiększenia poczucia pochłonięcia (zanurzenia)",
+      "b.\nten typ VR odnosi się zazwyczaj do symulowanego środowiska 3D, do którego dostęp uzyskuje się za pomocą ekranu komputera. Środowisko może również generować dźwięk, w zależności od programu",
+      "c.\nrozwiązanie to, chociaż spełnia pierwsze cztery z kryteriów definiujących wirtualną rzeczywistość (wiarygodne, interaktywne, stworzone komputerowo i możliwe do eksploracji), ale nie spełniają piątego - nie jest w pełni immersyjna",
+      "d.\nwykorzystują duże projektory lub ekrany, które otaczają użytkownika. Mają swoje zastosowanie, gdy potrzebna jest współpraca wielu użytkowników"
+    ],
+    "ai_answer": "wykorzystują duże projektory lub ekrany, które otaczają użytkownika. Mają swoje zastosowanie, gdy potrzebna jest współpraca wielu użytkowników"
+  },
+  {
+    "page": 64,
+    "question": "Współczesne systemy operacyjne składają się z: (III)",
+    "options": [
+      "a.\nprogram komputerowy wraz z plikami konfiguracyjnymi",
+      "b.\nsystemu plików, definiujący sposób zapisu struktury danych na nośniku",
+      "c.\nwszystkie odpowiedzi merytoryczne są poprawne",
+      "d.\nniskopoziomowego języki programowania"
+    ],
+    "ai_answer": "wszystkie odpowiedzi merytoryczne są poprawne"
+  },
+  {
+    "page": 85,
+    "question": "Typ chmury obliczeniowej: chmura internetowa (ang. internet cloud) definiuje się jako:",
+    "options": [
+      "a.\nw tym modelu możliwe jest korzystnie z usług więcej niż jednego dostawcy chmury publicznej",
+      "b.\nto rodzaj infrastruktury, która umożliwia przetwarzanie danych blisko źródła ich powstawania. Rozwiązanie to jest istotne w kontekście technologii Internetu rzeczy i technologii 5G",
+      "c.\ndefinicja chmury internetowej nie została jeszcze ostatecznie sformułowana ze względu na fakt, iż producenci rozwiązań dodają nowe funkcjonalności",
+      "d.\njest definiowana jako grupa usług obliczeniowych oferowanych przez różnych dostawców dla innych firm z wykorzystaniem publicznego Internetu"
+    ],
+    "ai_answer": "jest definiowana jako grupa usług obliczeniowych oferowanych przez różnych dostawców dla innych firm z wykorzystaniem publicznego Internetu"
+  },
+  {
+    "page": 99,
+    "question": "W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: platforma jako usługa (ang. Platform as a Service, PaaS) charakteryzuje się:",
+    "options": [
+      "a.\njest definiowana, jako udostępnianie infrastruktury tak by klient mógł wdrożyć własną infrastrukturę chmurową",
+      "b.\ncelem tego typu rozwiązań jest dostarczenie w jednej aplikacji możliwości wyznaczenia różnych środków transportu od startu podróży do końca",
+      "c.\nw modelu tym dostarczane jest rozwiązanie, które umożliwia integrację aplikacji i danych niezależnie od tego, gdzie się one fizycznie znajdują",
+      "d.\nrealizowana jest z wykorzystaniem dostarczania kombinacji elementów: usług (hostingu), sprzętu i podstawowych usług niezbędnych do uruchomienia usługi chmury obliczeniowej"
+    ],
+    "ai_answer": "w modelu tym dostarczane jest rozwiązanie, które umożliwia integrację aplikacji i danych niezależnie od tego, gdzie się one fizycznie znajdują"
+  },
+  {
+    "page": 114,
+    "question": "W obszarze zadań, z którymi ma do czynienia kadra zarządzająca domeną Business Intelligence jest:",
+    "options": [
+      "a.\nnadzór, rozwiązywanie zadań (problemów) dobrze ustrukturalizowanych (well-structured)",
+      "b.\nżadna odpowiedź nie jest poprawna",
+      "c.\nnadzór, rozwiązywanie zadań (problemów) źle ustrukturalizowanych (ill-structured)",
+      "d.\nwszystkie odpowiedzi są poprawne"
+    ],
+    "ai_answer": "nadzór, rozwiązywanie zadań (problemów) źle ustrukturalizowanych (ill-structured)"
+  },
+  {
+    "page": 119,
+    "question": "W celach polityki BI cel: Zwiększenie efektywności wykorzystania zasobów przedsiębiorstwa oznacza:",
+    "options": [
+      "a.\njakiej informacji potrzebują pracownicy, aby podejmowali możliwie najlepsze decyzje",
+      "b.\njakie informacje zbierać, jak je przechowywać i kto i na jakich zasadach powinien mieć do nich dostęp",
+      "c.\nżadna odpowiedź merytoryczna nie jest poprawna",
+      "d.\nwdrożenie procesów analitycznych, które będą wspierały decyzje i działania strategiczne"
+    ],
+    "ai_answer": "jakiej informacji potrzebują pracownicy, aby podejmowali możliwie najlepsze decyzje"
+  },
+  {
+    "page": 121,
+    "question": "Przetwarzanie brzegowe (ang. Edge Computing, EC) jest to:",
+    "options": [
+      "a.\nrozporoszona platforma obliczeniowa, dzięki której możliwy jest łatwiejszy dostęp do informacji dla aplikacji działających w organizacji, a co za tym idzie przyspieszenie ich analizy i np. formułowania wniosków i podejmowania decyzji",
+      "b.\nzdecentralizowaną infrastrukturą informatyczną, w której dane, ich przetwarzanie i przechowywanie oraz aplikacje są rozproszone w optymalnych lokalizacjach pomiędzy źródłem danych a chmurą",
+      "c.\nscentralizowana platforma obliczeniowa, dzięki której możliwy jest łatwiejszy dostęp do danych dla aplikacji działających w organizacji, a co za tym idzie przyspieszenie ich analizy i np. formułowania wniosków i podejmowania decyzji",
+      "d.\nrozporoszona platforma obliczeniowa, dzięki której możliwy jest łatwiejszy dostęp do danych dla aplikacji działających w organizacji, a co za tym idzie przyspieszenie ich analizy i np. formułowania wniosków i podejmowania decyzji"
+    ],
+    "ai_answer": "zdecentralizowaną infrastrukturą informatyczną, w której dane, ich przetwarzanie i przechowywanie oraz aplikacje są rozproszone w optymalnych lokalizacjach pomiędzy źródłem danych a chmurą"
+  },
+  {
+    "page": 144,
+    "question": "W pełnym cyklu życia danych, etap: Przechowywanie danych:",
+    "options": [
+      "a.\netap obejmuje przechowywanie danych w bazach danych, magazynach danych, jeziorach danych lub rozwiązaniach do przechowywania w chmurze i przetwarzanie ich w celu uzyskania użytecznych informacji",
+      "b.\netap ten obejmuje analizowane w celu wydobycia informacji, które wypływają na strategie i operacje biznesowe",
+      "c.\nobejmuje bezpieczne usuwanie danych, które nie są już potrzebne lub przekroczyły okres przechowywania",
+      "d.\nobejmuje przenoszenie danych do bezpiecznego środowiska pamięci masowej"
+    ],
+    "ai_answer": "obejmuje przenoszenie danych do bezpiecznego środowiska pamięci masowej"
+  }
+]

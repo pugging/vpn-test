@@ -1,0 +1,38 @@
+# PDF page 023: Reklama online – retargeting
+
+Sposób targetowania reklamy, w
+którym docieramy ponownie do osób,
+które były już na naszej stronie www i
+/ lub wykonały określoną akcję, np.
+UZYTKOWNIK WCHODZI NA UZYTKOWNIK KONTYNUUJE BANNERY REKLAMODAWCY
+dodały produkty do koszyka, ale nie STRONE ALE NIE DOKONUJE NAWIGACJE W INTERNECIE Z WYSWIETLAJA SIE NA INNYCH
+sfinalizowały transakcji. ZAKUPU ZAPISANYM PLIKIEM COOKIE STRONACH I ZACHECAJA DO ZAKUPU
+Platforma, która realizuje retargeting
+(np. DSP lub dedykowane narzędzie do
+retargetingu) oznacza użytkowników
+przy pomocy pliku cookie i jest w
+stanie rozpoznać go kupując reklamę.
+Zaawansowane narzędzia do
+retargetingu umożliwiają personalizację
+kreacji, czyli wyświetlenie
+użytkownikowi konkretnej treści np.
+oglądanego ostatnio produktu.
+Odmiany: site/search/email/social
+retargeting
+Źródło: Opracowanie własne na podstawie https://programmatic.pl/slownik-rtb/ 50
+Reklama online – modele rozliczeń za emisję
+CEL
+FLAT FEE – emisja reklamy w określonym czasie np. na stronie głównej
+Świadomościowy / portalu na tydzień. Najmniej korzystny dla reklamodawcy (brak gwarancji
+wizerunkowy wyświetlenia reklamy określonej liczbie użytkowników).
+Dążenie do maksymalizacji zasięgu w
+grupie docelowej
+CPM (Cost per mille) – koszt za 1.000 odsłon. Wykorzystywany głównie w
+kampaniach mających na celu budowanie świadomość i wizerunku marki.
+Reklamodawca płaci za liczbę odsłon, ale nie wie ilu internautów zauważy
+jego reklamę.
+Sprzedażowy
+Dążenie do minimalizacji kosztów
+pozyskania klienta
+Źródło: Opracowanie własne na podstawie: Kaznowski D. (2007). Nowy m arketing w internecie. W arszawa: Difin; M iotk, A. (2016) Nowy PR. Jak internet zm ienil public
+relations. Lublin: Słowa i M yśli.; Bonek, T. i Sm aga, M . (2013). Biznes na Facebooku i nie tylko. W arszawa: Oficyna a W olters Kluwer business.

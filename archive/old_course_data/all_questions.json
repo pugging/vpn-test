@@ -1,0 +1,1597 @@
+[
+  {
+    "page": 1,
+    "question": "Bankowość elektroniczna to:",
+    "options": [
+      "a.\nkompleksowe, realizowane w formie zdalnej rozwiązanie z pogranicza zarządzania i informatyki, skierowane do szeroko rozumianego klienta usług bankowych, nie tylko obsługujące, ale i wspomagające zarządzanie jego finansami",
+      "b.\nkompleksowe, realizowane w formie zdalnej rozwiązanie z pogranicza zarządzania i informatyki, skierowane do klientów indywidualnych, nie tylko obsługujące, ale i wspomagające zarządzanie jego finansami",
+      "c.\nkompleksowe, realizowane w formie zdalnej rozwiązanie z pogranicza zarządzania i informatyki, skierowane do klientów indywidualnych, przeznaczone do realizacji płatności",
+      "d.\ntrudno powiedzieć"
+    ],
+    "ai_answer": "kompleksowe, realizowane w formie zdalnej rozwiązanie z pogranicza zarządzania i informatyki, skierowane do szeroko rozumianego klienta usług bankowych, nie tylko obsługujące, ale i wspomagające zarządzanie jego finansami"
+  },
+  {
+    "page": 2,
+    "question": "W procesie ETL, Ekstrakcja danych (data extracting lub data acquisition)",
+    "options": [
+      "a.\nżadna z odpowiedzi merytorycznych nie jest poprawa",
+      "b.\nczyli przekształcanie, oznacza najczęściej uśrednianie oczyszczonych danych do postaci wymaganych przez hurtownię",
+      "c.\noznacza pobieranie danych z różnych źródeł w celu zasilania hurtowni danych",
+      "d.\ninaczej zwane płukaniem danych, oznacza usuwanie nadmiarowości czy też niejednoznaczności pobranych danych"
+    ],
+    "ai_answer": "oznacza pobieranie danych z różnych źródeł w celu zasilania hurtowni danych"
+  },
+  {
+    "page": 3,
+    "question": "W obszarze systemów wirtualnej rzeczywistości, Systemy wirtualnej rzeczywistości częściowo pochłaniająca (ang. semi-immersive) charakteryzuje się:",
+    "options": [
+      "a.\nten typ VR odnosi się zazwyczaj do symulowanego środowiska 3D, do którego dostęp uzyskuje się za pomocą ekranu komputera. Środowisko może również generować dźwięk, w zależności od programu",
+      "b.\nwykorzystują duże projektory lub ekrany, które otaczają użytkownika. Mają swoje zastosowanie, gdy potrzebna jest współpraca wielu użytkowników",
+      "c.\nrozwiązanie to, chociaż spełnia pierwsze cztery z kryteriów definiujących wirtualną rzeczywistość (wiarygodne, interaktywne, stworzone komputerowo i możliwe do eksploracji), ale nie spełniają piątego - nie jest w pełni immersyjna",
+      "d.\nczasami nazywana także w pełni zanurzona, jest zrealizowana przy wykorzystaniu urządzania montowanego na głownie – gogle wirtualnej rzeczywistości (ang. head-mounted device, HMD) w celu odizolowania się od świata rzeczywistego i zwiększenia poczucia pochłonięcia (zanurzenia)"
+    ],
+    "ai_answer": "wykorzystują duże projektory lub ekrany, które otaczają użytkownika. Mają swoje zastosowanie, gdy potrzebna jest współpraca wielu użytkowników"
+  },
+  {
+    "page": 4,
+    "question": "W obszarze rozwiązań chmury obliczeniowej, do modeli usług należą: (III)",
+    "options": [
+      "a.\ninfrastruktura jako usługa (ang. Infrastructure as a Service, IaaS)",
+      "b.\nwszystkie odpowiedzi merytoryczne są poprawne",
+      "c.\nmobilność jako usługa (ang. Mobility as a Service, MaaS)",
+      "d.\nintegracja aplikacji jako usługa (ang. Integration Platform as a Service, IPaas)"
+    ],
+    "ai_answer": "wszystkie odpowiedzi merytoryczne są poprawne"
+  },
+  {
+    "page": 5,
+    "question": "W pełnym cyklu życia danych w etapie: Usuwanie i wycofywanie danych, które ze zdań oddaje jego charakter:",
+    "options": [
+      "a.\nOrganizacje muszą ustalić jasne wytyczne dotyczące tego, jakie dane powinny być archiwizowane i jak długo powinny być przechowywane",
+      "b.\nWdrożenie solidnych procesów tworzenia kopii zapasowych i odzyskiwania jest niezbędne do zabezpieczenia się przed utratą danych",
+      "c.\nWłaściwe zasady użytkowania pomagają maksymalizować wartość uzyskaną z danych, jednocześnie minimalizując ryzyko związane z nieautoryzowanym dostępem lub niewłaściwym użyciem",
+      "d.\nSkuteczne praktyki usuwania zapobiegają nieautoryzowanemu odzyskiwaniu poufnych informacji i pomagają organizacjom skutecznie zarządzać kosztami przechowywania"
+    ],
+    "ai_answer": "Skuteczne praktyki usuwania zapobiegają nieautoryzowanemu odzyskiwaniu poufnych informacji i pomagają organizacjom skutecznie zarządzać kosztami przechowywania"
+  },
+  {
+    "page": 6,
+    "question": "Model danych to:",
+    "options": [
+      "a.\nwszystkie odpowiedzi merytoryczne są poprawne",
+      "b.\nzbiór ogólnych zasad opisu i posługiwania się danymi w bazie danych",
+      "c.\nzbiór szczegółowych zasad opisu i posługiwania się danymi w bazie danych",
+      "d.\nżadna z odpowiedzi merytorycznych nie jest poprawa"
+    ],
+    "ai_answer": "zbiór ogólnych zasad opisu i posługiwania się danymi w bazie danych"
+  },
+  {
+    "page": 7,
+    "question": "W kontekście udostępniania bankowości elektronicznej wyodrębnia się modele banków:",
+    "options": [
+      "a.\ntylko: model wielokanałowy, model banku wirtualnego, model banku–supermarketu finansowego, model internetowego banku niszowego",
+      "b.\ntylko: model wielokanałowy, model banku wirtualnego, model internetowego supermarketu finansowo-usługowego, model internetowego banku niszowego",
+      "c.\ntylko: model wielokanałowy, model banku wirtualnego, model banku–supermarketu finansowego, model internetowego supermarketu finansowo-usługowego",
+      "d.\nmodel wielokanałowy, model banku wirtualnego, model banku–supermarketu finansowego, model internetowego supermarketu finansowo-usługowego, model internetowego banku niszowego"
+    ],
+    "ai_answer": "model wielokanałowy, model banku wirtualnego, model banku–supermarketu finansowego, model internetowego supermarketu finansowo-usługowego, model internetowego banku niszowego"
+  },
+  {
+    "page": 8,
+    "question": "Do typów rzeczywistości wirtualnej należą:",
+    "options": [
+      "a.\nwszystkie merytoryczne odpowiedzi są poprawne",
+      "b.\nczęściowo pochłaniająca (ang. semi-immersive)",
+      "c.\nw pełni pochłaniająca (ang. fully immersive)",
+      "d.\nniepochłaniająca (ang. non-immersive)"
+    ],
+    "ai_answer": "wszystkie merytoryczne odpowiedzi są poprawne"
+  },
+  {
+    "page": 9,
+    "question": "W celach polityki BI cel: Uporządkowanie procesów zarządzania danymi oznacza:",
+    "options": [
+      "a.\njakie informacje zbierać, jak je przechowywać i kto i na jakich zasadach powinien mieć do nich dostęp",
+      "b.\njakiej informacji potrzebują pracownicy, aby podejmowali możliwie najlepsze decyzje",
+      "c.\nżadna odpowiedź merytoryczna nie jest poprawna",
+      "d.\nwdrożenie procesów analitycznych, które będą wspierały decyzje i działania strategiczne"
+    ],
+    "ai_answer": "jakie informacje zbierać, jak je przechowywać i kto i na jakich zasadach powinien mieć do nich dostęp"
+  },
+  {
+    "page": 10,
+    "question": "O oprogramowaniu dedykowanym mówi się",
+    "options": [
+      "a.\nwszystkie odpowiedzi merytoryczne są poprawne",
+      "b.\ngdy jest ono pisane na zamówienie dla konkretnej organizacji",
+      "c.\ngdy jest wytwarzane przez firmy komputerowe i oferowane do sprzedaży",
+      "d.\ntrudno powiedzieć"
+    ],
+    "ai_answer": "gdy jest ono pisane na zamówienie dla konkretnej organizacji"
+  },
+  {
+    "page": 11,
+    "question": "W terminologia bezpieczeństwa komputerowego pojęcie: Zasób systemu (aktywa, dobro) (ang. system resource, asset) oznacza:",
+    "options": [
+      "a.\nŻadna z merytorycznych odpowiedzi nie jest poprawna",
+      "b.\nWszelkiego rodzaju złośliwe (nikczemne) działanie, mające na celu gromadzenie, uszkodzenie, unieruchomienie, pogorszenie lub zniszczenie zasobów systemu informacyjnego lub samych informacji",
+      "c.\nMiara narażenia danej jednostki na potencjalne okoliczności lub zdarzenie i zazwyczaj funkcja 1) szkodliwego wpływu, jaki wystąpienie takich okoliczności lub zdarzeń może wywołać oraz 2) prawdopodobieństwo ich wystąpienia",
+      "d.\nGłówna aplikacja, ogólny system wspomagania, program o dużym znaczeniu, instalacja fizyczna, system o krytycznym znaczeniu dla misji, personel, wyposażenie lub grupa logicznie powiązanych systemów"
+    ],
+    "ai_answer": "Główna aplikacja, ogólny system wspomagania, program o dużym znaczeniu, instalacja fizyczna, system o krytycznym znaczeniu dla misji, personel, wyposażenie lub grupa logicznie powiązanych systemów"
+  },
+  {
+    "page": 12,
+    "question": "Przetwarzania we mgle, mgła obliczeniowa (fog networking lub fogging) służy do:",
+    "options": [
+      "a.\nrozporoszona platforma obliczeniowa, dzięki której możliwy jest łatwiejszy dostęp do danych dla aplikacji działających w organizacji, a co za tym idzie przyspieszenie ich analizy i np. formułowania wniosków i podejmowania decyzji",
+      "b.\nscentralizowaną infrastrukturą informatyczną, w której dane, ich przetwarzanie i przechowywanie oraz aplikacje są rozproszone w optymalnych lokalizacjach pomiędzy źródłem danych a chmurą",
+      "c.\nscentralizowana platforma obliczeniowa, dzięki której możliwy jest łatwiejszy dostęp do danych dla aplikacji działających w organizacji, a co za tym idzie przyspieszenie ich analizy i np. formułowania wniosków i podejmowania decyzji",
+      "d.\nzdecentralizowaną infrastrukturą informatyczną, w której dane, ich przetwarzanie i przechowywanie oraz aplikacje są rozproszone w optymalnych lokalizacjach pomiędzy źródłem danych a chmurą"
+    ],
+    "ai_answer": "zdecentralizowaną infrastrukturą informatyczną, w której dane, ich przetwarzanie i przechowywanie oraz aplikacje są rozproszone w optymalnych lokalizacjach pomiędzy źródłem danych a chmurą"
+  },
+  {
+    "page": 13,
+    "question": "W pełnym cyklu życia danych w etapie: Przechowywanie i archiwizacja danych, które ze zdań oddaje jego charakter:",
+    "options": [
+      "a.\nWdrożenie solidnych procesów tworzenia kopii zapasowych i odzyskiwania jest niezbędne do zabezpieczenia się przed utratą danych",
+      "b.\nOrganizacje muszą ustalić jasne wytyczne dotyczące tego, jakie dane powinny być archiwizowane i jak długo powinny być przechowywane",
+      "c.\nWłaściwe zasady użytkowania pomagają maksymalizować wartość uzyskaną z danych, jednocześnie minimalizując ryzyko związane z nieautoryzowanym dostępem lub niewłaściwym użyciem",
+      "d.\nTa początkowa faza jest krytyczna, ponieważ jakość i trafność zebranych danych stanowią podstawę dla kolejnych etapów"
+    ],
+    "ai_answer": "Organizacje muszą ustalić jasne wytyczne dotyczące tego, jakie dane powinny być archiwizowane i jak długo powinny być przechowywane"
+  },
+  {
+    "page": 14,
+    "question": "W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: pulpit jako usługa (ang. Desktop as a Service, DaaS) charakteryzuje się:",
+    "options": [
+      "a.\nto rozwiązanie komunikacyjne dla przedsiębiorstw zlecane na zewnątrz, które można dzierżawić od jednego dostawcy",
+      "b.\nurządzenie jako usługa oparta na subskrypcji, która zapewnia klientom szeroką gamę urządzeń końcowych i wsparcie w zarządzaniu pomocą techniczną razem w pakiecie",
+      "c.\ndzięki wykorzystaniu HTML 5 użytkownik może korzystać z wirtualnego komputera stacjonarnego za pośrednictwem chmury",
+      "d.\nto usługa polegająca na przekazaniu wyspecjalizowanej firmie serwerów lub innych urządzań teleinformatycznych do dedykowanych i specjalnie dostosowanych do tego celu centrów danych (ang. data center)"
+    ],
+    "ai_answer": "dzięki wykorzystaniu HTML 5 użytkownik może korzystać z wirtualnego komputera stacjonarnego za pośrednictwem chmury"
+  },
+  {
+    "page": 15,
+    "question": "System operacyjny (operating system) jest:",
+    "options": [
+      "a.\nkluczowym oprogramowaniem systemowym, które kontroluje wykonywanie programów komputerowych, stanowiąc interfejs między użytkownikiem a zasobami sprzętowymi komputer",
+      "b.\ntrudno powiedzieć",
+      "c.\nprogram komputerowy wraz z plikami konfiguracyjnymi, niezbędnymi do prawidłowego funkcjonowania programu",
+      "d.\nwszystkie odpowiedzi merytoryczne są poprawne"
+    ],
+    "ai_answer": "kluczowym oprogramowaniem systemowym, które kontroluje wykonywanie programów komputerowych, stanowiąc interfejs między użytkownikiem a zasobami sprzętowymi komputer"
+  },
+  {
+    "page": 16,
+    "question": "Wśród podstawowych typów licencji (na oprogramowanie) licencja typu: komercyjna oznacza",
+    "options": [
+      "a.\ngdy oferowany program jest rozpowszechniany za darmo z pewnym ograniczeniem, najczęściej czasowym lub funkcjonalnym; po upływie określonego w licencji czasu należy program wykupić lub zaprzestać używania; ewentualnie program trzeba wykupić w celu zwiększenia jego funkcjonalności",
+      "b.\nkiedy programy są oferowane za darmo, ale użytkownik nie może ich modyfikować",
+      "c.\ninaczej oprogramowanie wolne, oznacza pełne możliwości nie tylko korzystania z oprogramowania, lecz także jego modyfikacji",
+      "d.\noznaczająca, że wraz z zakupem użytkownik nabywa prawo do użytkowania programu, ale najczęściej nie może go samodzielnie modyfikować"
+    ],
+    "ai_answer": "oznaczająca, że wraz z zakupem użytkownik nabywa prawo do użytkowania programu, ale najczęściej nie może go samodzielnie modyfikować"
+  },
+  {
+    "page": 17,
+    "question": "Do cech charakterystycznych technologii przetwarzania we mgle (ang. Fog Computing) można zaliczyć: (I)",
+    "options": [
+      "a.\nbliskość danych i użytkowników końcowych",
+      "b.\nhierarchiczna organizacja struktury",
+      "c.\nbliska lokalizacja krawędzi",
+      "d.\nwszystkie odpowiedzi merytoryczne są poprawne"
+    ],
+    "ai_answer": "wszystkie odpowiedzi merytoryczne są poprawne"
+  },
+  {
+    "page": 18,
+    "question": "Czy definicja pojęcia Big Data jest prawdziwa: traktują big data jako zbiory danych, którymi nie można zarządzać za pomocą obecnych metod eksploracji lub narzędzi programistycznych ze względu na ich duży rozmiar i złożoność:",
+    "options": [
+      "a.\nnie",
+      "b.\ntrudno powiedzieć",
+      "c.\nnie wiem",
+      "d.\ntak"
+    ],
+    "ai_answer": "tak"
+  },
+  {
+    "page": 19,
+    "question": "Do kluczowych problemów w obszarze danych i systemów komputerowych można zaliczyć: (II)",
+    "options": [
+      "a.\ntrudność powiązania danych",
+      "b.\nbłędy w danych",
+      "c.\nwszystkie odpowiedzi merytoryczne są poprawne",
+      "d.\nkilka wersji „prawdy” w firmie powodowały często po prostu brak zaufania do posiadanych informacji"
+    ],
+    "ai_answer": "wszystkie odpowiedzi merytoryczne są poprawne"
+  },
+  {
+    "page": 20,
+    "question": "Oprogramowanie użytkowe obejmuje aplikacje:",
+    "options": [
+      "a.\numożliwiające uruchamianie programów komputerowych dedykowanych danemu systemowi operacyjnemu",
+      "b.\npozwalające na odwoływanie się bezpośrednio do zasobów sprzętowych",
+      "c.\nz którymi użytkownik ma bezpośredni kontakt. Działają pod kontrolą systemu operacyjnego i pozwalają na wykonywanie okreś­lonych zadań",
+      "d.\nwszystkie odpowiedzi merytoryczne są poprawne"
+    ],
+    "ai_answer": "z którymi użytkownik ma bezpośredni kontakt. Działają pod kontrolą systemu operacyjnego i pozwalają na wykonywanie okreś­lonych zadań"
+  },
+  {
+    "page": 21,
+    "question": "Własność Hurtowni danych: Integracja danych oznacza:",
+    "options": [
+      "a.\nże dane składowane w hurtowni danych muszą zostać zintegrowane, ponieważ najczęściej pochodzą z różnych systemów transakcyjnych organizacji",
+      "b.\npozwala na gromadzenie danych zmieniających się w czasie, uporządkowanych chronologicznie",
+      "c.\nbrak możliwości przeprowadzania zmian na danych już wprowadzonych do hurtowni",
+      "d.\nże dane dotyczą pewnego tematu (np. sprzedaży), a nie czynności (np. obsługiwanie zamówień)"
+    ],
+    "ai_answer": "że dane składowane w hurtowni danych muszą zostać zintegrowane, ponieważ najczęściej pochodzą z różnych systemów transakcyjnych organizacji"
+  },
+  {
+    "page": 22,
+    "question": "W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: kolokacja charakteryzuje się:",
+    "options": [
+      "a.\nto rozwiązanie komunikacyjne dla przedsiębiorstw zlecane na zewnątrz, które można dzierżawić od jednego dostawcy",
+      "b.\noparta na subskrypcji, która zapewnia klientom szeroką gamę urządzeń końcowych i wsparcie w zarządzaniu pomocą techniczną razem w pakiecie",
+      "c.\nto usługa polegająca na przekazaniu wyspecjalizowanej firmie serwerów lub innych urządzań teleinformatycznych do dedykowanych i specjalnie dostosowanych do tego celu centrów danych (ang. data center)",
+      "d.\ndzięki wykorzystaniu HTML 5 użytkownik może korzystać z wirtualnego komputera stacjonarnego za pośrednictwem chmury"
+    ],
+    "ai_answer": "to usługa polegająca na przekazaniu wyspecjalizowanej firmie serwerów lub innych urządzań teleinformatycznych do dedykowanych i specjalnie dostosowanych do tego celu centrów danych (ang. data center)"
+  },
+  {
+    "page": 23,
+    "question": "Ze względu na zastosowane rozwiązania chmurowe można podzielić na następujące typy: (I)",
+    "options": [
+      "a.\nchmura publiczna (ang. public cloud)",
+      "b.\nchmura krawędziowa (ang. edge cloud)",
+      "c.\nchmura hybrydowa (ang. hybrid cloud)",
+      "d.\nwszystkie merytoryczne odpowiedzi są poprawne"
+    ],
+    "ai_answer": "wszystkie merytoryczne odpowiedzi są poprawne"
+  },
+  {
+    "page": 24,
+    "question": "W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: dane jako usługa (ang. Data as a Service, DaaS) charakteryzuje się:",
+    "options": [
+      "a.\ndzięki wykorzystaniu HTML 5 użytkownik może korzystać z wirtualnego komputera stacjonarnego za pośrednictwem chmury",
+      "b.\nurządzenie jako usługa oparta na subskrypcji, która zapewnia klientom szeroką gamę urządzeń końcowych i wsparcie w zarządzaniu pomocą techniczną razem w pakiecie",
+      "c.\nto usługa, która agreguje surowe dane wykrywane przez czujniki i urządzenia rozwiązania Internetu rzeczy (IoT)",
+      "d.\nto rozwiązanie komunikacyjne dla przedsiębiorstw zlecane na zewnątrz, które można dzierżawić od jednego dostawcy."
+    ],
+    "ai_answer": "to usługa, która agreguje surowe dane wykrywane przez czujniki i urządzenia rozwiązania Internetu rzeczy (IoT)"
+  },
+  {
+    "page": 25,
+    "question": "Do cech charakterystycznych technologii przetwarzania we mgle (ang. Fog Computing) można zaliczyć: (III)",
+    "options": [
+      "a.\nprzewaga dostępu bezprzewodowego",
+      "b.\ninterakcje w czasie rzeczywistym",
+      "c.\nwszystkie odpowiedzi merytoryczne są poprawne",
+      "d.\nwsparcie dla mobilności"
+    ],
+    "ai_answer": "wszystkie odpowiedzi merytoryczne są poprawne"
+  },
+  {
+    "page": 26,
+    "question": "W procesie ETL, Transformacja danych (data transforming)",
+    "options": [
+      "a.\ninaczej zwane płukaniem danych, oznacza usuwanie nadmiarowości czy też niejednoznaczności pobranych danych",
+      "b.\noznacza pobieranie danych z różnych źródeł w celu zasilania hurtowni danych",
+      "c.\nżadna z odpowiedzi merytorycznych nie jest poprawa",
+      "d.\nczyli przekształcanie, oznacza najczęściej uśrednianie oczyszczonych danych do postaci wymaganych przez hurtownię"
+    ],
+    "ai_answer": "czyli przekształcanie, oznacza najczęściej uśrednianie oczyszczonych danych do postaci wymaganych przez hurtownię"
+  },
+  {
+    "page": 27,
+    "question": "W terminologia bezpieczeństwa komputerowego pojęcie: Słabość (czuły punkt, ang. vulnerability) oznacza:",
+    "options": [
+      "a.\nŻadna z merytorycznych odpowiedzi nie jest poprawna",
+      "b.\nOsoba, grupa, organizacja lub rząd prowadzące lub zamierzające prowadzić szkodliwe działania",
+      "c.\nWszelkiego rodzaju złośliwe (nikczemne) działanie, mające na celu gromadzenie, uszkodzenie, unieruchomienie, pogorszenie lub zniszczenie zasobów systemu informacyjnego lub samych informacji",
+      "d.\nNiedomaganie w systemie informacyjnym, słabość procedur bezpieczeństwa systemu, kontroli wewnętrznej lub implementacja, która może być wykorzystana lub uruchomiona przez źródło zagrożenia"
+    ],
+    "ai_answer": "Niedomaganie w systemie informacyjnym, słabość procedur bezpieczeństwa systemu, kontroli wewnętrznej lub implementacja, która może być wykorzystana lub uruchomiona przez źródło zagrożenia"
+  },
+  {
+    "page": 28,
+    "question": "W pełnym cyklu życia danych, etap: Użycie danych:",
+    "options": [
+      "a.\netap obejmuje przechowywanie danych w bazach danych, magazynach danych, jeziorach danych lub rozwiązaniach do przechowywania w chmurze i przetwarzanie ich w celu uzyskania użytecznych informacji",
+      "b.\netap ten obejmuje analizowane w celu wydobycia informacji, które wypływają na strategie i operacje biznesowe",
+      "c.\nobejmuje bezpieczne usuwanie danych, które nie są już potrzebne lub przekroczyły okres przechowywania",
+      "d.\nobejmuje przenoszenie danych do bezpiecznego środowiska pamięci masowej"
+    ],
+    "ai_answer": "etap ten obejmuje analizowane w celu wydobycia informacji, które wypływają na strategie i operacje biznesowe"
+  },
+  {
+    "page": 29,
+    "question": "W pełnym cyklu życia danych, etap: Przechowywanie i archiwizacja danych:",
+    "options": [
+      "a.\netap ten obejmuje analizowane w celu wydobycia informacji, które wypływają na strategie i operacje biznesowe",
+      "b.\nobejmuje przenoszenie danych do bezpiecznego środowiska pamięci masowej",
+      "c.\netap obejmuje przechowywanie danych w bazach danych, magazynach danych, jeziorach danych lub rozwiązaniach do przechowywania w chmurze i przetwarzanie ich w celu uzyskania użytecznych informacji",
+      "d.\nobejmuje bezpieczne usuwanie danych, które nie są już potrzebne lub przekroczyły okres przechowywania"
+    ],
+    "ai_answer": "etap obejmuje przechowywanie danych w bazach danych, magazynach danych, jeziorach danych lub rozwiązaniach do przechowywania w chmurze i przetwarzanie ich w celu uzyskania użytecznych informacji"
+  },
+  {
+    "page": 30,
+    "question": "System BI może wspierać decyzje zarządcze na dwa sposoby:",
+    "options": [
+      "a.\ndostarczając informacji decydentowi, korygując decyzje zarządcze",
+      "b.\nżadna odpowiedź nie jest poprawna",
+      "c.\ndostarczając informacji decydentowi, proponując decyzje zarządcze",
+      "d.\nproponując decyzje zarządcze, korygując decyzje zarządcze"
+    ],
+    "ai_answer": "dostarczając informacji decydentowi, proponując decyzje zarządcze"
+  },
+  {
+    "page": 31,
+    "question": "Bankowość elektroniczną w podziale na kategorie: typ modelu, model banku–supermarketu finansowego (agencji usług finansowych) definiuje się:",
+    "options": [
+      "a.\nmożna traktować jako następną fazę rozwoju omówionego już modelu banku–supermarketu finansowego. Dotychczasowe usługi bankowe są poszerzone o inne, dodatkowe zwyczajowo niekojarzone z bankiem, np. lekarz, hydraulik",
+      "b.\ncharakteryzuje się udostępnianiem przez bank klientowi wszystkich (lub najważniejszych) kanałów dystrybucji. Banki działające zgodnie a tym modelem wykorzystują, obok typowego kanału dystrybucji do których należy sieci placówek bankowych, także szereg elektronicznych kanałów dystrybucji produktów i usług",
+      "c.\npolega na przyjęciu przez bank roli doradcy i pośrednika finansowego z własnych serwisów bankowości elektronicznej",
+      "d.\npolega na prowadzaniu działalności banku wyłącznie z wykorzystaniem kanału bankowości elektronicznej. Wyznacznikiem tego typu modelu jest decyzja banku o rezygnacji ze świadczenia usług z wykorzystaniem sieci oddziałów stacjonarnych. Głównym kanałem dystrybucji staje się publiczna sieć Internet"
+    ],
+    "ai_answer": "polega na przyjęciu przez bank roli doradcy i pośrednika finansowego z własnych serwisów bankowości elektronicznej"
+  },
+  {
+    "page": 32,
+    "question": "W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: komunikacja jako usługa (ang. Communication as a Service, CaaS) charakteryzuje się:",
+    "options": [
+      "a.\nto usługa polegająca na przekazaniu wyspecjalizowanej firmie serwerów lub innych urządzań teleinformatycznych do dedykowanych i specjalnie dostosowanych do tego celu centrów danych (ang. data center)",
+      "b.\ndzięki wykorzystaniu HTML 5 użytkownik może korzystać z wirtualnego komputera stacjonarnego za pośrednictwem chmury",
+      "c.\nto rozwiązanie komunikacyjne dla przedsiębiorstw zlecane na zewnątrz, które można dzierżawić od jednego dostawcy",
+      "d.\noparta na subskrypcji, która zapewnia klientom szeroką gamę urządzeń końcowych i wsparcie w zarządzaniu pomocą techniczną razem w pakiecie"
+    ],
+    "ai_answer": "to rozwiązanie komunikacyjne dla przedsiębiorstw zlecane na zewnątrz, które można dzierżawić od jednego dostawcy"
+  },
+  {
+    "page": 33,
+    "question": "W procesie ETL, Czyszczenie danych (data cleansing)",
+    "options": [
+      "a.\nczyli przekształcanie, oznacza najczęściej uśrednianie oczyszczonych danych do postaci wymaganych przez hurtownię",
+      "b.\noznacza pobieranie danych z różnych źródeł w celu zasilania hurtowni danych",
+      "c.\ninaczej zwane płukaniem danych, oznacza usuwanie nadmiarowości czy też niejednoznaczności pobranych danych",
+      "d.\nżadna z odpowiedzi merytorycznych nie jest poprawa"
+    ],
+    "ai_answer": "inaczej zwane płukaniem danych, oznacza usuwanie nadmiarowości czy też niejednoznaczności pobranych danych"
+  },
+  {
+    "page": 34,
+    "question": "W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: funkcja jako usługa (ang. Function as a Service, FaaS) charakteryzuje się:",
+    "options": [
+      "a.\nurządzenie jako usługa oparta na subskrypcji, która zapewnia klientom szeroką gamę urządzeń końcowych i wsparcie w zarządzaniu pomocą techniczną razem w pakiecie",
+      "b.\ndzięki wykorzystaniu HTML 5 użytkownik może korzystać z wirtualnego komputera stacjonarnego za pośrednictwem chmury",
+      "c.\nto usługa, która agreguje surowe dane wykrywane przez czujniki i urządzenia rozwiązania Internetu rzeczy (IoT)",
+      "d.\nw modelu tym wykorzystywane są fragmentach kodów programów, których podstawą jest system zarządzający zadaniami infrastruktury"
+    ],
+    "ai_answer": "w modelu tym wykorzystywane są fragmentach kodów programów, których podstawą jest system zarządzający zadaniami infrastruktury"
+  },
+  {
+    "page": 35,
+    "question": "W terminologia bezpieczeństwa komputerowego pojęcie: Ryzyko (ang. risk) oznacza:",
+    "options": [
+      "a.\nZbiór kryteriów zapewniania usług bezpieczeństwa; definiuje i ogranicza działania w zakresie przetwarzania danych w celu utrzymania stanu bezpieczeństwa systemów i danych",
+      "b.\nNiedomaganie w systemie informacyjnym, słabość procedur bezpieczeństwa systemu, kontroli wewnętrznej lub implementacja, która może być wykorzystana lub uruchomiona przez źródło zagrożenia",
+      "c.\nŻadna z merytorycznych odpowiedzi nie jest poprawna",
+      "d.\nMiara narażenia danej jednostki na potencjalne okoliczności lub zdarzenie i zazwyczaj funkcja 1) szkodliwego wpływu, jaki wystąpienie takich okoliczności lub zdarzeń może wywołać oraz 2) prawdopodobieństwo ich wystąpienia"
+    ],
+    "ai_answer": "Miara narażenia danej jednostki na potencjalne okoliczności lub zdarzenie i zazwyczaj funkcja 1) szkodliwego wpływu, jaki wystąpienie takich okoliczności lub zdarzeń może wywołać oraz 2) prawdopodobieństwo ich wystąpienia"
+  },
+  {
+    "page": 36,
+    "question": "Do funkcji bazy danych należą:",
+    "options": [
+      "a.\ngromadzenie danych, aktualizacja danych, udostępnianie danych, zapewnienie bezpieczeństwa i praw dostępu do danych",
+      "b.\ngromadzenie danych, udostępnianie danych, zapewnienie bezpieczeństwa i praw dostępu do danych, zarządzanie przywilejami informacyjnymi użytkowników",
+      "c.\ngromadzenie danych, aktualizacja danych, zapewnienie bezpieczeństwa i praw dostępu do danych, zarządzanie przywilejami informacyjnymi użytkowników",
+      "d.\ngromadzenie danych, aktualizacja danych, udostępnianie danych, zapewnienie bezpieczeństwa i praw dostępu do danych, zarządzanie przywilejami informacyjnymi użytkowników"
+    ],
+    "ai_answer": "gromadzenie danych, aktualizacja danych, udostępnianie danych, zapewnienie bezpieczeństwa i praw dostępu do danych, zarządzanie przywilejami informacyjnymi użytkowników"
+  },
+  {
+    "page": 37,
+    "question": "Pośród zadań, z którymi ma do czynienia kadra zarządzająca NADZÓR można zdefiniować jako:",
+    "options": [
+      "a.\nżadna odpowiedź nie jest poprawna",
+      "b.\ndecyzje programowalne, które mają charakter rutynowy i powtarzalny oraz dla których opracowano ścisłe procedury służące do ich podejmowania",
+      "c.\ndecyzje nieprogramowalne, podejmowane zwykle w warunkach niepewności, które dotyczą spraw nowych, kiedy nie występuje ustalony schemat postępowania oraz nie są znane ich następstwa, nie ma też gotowej metody rozwiązania",
+      "d.\nstandardowe działania związane z kierowaniem podległymi procesami biznesowymi oraz podwładnymi"
+    ],
+    "ai_answer": "standardowe działania związane z kierowaniem podległymi procesami biznesowymi oraz podwładnymi"
+  },
+  {
+    "page": 38,
+    "question": "Do grupy oprogramowania systemowego (system software) są zaliczane przede wszystkim:",
+    "options": [
+      "a.\nwszystkie odpowiedzi merytoryczne są poprawne",
+      "b.\nasemblery – niskopoziomowe języki programowania, czyli pozwalające na odwoływanie się bezpośrednio do zasobów sprzętowych",
+      "c.\nsystemy operacyjne – umożliwiające uruchamianie programów komputerowych dedykowanych danemu systemowi operacyjnemu",
+      "d.\ninterpretery i kompilatory – grupy języków programowania"
+    ],
+    "ai_answer": "wszystkie odpowiedzi merytoryczne są poprawne"
+  },
+  {
+    "page": 39,
+    "question": "W obszarze bezpieczeństwa systemów komputerowych atrybut: niezaprzeczalność oznacza:",
+    "options": [
+      "a.\ngwarancja, iż dostęp do zbieranych, przetwarzanych i przechowywanych danych w konkretnym systemie mają tylko i wyłącznie osoby do tego uprawnione",
+      "b.\ngwarancja stałego dostępu do systemu bankowości elektronicznej opartego na rozwiązaniu autoryzującym",
+      "c.\ngwarancja, że system działa w sposób taki jak się od niego oczekuje",
+      "d.\ngwarancja, iż osoba nadająca lub odbierająca komunikat nie może wyprzeć się faktu wykonania takiej czynności"
+    ],
+    "ai_answer": "gwarancja, iż osoba nadająca lub odbierająca komunikat nie może wyprzeć się faktu wykonania takiej czynności"
+  },
+  {
+    "page": 40,
+    "question": "Baza danych definiowana jest jako:",
+    "options": [
+      "a.\nwiele różnych zbiorów powiązanych ze sobą danych, zapisanych w luźno określony sposób w strukturach odpowiadających hierarchii organizacji",
+      "b.\nzbiór powiązanych ze sobą danych, zapisanych w luźno określony sposób w strukturach odpowiadających hierarchii organizacji",
+      "c.\nzbiór powiązanych ze sobą danych, zapisanych w luźno określony sposób w strukturach odpowiadających założonemu modelowi danych",
+      "d.\nzbiór powiązanych ze sobą danych, zapisanych w ściśle określony sposób w strukturach odpowiadających założonemu modelowi danych"
+    ],
+    "ai_answer": "zbiór powiązanych ze sobą danych, zapisanych w ściśle określony sposób w strukturach odpowiadających założonemu modelowi danych"
+  },
+  {
+    "page": 41,
+    "question": "Wśród podstawowych typów licencji (na oprogramowanie) licencja typu: freeware oznacza",
+    "options": [
+      "a.\noznaczająca, że wraz z zakupem użytkownik nabywa prawo do użytkowania programu, ale najczęściej nie może go samodzielnie modyfikować",
+      "b.\ngdy oferowany program jest rozpowszechniany za darmo z pewnym ograniczeniem, najczęściej czasowym lub funkcjonalnym; po upływie określonego w licencji czasu należy program wykupić lub zaprzestać używania; ewentualnie program trzeba wykupić w celu zwiększenia jego funkcjonalności",
+      "c.\ninaczej oprogramowanie wolne, oznacza pełne możliwości nie tylko korzystania z oprogramowania, lecz także jego modyfikacji",
+      "d.\nkiedy programy są oferowane za darmo, ale użytkownik nie może ich modyfikować"
+    ],
+    "ai_answer": "kiedy programy są oferowane za darmo, ale użytkownik nie może ich modyfikować"
+  },
+  {
+    "page": 42,
+    "question": "Typ chmury obliczeniowej: chmura hybrydowa (ang. hybrid cloud) definiuje się jako:",
+    "options": [
+      "a.\nto rodzaj infrastruktury, która umożliwia przetwarzanie danych blisko źródła ich powstawania. Rozwiązanie to jest istotne w kontekście technologii Internetu rzeczy i technologii 5G",
+      "b.\nmodel chmury prywatnej, w przeciwieństwie do publicznej, oferuje zasoby obliczeniowe wykorzystywane przez jedną organizację",
+      "c.\nw tym modelu możliwe jest korzystnie z usług więcej niż jednego dostawcy chmury publicznej",
+      "d.\ncelem zastosowania tego modelu jest efektywne połączenie usług zainstalowanych lokalnie oraz usług świadczonych w chmurze prywatnej i w chmurze publicznej w celu obsługi całego przedsiębiorstwa"
+    ],
+    "ai_answer": "celem zastosowania tego modelu jest efektywne połączenie usług zainstalowanych lokalnie oraz usług świadczonych w chmurze prywatnej i w chmurze publicznej w celu obsługi całego przedsiębiorstwa"
+  },
+  {
+    "page": 43,
+    "question": "Bezpieczeństwo komputerowe (ang. computer security) to:",
+    "options": [
+      "a.\nregulacje zapewniające poufność (dóbr) systemu informacyjnego, w tym sprzętu, oprogramowania, programów fabrycznie wbudowanych (ang. firmware) oraz przetwarzanych, przechowywanych i komunikowanych informacji",
+      "b.\nregulacje zapewniające poufność, nienaruszalność i dostępność aktywów (dóbr) systemu informacyjnego, w tym sprzętu, oprogramowania, programów fabrycznie wbudowanych (ang. firmware)",
+      "c.\nśrodki i regulacje zapewniające poufność, nienaruszalność i dostępność aktywów (dóbr) systemu informacyjnego, w tym sprzętu, oprogramowania, programów fabrycznie wbudowanych (ang. firmware) oraz przetwarzanych, przechowywanych i komunikowanych informacji",
+      "d.\nregulacje zapewniające poufność, nienaruszalność i dostępność aktywów (dóbr) systemu informacyjnego, w tym sprzętu, oprogramowania, programów fabrycznie wbudowanych (ang. firmware) oraz przetwarzanych, przechowywanych i komunikowanych informacji"
+    ],
+    "ai_answer": "środki i regulacje zapewniające poufność, nienaruszalność i dostępność aktywów (dóbr) systemu informacyjnego, w tym sprzętu, oprogramowania, programów fabrycznie wbudowanych (ang. firmware) oraz przetwarzanych, przechowywanych i komunikowanych informacji"
+  },
+  {
+    "page": 44,
+    "question": "W obszarze bezpieczeństwa systemów komputerowych atrybut: dostępność oznacza:",
+    "options": [
+      "a.\ngwarancja, że system działa w sposób taki jak się od niego oczekuje",
+      "b.\ngwarancja, iż dane przesyłane w czasie transakcji elektronicznej nie zostaną przez nikogo zmodyfikowane",
+      "c.\ngwarancja, iż dostęp do zbieranych, przetwarzanych i przechowywanych danych w konkretnym systemie mają tylko i wyłącznie osoby do tego uprawnione",
+      "d.\ngwarancja stałego dostępu do systemu bankowości elektronicznej opartego na rozwiązaniu autoryzującym"
+    ],
+    "ai_answer": "gwarancja, że system działa w sposób taki jak się od niego oczekuje"
+  },
+  {
+    "page": 45,
+    "question": "Licencja (w obszarach oprogramowania)",
+    "options": [
+      "a.\nto umowa na korzystanie z aplikacji komputerowej, zawierana między podmiotem posiadającym majątkowe prawa autorskie do aplikacji a jej użytkownikiem",
+      "b.\ntrudno powiedzieć",
+      "c.\nokreśla zestaw praw obowiązujących podczas posiadania oraz użytkowania oprogramowania, najczęściej dotyczących zasad rozpowszechniania oraz modyfikacji przy¬pisanej do danej licencji aplikacji",
+      "d.\nwszystkie odpowiedzi merytoryczne są poprawne"
+    ],
+    "ai_answer": "wszystkie odpowiedzi merytoryczne są poprawne"
+  },
+  {
+    "page": 46,
+    "question": "Która definicja pojęcia informacje jest poprawna?",
+    "options": [
+      "a.\nżadna z odpowiedzi merytorycznych nie jest poprawa",
+      "b.\nto fakty, zdarzenia, transakcje, które zostały zapisane. Stanowią one surowy materiał wejściowy, z którego produkowane są informacje",
+      "c.\nwszystkie odpowiedzi merytoryczne są poprawne",
+      "d.\nto dane, które przetwarza się tak, by nabrały dla odbiorcy znaczenia"
+    ],
+    "ai_answer": "to dane, które przetwarza się tak, by nabrały dla odbiorcy znaczenia"
+  },
+  {
+    "page": 47,
+    "question": "Do głównych modele baz danych zalicza się:",
+    "options": [
+      "a.\ntylko: zwinny, sieciowe, relacyjne, obiektowy, obiektowy-relacyjny",
+      "b.\ntylko: zwinny, hierarchiczne, relacyjne, obiektowy, obiektowy-relacyjny",
+      "c.\nzwinny, hierarchiczne, sieciowe, relacyjne, obiektowy, obiektowy-relacyjny",
+      "d.\ntylko: hierarchiczne, sieciowe, relacyjne, obiektowy, obiektowy-relacyjny"
+    ],
+    "ai_answer": "tylko: hierarchiczne, sieciowe, relacyjne, obiektowy, obiektowy-relacyjny"
+  },
+  {
+    "page": 48,
+    "question": "W obszarze baz danych: Hierarchiczny model bazy danych opisuje się jako:",
+    "options": [
+      "a.\nWęzeł przedstawia kolekcję rekordów, a zestaw struktur ustala i prezentuje zależność w sieciowej bazie danych.",
+      "b.\nżadna z odpowiedzi merytorycznych nie jest poprawa",
+      "c.\nRelacyjna baza danych przechowuje dane w relacjach, które są przez użytkowników postrzegane jako tabele. Każda relacja składa się z krotek, zwanych rekordami, oraz atrybutów, zwanych polam",
+      "d.\nDane w tym typie bazy mają strukturę hierarchiczną, a typowy diagram ma kształt odwróconego drzewa. Pojedyncza tabela w bazie danych pełni rolę korzeni odwróconego drzewa, a inne tabele są gałęziami wyrastającymi z tych korzeni"
+    ],
+    "ai_answer": "Dane w tym typie bazy mają strukturę hierarchiczną, a typowy diagram ma kształt odwróconego drzewa. Pojedyncza tabela w bazie danych pełni rolę korzeni odwróconego drzewa, a inne tabele są gałęziami wyrastającymi z tych korzeni"
+  },
+  {
+    "page": 49,
+    "question": "W obszarze systemów wirtualnej rzeczywistości, Systemy wirtualnej rzeczywistości zbiorowej (ang. collaborative) charakteryzuje się:",
+    "options": [
+      "a.\nczasami nazywana także w pełni zanurzona, jest zrealizowana przy wykorzystaniu urządzania montowanego na głownie – gogle wirtualnej rzeczywistości (ang. head-mounted device, HMD) w celu odizolowania się od świata rzeczywistego i zwiększenia poczucia pochłonięcia (zanurzenia)",
+      "b.\nten typ VR odnosi się zazwyczaj do symulowanego środowiska 3D, do którego dostęp uzyskuje się za pomocą ekranu komputera. Środowisko może również generować dźwięk, w zależności od programu",
+      "c.\nrozwiązanie to, chociaż spełnia pierwsze cztery z kryteriów definiujących wirtualną rzeczywistość (wiarygodne, interaktywne, stworzone komputerowo i możliwe do eksploracji), ale nie spełniają piątego - nie jest w pełni immersyjna",
+      "d.\nwykorzystują duże projektory lub ekrany, które otaczają użytkownika. Mają swoje zastosowanie, gdy potrzebna jest współpraca wielu użytkowników"
+    ],
+    "ai_answer": "wykorzystują duże projektory lub ekrany, które otaczają użytkownika. Mają swoje zastosowanie, gdy potrzebna jest współpraca wielu użytkowników"
+  },
+  {
+    "page": 50,
+    "question": "Do atrybuty bezpieczeństwa systemów komputerowych należą:",
+    "options": [
+      "a.\npoufność, integralność, autentyczność, niezaprzeczalność, dostępność, niezawodność",
+      "b.\ntylko: poufność, integralność, autentyczność, dostępność, niezawodność",
+      "c.\ntylko: poufność, integralność, niezaprzeczalność, dostępność, niezawodność",
+      "d.\ntylko: poufność, autentyczność, niezaprzeczalność, dostępność, niezawodność"
+    ],
+    "ai_answer": "poufność, integralność, autentyczność, niezaprzeczalność, dostępność, niezawodność"
+  },
+  {
+    "page": 51,
+    "question": "Big Data w ujęciu najwęższym może być ono rozumiane jako:",
+    "options": [
+      "a.\npoprzez ich wzbogacenie o wykorzystywaną technologię oraz metody przechowywania, przetwarzania i analizy danych",
+      "b.\nżadna odpowiedź nie jest prawdziwa",
+      "c.\nwyłącznie jako właściwe dane",
+      "d.\nmożna dodać też kontekst całego zjawiska, czyli zastosowanie danych masowych wraz z rodzącymi się konsekwencjami: gospodarczymi, naukowymi, społecznymi i innymi"
+    ],
+    "ai_answer": "wyłącznie jako właściwe dane"
+  },
+  {
+    "page": 52,
+    "question": "Big Data, w charakterystyce: wizualizacja (ang. visualization) oznacza:",
+    "options": [
+      "a.\nwynika z niskiej jakości pozyskiwanych danych masowych, a w szczególności z takich problemów, jak ich niekompletność oraz występujące w nich błędy i szumy",
+      "b.\njest graficzną prezentacją surowych danych (ang. raw data). Dopiero dzięki niej dane mogą zostać praktycznie wykorzystane",
+      "c.\nktóra odnosi się do użyteczności danych i praktycznej możliwości ich wykorzystania, a w konsekwencji generowania istotnej wartości dla organizacji",
+      "d.\nwynika zaś z faktu, że duże zbiory danych pochodzące z wielu źródeł wymagają łączenia, dopasowywania, czyszczenia i przekształcania"
+    ],
+    "ai_answer": "jest graficzną prezentacją surowych danych (ang. raw data). Dopiero dzięki niej dane mogą zostać praktycznie wykorzystane"
+  },
+  {
+    "page": 53,
+    "question": "W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: integracja aplikacji jako usługa (ang. Integration Platform as a Service, IPaas) charakteryzuje się:",
+    "options": [
+      "a.\nrealizowana jest z wykorzystaniem dostarczania kombinacji elementów: usług (hostingu), sprzętu i podstawowych usług niezbędnych do uruchomienia usługi chmury obliczeniowej",
+      "b.\nw modelu tym wykorzystywane są fragmentach kodów programów, których podstawą jest system zarządzający zadaniami infrastruktury",
+      "c.\ndane jako usługa (ang. Data as a Service, DaaS) – to usługa, która agreguje surowe dane wykrywane przez czujniki i urządzenia rozwiązania Internetu rzeczy (IoT)",
+      "d.\nw modelu tym dostarczane jest rozwiązanie, które umożliwia integrację aplikacji i danych niezależnie od tego, gdzie się one fizycznie znajdują"
+    ],
+    "ai_answer": "w modelu tym dostarczane jest rozwiązanie, które umożliwia integrację aplikacji i danych niezależnie od tego, gdzie się one fizycznie znajdują"
+  },
+  {
+    "page": 54,
+    "question": "W obszarze baz danych: Sieciowy model baz danych opisuje się jako:",
+    "options": [
+      "a.\nRelacyjna baza danych przechowuje dane w relacjach, które są przez użytkowników postrzegane jako tabele. Każda relacja składa się z krotek, zwanych rekordami, oraz atrybutów, zwanych polami",
+      "b.\nDane w tym typie bazy mają strukturę hierarchiczną, a typowy diagram ma kształt odwróconego drzewa. Pojedyncza tabela w bazie danych pełni rolę korzeni odwróconego drzewa, a inne tabele są gałęziami wyrastającymi z tych korzeni",
+      "c.\nWęzeł przedstawia kolekcję rekordów, a zestaw struktur ustala i prezentuje zależność w sieciowej bazie danych",
+      "d.\nżadna z odpowiedzi merytorycznych nie jest poprawa"
+    ],
+    "ai_answer": "Węzeł przedstawia kolekcję rekordów, a zestaw struktur ustala i prezentuje zależność w sieciowej bazie danych"
+  },
+  {
+    "page": 55,
+    "question": "W pełnym cyklu życia danych w etapie: Tworzenie lub gromadzenie danych, które ze zdań oddaje jego charakter:",
+    "options": [
+      "a.\nOrganizacje muszą ustalić jasne wytyczne dotyczące tego, jakie dane powinny być archiwizowane i jak długo powinny być przechowywane",
+      "b.\nSkuteczne praktyki usuwania zapobiegają nieautoryzowanemu odzyskiwaniu poufnych informacji i pomagają organizacjom skutecznie zarządzać kosztami przechowywania",
+      "c.\nWłaściwe zasady użytkowania pomagają maksymalizować wartość uzyskaną z danych, jednocześnie minimalizując ryzyko związane z nieautoryzowanym dostępem lub niewłaściwym użyciem",
+      "d.\nTa początkowa faza jest krytyczna, ponieważ jakość i trafność zebranych danych stanowią podstawę dla kolejnych etapów"
+    ],
+    "ai_answer": "Ta początkowa faza jest krytyczna, ponieważ jakość i trafność zebranych danych stanowią podstawę dla kolejnych etapów"
+  },
+  {
+    "page": 56,
+    "question": "Do czterech podstawowe źródeł koncepcji i narzędzi BI należą:",
+    "options": [
+      "a.\nbadania operacyjne; sztuczna inteligencja; technologia hurtowni danych; technologie baz danych",
+      "b.\nstatystyka i ekonometria; badania operacyjne; sztuczna inteligencja; technologie baz danych",
+      "c.\nstatystyka i ekonometria; badania operacyjne; technologia hurtowni danych; technologie baz danych",
+      "d.\nstatystyka i ekonometria; sztuczna inteligencja; technologia hurtowni danych; technologie baz danych"
+    ],
+    "ai_answer": "statystyka i ekonometria; badania operacyjne; sztuczna inteligencja; technologie baz danych"
+  },
+  {
+    "page": 57,
+    "question": "Co oznacza ETL (ang. Extracting, Transforming i Loading)?",
+    "options": [
+      "a.\ntrudno powiedzieć",
+      "b.\nwszystkie odpowiedzi merytorycznych są poprawne",
+      "c.\njest to proces przenoszenia danych z hurtowni danych do innych baz, przy uwzględnieniu wielu wymagań jakościowych związanych z integracją i ujednolicaniem danych pochodzących z wielu źródeł",
+      "d.\njest to proces przenoszenia danych do hurtowni danych, przy uwzględnieniu wielu wymagań jakościowych związanych z integracją i ujednolicaniem danych pochodzących z wielu źródeł"
+    ],
+    "ai_answer": "jest to proces przenoszenia danych do hurtowni danych, przy uwzględnieniu wielu wymagań jakościowych związanych z integracją i ujednolicaniem danych pochodzących z wielu źródeł"
+  },
+  {
+    "page": 58,
+    "question": "Rozwiązywanie problemów źle ustrukturalizowanych BI może wspierać poprzez ich:",
+    "options": [
+      "a.\nracjonalizowanie – tj. poprzez dostarczanie odpowiednich informacji",
+      "b.\nżadna odpowiedź nie jest poprawna",
+      "c.\nsugerowanie – tj. poprzez dostarczanie informacji sugerujących",
+      "d.\nnarzucanie – tj. poprzez dostarczanie informacji wskazujących na jedno możliwe rozwiązanie"
+    ],
+    "ai_answer": "racjonalizowanie – tj. poprzez dostarczanie odpowiednich informacji"
+  },
+  {
+    "page": 59,
+    "question": "Do cech charakterystycznych technologii przetwarzania we mgle (ang. Fog Computing) można zaliczyć: (IV)",
+    "options": [
+      "a.\nwszystkie odpowiedzi merytoryczne są poprawne",
+      "b.\ninteroperacyjność i federacja",
+      "c.\ndynamiczna optymalizacja per user",
+      "d.\nniejednorodność"
+    ],
+    "ai_answer": "wszystkie odpowiedzi merytoryczne są poprawne"
+  },
+  {
+    "page": 60,
+    "question": "W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: oprogramowanie jako usługa (ang. Software as a Service, SaaS) charakteryzuje się:",
+    "options": [
+      "a.\njest definiowana, jako udostępnianie infrastruktury tak by klient mógł wdrożyć własną infrastrukturę chmurową",
+      "b.\nw modelu tym dostarczane jest rozwiązanie, które umożliwia integrację aplikacji i danych niezależnie od tego, gdzie się one fizycznie znajdują",
+      "c.\ncelem tego typu rozwiązań jest dostarczenie w jednej aplikacji możliwości wyznaczenia różnych środków transportu od startu podróży do końca",
+      "d.\njest modelem udostępniania oprogramowania, często na serwerach wytwórcy oprogramowania, w którym aplikacje udostępniane są (hostowane) przez dostawcę lub usługodawcę i udostępniane klientom z wykorzystaniem sieci Internet"
+    ],
+    "ai_answer": "jest modelem udostępniania oprogramowania, często na serwerach wytwórcy oprogramowania, w którym aplikacje udostępniane są (hostowane) przez dostawcę lub usługodawcę i udostępniane klientom z wykorzystaniem sieci Internet"
+  },
+  {
+    "page": 61,
+    "question": "Bankowość elektroniczną w podziale na kategorie: typ modelu, model banku–supermarketu finansowo-usługowego definiuje się:",
+    "options": [
+      "a.\npolega na przyjęciu przez bank roli doradcy i pośrednika finansowego z własnych serwisów bankowości elektronicznej",
+      "b.\npolega na prowadzaniu działalności banku wyłącznie z wykorzystaniem kanału bankowości elektronicznej. Wyznacznikiem tego typu modelu jest decyzja banku o rezygnacji ze świadczenia usług z wykorzystaniem sieci oddziałów stacjonarnych. Głównym kanałem dystrybucji staje się publiczna sieć Internet",
+      "c.\nmożna traktować jako następną fazę rozwoju omówionego już modelu banku–supermarketu finansowego. Dotychczasowe usługi bankowe są poszerzone o inne, dodatkowe zwyczajowo niekojarzone z bankiem, np. lekarz, hydraulik",
+      "d.\ncharakteryzuje się udostępnianiem przez bank klientowi wszystkich (lub najważniejszych) kanałów dystrybucji. Banki działające zgodnie a tym modelem wykorzystują, obok typowego kanału dystrybucji do których należy sieci placówek bankowych, także szereg elektronicznych kanałów dystrybucji produktów i usług"
+    ],
+    "ai_answer": "można traktować jako następną fazę rozwoju omówionego już modelu banku–supermarketu finansowego. Dotychczasowe usługi bankowe są poszerzone o inne, dodatkowe zwyczajowo niekojarzone z bankiem, np. lekarz, hydraulik"
+  },
+  {
+    "page": 62,
+    "question": "Własność Hurtowni danych: Zawieranie wymiaru czasowego oznacza:",
+    "options": [
+      "a.\nwskazuje, że dane dotyczą pewnego tematu (np. sprzedaży), a nie czynności (np. obsługiwanie zamówień)",
+      "b.\npozwala na gromadzenie danych zmieniających się w czasie, uporządkowanych chronologicznie",
+      "c.\nże dane składowane w hurtowni danych muszą zostać zintegrowane, ponieważ najczęściej pochodzą z różnych systemów transakcyjnych organizacji",
+      "d.\nbrak możliwości przeprowadzania zmian na danych już wprowadzonych do hurtowni."
+    ],
+    "ai_answer": "pozwala na gromadzenie danych zmieniających się w czasie, uporządkowanych chronologicznie"
+  },
+  {
+    "page": 63,
+    "question": "W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: urządzenie jako usługa (ang. Device as a Service, DaaS) charakteryzuje się:",
+    "options": [
+      "a.\nkomunikacja jako usługa (ang. Communication as a Service, CaaS) – to rozwiązanie komunikacyjne dla przedsiębiorstw zlecane na zewnątrz, które można dzierżawić od jednego dostawcy",
+      "b.\noparta na subskrypcji, która zapewnia klientom szeroką gamę urządzeń końcowych i wsparcie w zarządzaniu pomocą techniczną razem w pakiecie",
+      "c.\ndzięki wykorzystaniu HTML 5 użytkownik może korzystać z wirtualnego komputera stacjonarnego za pośrednictwem chmury",
+      "d.\nto usługa polegająca na przekazaniu wyspecjalizowanej firmie serwerów lub innych urządzań teleinformatycznych do dedykowanych i specjalnie dostosowanych do tego celu centrów danych (ang. data center)"
+    ],
+    "ai_answer": "oparta na subskrypcji, która zapewnia klientom szeroką gamę urządzeń końcowych i wsparcie w zarządzaniu pomocą techniczną razem w pakiecie"
+  },
+  {
+    "page": 64,
+    "question": "Współczesne systemy operacyjne składają się z: (III)",
+    "options": [
+      "a.\nprogram komputerowy wraz z plikami konfiguracyjnymi",
+      "b.\nsystemu plików, definiujący sposób zapisu struktury danych na nośniku",
+      "c.\nwszystkie odpowiedzi merytoryczne są poprawne",
+      "d.\nniskopoziomowego języki programowania"
+    ],
+    "ai_answer": "wszystkie odpowiedzi merytoryczne są poprawne"
+  },
+  {
+    "page": 65,
+    "question": "Które ze zdań charakteryzujących BI jest poprawne:",
+    "options": [
+      "a.\nzorganizowany i systemowy proces, który jest stosowany do zbierania, analizy i udostępniania informacji w celu wspomagania tylko strategicznych decyzji",
+      "b.\nto jedynie portfolio technologii i aplikacji, które dostarczają zintegrowany system zarządzania organizacją, włącznie z finansami, zarządzaniem, aplikacjami BI, hurtowniami danych",
+      "c.\ndostarczanie właściwych informacji właściwym osobom we właściwym czasie w celu wspomagania lepszego podejmowania decyzji i uzyskiwania przewagi konkurencyjnej",
+      "d.\ntermin obejmujący szeroko rozumiany proces mający na celu ekstrakcję wartościowych informacji z zasobów zewnętrznych organizacji"
+    ],
+    "ai_answer": "dostarczanie właściwych informacji właściwym osobom we właściwym czasie w celu wspomagania lepszego podejmowania decyzji i uzyskiwania przewagi konkurencyjnej"
+  },
+  {
+    "page": 66,
+    "question": "Typ chmury obliczeniowej: wielochmura (ang. multicloud) definiuje się jak:",
+    "options": [
+      "a.\nw tym modelu możliwe jest korzystnie z usług więcej niż jednego dostawcy chmury publicznej",
+      "b.\njest infrastrukturą współdzieloną przez klika organizacji. W rozwiązaniu tym wspierana jest konkretna społeczność mająca wspólne cechy, do których można zaliczyć: cele organizacyjne, wymagania biznesowe, wymagania kompatybilności, jurysdykcję czy względy polityczne",
+      "c.\nmodel chmury prywatnej, w przeciwieństwie do publicznej, oferuje zasoby obliczeniowe wykorzystywane przez jedną organizację",
+      "d.\nto rodzaj infrastruktury, która umożliwia przetwarzanie danych blisko źródła ich powstawania. Rozwiązanie to jest istotne w kontekście technologii Internetu rzeczy i technologii 5G"
+    ],
+    "ai_answer": "w tym modelu możliwe jest korzystnie z usług więcej niż jednego dostawcy chmury publicznej"
+  },
+  {
+    "page": 67,
+    "question": "W obszarze systemów wirtualnej rzeczywistości, Systemy wirtualnej rzeczywistości - rozszerzona rzeczywistość (ang. augmented reality, AR) charakteryzuje się:",
+    "options": [
+      "a.\nrozwiązanie to, chociaż spełnia pierwsze cztery z kryteriów definiujących wirtualną rzeczywistość (wiarygodne, interaktywne, stworzone komputerowo i możliwe do eksploracji), ale nie spełniają piątego - nie jest w pełni immersyjna",
+      "b.\nsą udoskonalonymi wersjami środowiska rzeczywistego. W jej realizacjach wykorzystuje się cyfrowe elementy wizualne, dźwiękowe i inne bodźce zmysłowe. Wykorzystuje się w niej technologię holograficzną",
+      "c.\nten typ VR odnosi się zazwyczaj do symulowanego środowiska 3D, do którego dostęp uzyskuje się za pomocą ekranu komputera. Środowisko może również generować dźwięk, w zależności od programu",
+      "d.\nrozwiązane te zrealizowane w koncepcji 360 stopni są dostępne przez przeglądarkę internetowej. Mogą być osadzone w stronie internetowej lub być oddzielnym serwisem, czy zrealizowane jako „popup” (wyskakujące okienko)"
+    ],
+    "ai_answer": "są udoskonalonymi wersjami środowiska rzeczywistego. W jej realizacjach wykorzystuje się cyfrowe elementy wizualne, dźwiękowe i inne bodźce zmysłowe. Wykorzystuje się w niej technologię holograficzną"
+  },
+  {
+    "page": 68,
+    "question": "W terminologia bezpieczeństwa komputerowego pojęcie: Przeciwdziałanie (środki zaradcze, ang. countermeasure) oznacza:",
+    "options": [
+      "a.\nMiara narażenia danej jednostki na potencjalne okoliczności lub zdarzenie i zazwyczaj funkcja 1) szkodliwego wpływu, jaki wystąpienie takich okoliczności lub zdarzeń może wywołać oraz 2) prawdopodobieństwo ich wystąpienia",
+      "b.\nŻadna z merytorycznych odpowiedzi nie jest poprawna",
+      "c.\nOsoba, grupa, organizacja lub rząd prowadzące lub zamierzające prowadzić szkodliwe działania",
+      "d.\nUrządzenie lub techniki, których celem jest uniemożliwienie skuteczności niepożądanych, nieprzyjacielskich działań albo zapobieżenie szpiegostwu, sabotażowi, nieupoważnionemu dostępowi do i (lub) wykorzystaniu wrażliwych informacji lub systemów informacyjnych"
+    ],
+    "ai_answer": "Urządzenie lub techniki, których celem jest uniemożliwienie skuteczności niepożądanych, nieprzyjacielskich działań albo zapobieżenie szpiegostwu, sabotażowi, nieupoważnionemu dostępowi do i (lub) wykorzystaniu wrażliwych informacji lub systemów informacyjnych"
+  },
+  {
+    "page": 69,
+    "question": "W obszarze rozwiązań chmury obliczeniowej, do modeli usług należą: (I)",
+    "options": [
+      "a.\nkolokacja",
+      "b.\nurządzenie jako usługa (ang. Device as a Service, DaaS)",
+      "c.\nkomunikacja jako usługa (ang. Communication as a Service, CaaS)",
+      "d.\nwszystkie odpowiedzi merytoryczne są poprawne"
+    ],
+    "ai_answer": "wszystkie odpowiedzi merytoryczne są poprawne"
+  },
+  {
+    "page": 70,
+    "question": "Ze względu na zastosowane rozwiązania chmurowe można podzielić na następujące typy: (II)",
+    "options": [
+      "a.\nchmura prywatna (ang. private cloud)",
+      "b.\nchmura społecznościowa (ang. community cloud)",
+      "c.\nwszystkie merytoryczne odpowiedzi są poprawne",
+      "d.\nchmura internetowa (ang. internet cloud)"
+    ],
+    "ai_answer": "wszystkie merytoryczne odpowiedzi są poprawne"
+  },
+  {
+    "page": 71,
+    "question": "W obszarze systemów wirtualnej rzeczywistości, Systemy wirtualnej rzeczywistości oparte na Internecie (ang. web-based VR, WebVR) charakteryzuje się:",
+    "options": [
+      "a.\nten typ VR odnosi się zazwyczaj do symulowanego środowiska 3D, do którego dostęp uzyskuje się za pomocą ekranu komputera. Środowisko może również generować dźwięk, w zależności od programu",
+      "b.\nwykorzystują duże projektory lub ekrany, które otaczają użytkownika. Mają swoje zastosowanie, gdy potrzebna jest współpraca wielu użytkowników",
+      "c.\nrozwiązanie to, chociaż spełnia pierwsze cztery z kryteriów definiujących wirtualną rzeczywistość (wiarygodne, interaktywne, stworzone komputerowo i możliwe do eksploracji), ale nie spełniają piątego - nie jest w pełni immersyjna",
+      "d.\nrozwiązane te zrealizowane w koncepcji 360 stopni są dostępne przez przeglądarkę internetowej. Mogą być osadzone w stronie internetowej lub być oddzielnym serwisem, czy zrealizowane jako „popup” (wyskakujące okienko)"
+    ],
+    "ai_answer": "rozwiązane te zrealizowane w koncepcji 360 stopni są dostępne przez przeglądarkę internetowej. Mogą być osadzone w stronie internetowej lub być oddzielnym serwisem, czy zrealizowane jako „popup” (wyskakujące okienko)"
+  },
+  {
+    "page": 72,
+    "question": "W terminologia bezpieczeństwa komputerowego pojęcie: Polityka bezpieczeństwa (zasady bezpieczeństwa, ang. security policy) oznacza:",
+    "options": [
+      "a.\nZbiór kryteriów zapewniania usług bezpieczeństwa; definiuje i ogranicza działania w zakresie przetwarzania danych w celu utrzymania stanu bezpieczeństwa systemów i danych",
+      "b.\nOsoba, grupa, organizacja lub rząd prowadzące lub zamierzające prowadzić szkodliwe działania",
+      "c.\nŻadna z merytorycznych odpowiedzi nie jest poprawna",
+      "d.\nWszelkiego rodzaju złośliwe (nikczemne) działanie, mające na celu gromadzenie, uszkodzenie, unieruchomienie, pogorszenie lub zniszczenie zasobów systemu informacyjnego lub samych informacji"
+    ],
+    "ai_answer": "Zbiór kryteriów zapewniania usług bezpieczeństwa; definiuje i ogranicza działania w zakresie przetwarzania danych w celu utrzymania stanu bezpieczeństwa systemów i danych"
+  },
+  {
+    "page": 73,
+    "question": "Big Data, w charakterystyce: zmienność (ang. variability) oznacza:",
+    "options": [
+      "a.\nprzetwarzanych danych, choć może wiązać się z bardzo dużą liczbą różnego typu atrybutów dobrze ustrukturyzowanych danych (inaczej nazywanych strukturalnymi), takich jak dane tabelaryczne w relacyjnych bazach lub w arkuszach kalkulacyjnych, to dotyczy przede wszystkim różnorodnych danych nieustrukturyzowanych",
+      "b.\nbardzo duży wolumen przetwarzanych danych wynika przede wszystkim z coraz szybszego przyrostu danych dostępnych w postaci cyfrowej, które mogą potencjalnie zostać wykorzystane na potrzeby przetwarzania",
+      "c.\nktóra odnosi się do użyteczności danych i praktycznej możliwości ich wykorzystania, a w konsekwencji generowania istotnej wartości dla organizacji",
+      "d.\nodnosi się do zmian prędkości przepływu danych, jej okresowych szczytów i spadków, co może być istotne szczególnie w przypadku danych strumieniowych"
+    ],
+    "ai_answer": "odnosi się do zmian prędkości przepływu danych, jej okresowych szczytów i spadków, co może być istotne szczególnie w przypadku danych strumieniowych"
+  },
+  {
+    "page": 74,
+    "question": "W obszarze bezpieczeństwa systemów komputerowych atrybut: integralność oznacza:",
+    "options": [
+      "a.\ngwarancja, iż osoba autoryzująca transakcję jest faktycznie tą, za kogo się podaj",
+      "b.\ngwarancja, iż osoba nadająca lub odbierająca komunikat nie może wyprzeć się faktu wykonania takiej czynności",
+      "c.\ngwarancja stałego dostępu do systemu bankowości elektronicznej opartego na rozwiązaniu autoryzującym",
+      "d.\ngwarancja, iż dane przesyłane w czasie transakcji elektronicznej nie zostaną przez nikogo zmodyfikowane"
+    ],
+    "ai_answer": "gwarancja, iż dane przesyłane w czasie transakcji elektronicznej nie zostaną przez nikogo zmodyfikowane"
+  },
+  {
+    "page": 75,
+    "question": "W pełnym cyklu życia danych, etap: Usuwanie i wycofywanie danych:",
+    "options": [
+      "a.\nobejmuje bezpieczne usuwanie danych, które nie są już potrzebne lub przekroczyły okres przechowywania",
+      "b.\netap ten obejmuje analizowane w celu wydobycia informacji, które wypływają na strategie i operacje biznesowe",
+      "c.\nobejmuje przenoszenie danych do bezpiecznego środowiska pamięci masowej",
+      "d.\noznacza punkt wejścia dla procesów zarządzania danymi"
+    ],
+    "ai_answer": "obejmuje bezpieczne usuwanie danych, które nie są już potrzebne lub przekroczyły okres przechowywania"
+  },
+  {
+    "page": 76,
+    "question": "Typ chmury obliczeniowej: chmura publiczna (ang. public cloud) definiuje się jako:",
+    "options": [
+      "a.\ncelem zastosowania tego modelu jest efektywne połączenie usług zainstalowanych lokalnie oraz usług świadczonych w chmurze prywatnej i w chmurze publicznej w celu obsługi całego przedsiębiorstwa",
+      "b.\njest definiowana jako grupa usług obliczeniowych oferowanych przez różnych dostawców dla innych firm z wykorzystaniem publicznego Internetu",
+      "c.\nw tym modelu możliwe jest korzystnie z usług więcej niż jednego dostawcy chmury publicznej",
+      "d.\nto rodzaj infrastruktury, która umożliwia przetwarzanie danych blisko źródła ich powstawania. Rozwiązanie to jest istotne w kontekście technologii Internetu rzeczy i technologii 5G"
+    ],
+    "ai_answer": "jest definiowana jako grupa usług obliczeniowych oferowanych przez różnych dostawców dla innych firm z wykorzystaniem publicznego Internetu"
+  },
+  {
+    "page": 77,
+    "question": "Przy braku zastosowania rozwiązań Business Intelligence menedżerowie:",
+    "options": [
+      "a.\nmają fragmentaryczną wiedzę o swoich firmach i podejmując decyzje, często zdają się na intuicję",
+      "b.\nmają nadal pełną wiedzę o swoich firmach i podejmując decyzje, często zdają się na wiedzę dostępną w systemach komputerowych",
+      "c.\nmają nadal pełną wiedzę o swoich firmach i podejmując decyzje, często zdają się na intuicję",
+      "d.\nżadna odpowiedź nie jest poprawna"
+    ],
+    "ai_answer": "mają fragmentaryczną wiedzę o swoich firmach i podejmując decyzje, często zdają się na intuicję"
+  },
+  {
+    "page": 78,
+    "question": "Typ chmury obliczeniowej: chmura krawędziowa (ang. edge cloud) definiuje się jako:",
+    "options": [
+      "a.\nw tym modelu możliwe jest korzystnie z usług więcej niż jednego dostawcy chmury publicznej",
+      "b.\njest definiowana jako grupa usług obliczeniowych oferowanych przez różnych dostawców dla innych firm z wykorzystaniem publicznego Internetu",
+      "c.\nto rodzaj infrastruktury, która umożliwia przetwarzanie danych blisko źródła ich powstawania. Rozwiązanie to jest istotne w kontekście technologii Internetu rzeczy i technologii 5G",
+      "d.\ndefinicja chmury internetowej nie została jeszcze ostatecznie sformułowana ze względu na fakt, iż producenci rozwiązań dodają nowe funkcjonalności"
+    ],
+    "ai_answer": "to rodzaj infrastruktury, która umożliwia przetwarzanie danych blisko źródła ich powstawania. Rozwiązanie to jest istotne w kontekście technologii Internetu rzeczy i technologii 5G"
+  },
+  {
+    "page": 79,
+    "question": "Systemy przetwarzania w chmurze mogą być zdefiniowane, jako:",
+    "options": [
+      "a.\nscentralizowane, skalowalne zasoby IT, o charakterze konfigurowalnym, dostępne na żądanie",
+      "b.\nscentralizowane, ograniczne zasoby IT, o charakterze konfigurowalnym, dostępne na żądanie",
+      "c.\nrozproszone, skalowalne zasoby IT, o charakterze prekonfigurowanym, dostępne na żądanie",
+      "d.\nrozproszone, skalowalne zasoby IT, o charakterze konfigurowalnym, dostępne na żądanie"
+    ],
+    "ai_answer": "rozproszone, skalowalne zasoby IT, o charakterze konfigurowalnym, dostępne na żądanie"
+  },
+  {
+    "page": 80,
+    "question": "W terminologia bezpieczeństwa komputerowego pojęcie: Zagrożenie (ang. threat) oznacza:",
+    "options": [
+      "a.\nDowolna okoliczność lub zdarzenie o potencjalnie wrogim wpływie na działania organizacyjne (w tym na misję, funkcje, wizerunek lub reputację), aktywa organizacyjne, osoby, inne organizacje lub naród (na obywateli, społeczeństwo, ang. Nation) za pośrednictwem systemu informacyjnego w drodze nieupoważnionego dostępu, uszkodzenia, ujawnienia, modyfikacji informacji i (lub) odmowy świadczenia usług",
+      "b.\nZbiór kryteriów zapewniania usług bezpieczeństwa; definiuje i ogranicza działania w zakresie przetwarzania danych w celu utrzymania stanu bezpieczeństwa systemów i danych",
+      "c.\nNiedomaganie w systemie informacyjnym, słabość procedur bezpieczeństwa systemu, kontroli wewnętrznej lub implementacja, która może być wykorzystana lub uruchomiona przez źródło zagrożenia",
+      "d.\nŻadna z merytorycznych odpowiedzi nie jest poprawna"
+    ],
+    "ai_answer": "Dowolna okoliczność lub zdarzenie o potencjalnie wrogim wpływie na działania organizacyjne (w tym na misję, funkcje, wizerunek lub reputację), aktywa organizacyjne, osoby, inne organizacje lub naród (na obywateli, społeczeństwo, ang. Nation) za pośrednictwem systemu informacyjnego w drodze nieupoważnionego dostępu, uszkodzenia, ujawnienia, modyfikacji informacji i (lub) odmowy świadczenia usług"
+  },
+  {
+    "page": 81,
+    "question": "W celach polityki BI cel: Wsparcie informacyjne dla obecnych i nowych procesów biznesowych w firmie oznacza:",
+    "options": [
+      "a.\njakiej informacji potrzebują pracownicy, aby podejmowali możliwie najlepsze decyzje",
+      "b.\nwdrożenie procesów analitycznych, które będą wspierały decyzje i działania strategiczne",
+      "c.\njakie informacje zbierać, jak je przechowywać i kto i na jakich zasadach powinien mieć do nich dostęp",
+      "d.\nżadna odpowiedź merytoryczna nie jest poprawna"
+    ],
+    "ai_answer": "jakiej informacji potrzebują pracownicy, aby podejmowali możliwie najlepsze decyzje"
+  },
+  {
+    "page": 82,
+    "question": "Do cech charakterystycznych technologii przetwarzania we mgle (ang. Fog Computing) można zaliczyć: (II)",
+    "options": [
+      "a.\ngęsty rozkład geograficzny",
+      "b.\nduża liczba czujników w sieci",
+      "c.\nduża liczba węzłów",
+      "d.\nwszystkie odpowiedzi merytoryczne są poprawne"
+    ],
+    "ai_answer": "wszystkie odpowiedzi merytoryczne są poprawne"
+  },
+  {
+    "page": 83,
+    "question": "W terminologia bezpieczeństwa komputerowego pojęcie: Atak (ang. attack) oznacza:",
+    "options": [
+      "a.\nŻadna z merytorycznych odpowiedzi nie jest poprawna",
+      "b.\nWszelkiego rodzaju złośliwe (nikczemne) działanie, mające na celu gromadzenie, uszkodzenie, unieruchomienie, pogorszenie lub zniszczenie zasobów systemu informacyjnego lub samych informacji",
+      "c.\nZbiór kryteriów zapewniania usług bezpieczeństwa; definiuje i ogranicza działania w zakresie przetwarzania danych w celu utrzymania stanu bezpieczeństwa systemów i danych",
+      "d.\nMiara narażenia danej jednostki na potencjalne okoliczności lub zdarzenie i zazwyczaj funkcja 1) szkodliwego wpływu, jaki wystąpienie takich okoliczności lub zdarzeń może wywołać oraz 2) prawdopodobieństwo ich wystąpienia"
+    ],
+    "ai_answer": "Wszelkiego rodzaju złośliwe (nikczemne) działanie, mające na celu gromadzenie, uszkodzenie, unieruchomienie, pogorszenie lub zniszczenie zasobów systemu informacyjnego lub samych informacji"
+  },
+  {
+    "page": 84,
+    "question": "W pełnym cyklu życia danych w etapie: Użycie danych, które ze zdań oddaje jego charakter:",
+    "options": [
+      "a.\nWłaściwe zasady użytkowania pomagają maksymalizować wartość uzyskaną z danych, jednocześnie minimalizując ryzyko związane z nieautoryzowanym dostępem lub niewłaściwym użyciem",
+      "b.\nWdrożenie solidnych procesów tworzenia kopii zapasowych i odzyskiwania jest niezbędne do zabezpieczenia się przed utratą danych",
+      "c.\nOrganizacje muszą ustalić jasne wytyczne dotyczące tego, jakie dane powinny być archiwizowane i jak długo powinny być przechowywane",
+      "d.\nSkuteczne praktyki usuwania zapobiegają nieautoryzowanemu odzyskiwaniu poufnych informacji i pomagają organizacjom skutecznie zarządzać kosztami przechowywania."
+    ],
+    "ai_answer": "Właściwe zasady użytkowania pomagają maksymalizować wartość uzyskaną z danych, jednocześnie minimalizując ryzyko związane z nieautoryzowanym dostępem lub niewłaściwym użyciem"
+  },
+  {
+    "page": 85,
+    "question": "Typ chmury obliczeniowej: chmura internetowa (ang. internet cloud) definiuje się jako:",
+    "options": [
+      "a.\nw tym modelu możliwe jest korzystnie z usług więcej niż jednego dostawcy chmury publicznej",
+      "b.\nto rodzaj infrastruktury, która umożliwia przetwarzanie danych blisko źródła ich powstawania. Rozwiązanie to jest istotne w kontekście technologii Internetu rzeczy i technologii 5G",
+      "c.\ndefinicja chmury internetowej nie została jeszcze ostatecznie sformułowana ze względu na fakt, iż producenci rozwiązań dodają nowe funkcjonalności",
+      "d.\njest definiowana jako grupa usług obliczeniowych oferowanych przez różnych dostawców dla innych firm z wykorzystaniem publicznego Internetu"
+    ],
+    "ai_answer": "jest definiowana jako grupa usług obliczeniowych oferowanych przez różnych dostawców dla innych firm z wykorzystaniem publicznego Internetu"
+  },
+  {
+    "page": 86,
+    "question": "Big Data, w charakterystyce: szybkość zmian (ang. velocity) oznacza:",
+    "options": [
+      "a.\nrozumiana jako duża zmienność i dynamika przetwarzanych danych, dotyczy danych generowanych w bardzo krótkich odstępach czasu, w szczególności takich, których wykorzystanie powinno nastąpić wkrótce po ich pojawieniu się lub aktualizacji",
+      "b.\nbardzo duży wolumen przetwarzanych danych wynika przede wszystkim z coraz szybszego przyrostu danych dostępnych w postaci cyfrowej, które mogą potencjalnie zostać wykorzystane na potrzeby przetwarzania",
+      "c.\nprzetwarzanych danych, choć może wiązać się z bardzo dużą liczbą różnego typu atrybutów dobrze ustrukturyzowanych danych (inaczej nazywanych strukturalnymi), takich jak dane tabelaryczne w relacyjnych bazach lub w arkuszach kalkulacyjnych, to dotyczy przede wszystkim różnorodnych danych nieustrukturyzowanych",
+      "d.\nwynika z niskiej jakości pozyskiwanych danych masowych, a w szczególności z takich problemów, jak ich niekompletność oraz występujące w nich błędy i szumy"
+    ],
+    "ai_answer": "rozumiana jako duża zmienność i dynamika przetwarzanych danych, dotyczy danych generowanych w bardzo krótkich odstępach czasu, w szczególności takich, których wykorzystanie powinno nastąpić wkrótce po ich pojawieniu się lub aktualizacji"
+  },
+  {
+    "page": 87,
+    "question": "Sposób działania hurtowni danych obejmuje etapy: (I)",
+    "options": [
+      "a.\npobierane są dane z systemów źródłowych (bazy danych, pliki, inne)",
+      "b.\ndane są oczyszczane i integrowane w procesie ETL",
+      "c.\nwszystkie odpowiedzi merytorycznych są poprawne",
+      "d.\nżadna z odpowiedzi merytorycznych nie jest poprawa"
+    ],
+    "ai_answer": "wszystkie odpowiedzi merytorycznych są poprawne"
+  },
+  {
+    "page": 88,
+    "question": "Do typów rzeczywistości wirtualnej należą:",
+    "options": [
+      "a.\noparta na Internecie (ang. web-based)",
+      "b.\nzbiorowa (ang. collaborative)",
+      "c.\nrozszerzona rzeczywistość (ang. augmented reality)",
+      "d.\nwszystkie merytoryczne odpowiedzi są poprawne"
+    ],
+    "ai_answer": "wszystkie merytoryczne odpowiedzi są poprawne"
+  },
+  {
+    "page": 89,
+    "question": "W terminologia bezpieczeństwa komputerowego pojęcie: Przeciwnik (czynnik zagrożenia, ang. adversary, threat agent) oznacza:",
+    "options": [
+      "a.\nŻadna z merytorycznych odpowiedzi nie jest poprawna",
+      "b.\nOsoba, grupa, organizacja lub rząd prowadzące lub zamierzające prowadzić szkodliwe działania",
+      "c.\nZbiór kryteriów zapewniania usług bezpieczeństwa; definiuje i ogranicza działania w zakresie przetwarzania danych w celu utrzymania stanu bezpieczeństwa systemów i danych",
+      "d.\nGłówna aplikacja, ogólny system wspomagania, program o dużym znaczeniu, instalacja fizyczna, system o krytycznym znaczeniu dla misji, personel, wyposażenie lub grupa logicznie powiązanych systemów"
+    ],
+    "ai_answer": "Osoba, grupa, organizacja lub rząd prowadzące lub zamierzające prowadzić szkodliwe działania"
+  },
+  {
+    "page": 90,
+    "question": "W obszarze rozwiązań chmury obliczeniowej, do modeli usług należą: (II)",
+    "options": [
+      "a.\npulpit jako usługa (ang. Desktop as a Service, DaaS)",
+      "b.\nwszystkie odpowiedzi merytoryczne są poprawne",
+      "c.\nfunkcja jako usługa (ang. Function as a Service, FaaS)",
+      "d.\ndane jako usługa (ang. Data as a Service, DaaS)"
+    ],
+    "ai_answer": "wszystkie odpowiedzi merytoryczne są poprawne"
+  },
+  {
+    "page": 91,
+    "question": "Pełny cykl życia danych odnosi się do",
+    "options": [
+      "a.\nsekwencji etapów, przez które przechodzą dane od ich początkowego utworzenia lub przechwycenia do etapu przechowywania i archiwizacji danych",
+      "b.\nżadna z odpowiedzi merytorycznych nie jest poprawa",
+      "c.\nsekwencji etapów, przez które przechodzą dane od ich początkowego utworzenia lub przechwycenia do ostatecznego usunięcia",
+      "d.\nwszystkie odpowiedzi merytoryczne są poprawne"
+    ],
+    "ai_answer": "sekwencji etapów, przez które przechodzą dane od ich początkowego utworzenia lub przechwycenia do ostatecznego usunięcia"
+  },
+  {
+    "page": 92,
+    "question": "Oprogramowanie (ang. software) to:",
+    "options": [
+      "a.\nprogram komputerowy wraz z towarzyszącą mu dokumentacją",
+      "b.\nprogram komputerowy wraz z plikami konfiguracyjnymi, niezbędnymi do prawidłowego funkcjonowania programu",
+      "c.\ntrudno powiedzieć",
+      "d.\nprogram komputerowy wraz z towarzyszącą mu dokumentacją oraz plikami konfiguracyjnymi, niezbędnymi do prawidłowego funkcjonowania programu"
+    ],
+    "ai_answer": "program komputerowy wraz z towarzyszącą mu dokumentacją oraz plikami konfiguracyjnymi, niezbędnymi do prawidłowego funkcjonowania programu"
+  },
+  {
+    "page": 93,
+    "question": "Pośród zadań, z którymi ma do czynienia kadra zarządzająca rozwiązywanie zadań (problemów) źle ustrukturalizowanych (ill-structured), można zdefiniować jako:",
+    "options": [
+      "a.\ndecyzje nieprogramowalne, podejmowane zwykle w warunkach niepewności, które dotyczą spraw nowych, kiedy nie występuje ustalony schemat postępowania oraz nie są znane ich następstwa, nie ma też gotowej metody rozwiązania",
+      "b.\nżadna odpowiedź nie jest poprawna",
+      "c.\nstandardowe działania związane z kierowaniem podległymi procesami biznesowymi oraz podwładnymi",
+      "d.\ndecyzje programowalne, które mają charakter rutynowy i powtarzalny oraz dla których opracowano ścisłe procedury służące do ich podejmowania"
+    ],
+    "ai_answer": "decyzje nieprogramowalne, podejmowane zwykle w warunkach niepewności, które dotyczą spraw nowych, kiedy nie występuje ustalony schemat postępowania oraz nie są znane ich następstwa, nie ma też gotowej metody rozwiązania"
+  },
+  {
+    "page": 94,
+    "question": "Hurtownia danych (data warehouse) to:",
+    "options": [
+      "a.\nżadna z odpowiedzi merytorycznych nie jest poprawa",
+      "b.\nbaza danych, charakteryzująca się właściwościami: uporządkowanie tematyczne; nieulotność danych; integracja danych",
+      "c.\nbaza danych, charakteryzująca się właściwościami: uporządkowanie tematyczne; integracja danych; zawieranie wymiaru czasowego",
+      "d.\nbaza danych, charakteryzująca się właściwościami: uporządkowanie tematyczne; nieulotność danych; integracja danych; zawieranie wymiaru czasowego"
+    ],
+    "ai_answer": "baza danych, charakteryzująca się właściwościami: uporządkowanie tematyczne; nieulotność danych; integracja danych; zawieranie wymiaru czasowego"
+  },
+  {
+    "page": 95,
+    "question": "W obszarze rozwiązań chmury obliczeniowej, do modeli usług należą: (IV)",
+    "options": [
+      "a.\nplatforma jako usługa (ang. Platform as a Service, PaaS)",
+      "b.\nmobilność jako usługa (ang. Mobility as a Service, MaaS)",
+      "c.\noprogramowanie jako usługa (ang. Software as a Service, SaaS)",
+      "d.\nwszystkie odpowiedzi merytoryczne są poprawne"
+    ],
+    "ai_answer": "wszystkie odpowiedzi merytoryczne są poprawne"
+  },
+  {
+    "page": 96,
+    "question": "Bankowość elektroniczną w podziale na kategorie: typ modelu, model banku wirtualnego (ang. clicks only) definiuje się:",
+    "options": [
+      "a.\npolega na prowadzaniu działalności banku wyłącznie z wykorzystaniem kanału bankowości elektronicznej. Wyznacznikiem tego typu modelu jest decyzja banku o rezygnacji ze świadczenia usług z wykorzystaniem sieci oddziałów stacjonarnych. Głównym kanałem dystrybucji staje się publiczna sieć Internet",
+      "b.\nmożna traktować jako następną fazę rozwoju omówionego już modelu banku–supermarketu finansowego. Dotychczasowe usługi bankowe są poszerzone o inne, dodatkowe zwyczajowo niekojarzone z bankiem, np. lekarz, hydraulik",
+      "c.\npolega na przyjęciu przez bank roli doradcy i pośrednika finansowego z własnych serwisów bankowości elektronicznej",
+      "d.\ncharakteryzuje się udostępnianiem przez bank klientowi wszystkich (lub najważniejszych) kanałów dystrybucji. Banki działające zgodnie a tym modelem wykorzystują, obok typowego kanału dystrybucji do których należy sieci placówek bankowych, także szereg elektronicznych kanałów dystrybucji produktów i usług"
+    ],
+    "ai_answer": "polega na prowadzaniu działalności banku wyłącznie z wykorzystaniem kanału bankowości elektronicznej. Wyznacznikiem tego typu modelu jest decyzja banku o rezygnacji ze świadczenia usług z wykorzystaniem sieci oddziałów stacjonarnych. Głównym kanałem dystrybucji staje się publiczna sieć Internet"
+  },
+  {
+    "page": 97,
+    "question": "Współczesne systemy operacyjne składają się z: (II)",
+    "options": [
+      "a.\ninterpretatora poleceń, obecnie będący najczęściej graficznym interfejsem użytkownika",
+      "b.\nprogram komputerowy wraz z plikami konfiguracyjnymi",
+      "c.\nniskopoziomowego języki programowania",
+      "d.\nwszystkie odpowiedzi merytoryczne są poprawne"
+    ],
+    "ai_answer": "interpretatora poleceń, obecnie będący najczęściej graficznym interfejsem użytkownika"
+  },
+  {
+    "page": 98,
+    "question": "Własność Hurtowni danych: Uporządkowanie tematyczne oznacza:",
+    "options": [
+      "a.\npozwala na gromadzenie danych zmieniających się w czasie, uporządkowanych chronologicznie",
+      "b.\nwskazuje, że dane dotyczą pewnego tematu (np. sprzedaży), a nie czynności (np. obsługiwanie zamówień)",
+      "c.\nbrak możliwości przeprowadzania zmian na danych już wprowadzonych do hurtowni.",
+      "d.\nże dane składowane w hurtowni danych muszą zostać zintegrowane, ponieważ najczęściej pochodzą z różnych systemów transakcyjnych organizacji"
+    ],
+    "ai_answer": "wskazuje, że dane dotyczą pewnego tematu (np. sprzedaży), a nie czynności (np. obsługiwanie zamówień)"
+  },
+  {
+    "page": 99,
+    "question": "W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: platforma jako usługa (ang. Platform as a Service, PaaS) charakteryzuje się:",
+    "options": [
+      "a.\njest definiowana, jako udostępnianie infrastruktury tak by klient mógł wdrożyć własną infrastrukturę chmurową",
+      "b.\ncelem tego typu rozwiązań jest dostarczenie w jednej aplikacji możliwości wyznaczenia różnych środków transportu od startu podróży do końca",
+      "c.\nw modelu tym dostarczane jest rozwiązanie, które umożliwia integrację aplikacji i danych niezależnie od tego, gdzie się one fizycznie znajdują",
+      "d.\nrealizowana jest z wykorzystaniem dostarczania kombinacji elementów: usług (hostingu), sprzętu i podstawowych usług niezbędnych do uruchomienia usługi chmury obliczeniowej"
+    ],
+    "ai_answer": "w modelu tym dostarczane jest rozwiązanie, które umożliwia integrację aplikacji i danych niezależnie od tego, gdzie się one fizycznie znajdują"
+  },
+  {
+    "page": 100,
+    "question": "Big Data, w charakterystyce: różnorodność (ang. variety) oznacza:",
+    "options": [
+      "a.\nprzetwarzanych danych, choć może wiązać się z bardzo dużą liczbą różnego typu atrybutów dobrze ustrukturyzowanych danych (inaczej nazywanych strukturalnymi), takich jak dane tabelaryczne w relacyjnych bazach lub w arkuszach kalkulacyjnych, to dotyczy przede wszystkim różnorodnych danych nieustrukturyzowanych",
+      "b.\nwynika z niskiej jakości pozyskiwanych danych masowych, a w szczególności z takich problemów, jak ich niekompletność oraz występujące w nich błędy i szumy",
+      "c.\nbardzo duży wolumen przetwarzanych danych wynika przede wszystkim z coraz szybszego przyrostu danych dostępnych w postaci cyfrowej, które mogą potencjalnie zostać wykorzystane na potrzeby przetwarzania",
+      "d.\nrozumiana jako duża zmienność i dynamika przetwarzanych danych, dotyczy danych generowanych w bardzo krótkich odstępach czasu, w szczególności takich, których wykorzystanie powinno nastąpić wkrótce po ich pojawieniu się lub aktualizacji"
+    ],
+    "ai_answer": "przetwarzanych danych, choć może wiązać się z bardzo dużą liczbą różnego typu atrybutów dobrze ustrukturyzowanych danych (inaczej nazywanych strukturalnymi), takich jak dane tabelaryczne w relacyjnych bazach lub w arkuszach kalkulacyjnych, to dotyczy przede wszystkim różnorodnych danych nieustrukturyzowanych"
+  },
+  {
+    "page": 101,
+    "question": "Skuteczne zarządzanie cyklem życia danych:",
+    "options": [
+      "a.\nwszystkie odpowiedzi merytoryczne są poprawne",
+      "b.\numożliwia organizacjom obniżenie kosztów, zminimalizowanie ryzyka i zmaksymalizowanie wartość swoich danych",
+      "c.\nżadna z odpowiedzi merytorycznych nie jest poprawa",
+      "d.\nzapewnia, że dane pozostają bezpieczne, zgodne z przepisami i dostępne do podejmowania decyzji"
+    ],
+    "ai_answer": "wszystkie odpowiedzi merytoryczne są poprawne"
+  },
+  {
+    "page": 102,
+    "question": "Big Data, w charakterystyce: wartość (ang. value) oznacza:",
+    "options": [
+      "a.\nodnosi się do zmian prędkości przepływu danych, jej okresowych szczytów i spadków, co może być istotne szczególnie w przypadku danych strumieniowych",
+      "b.\nktóra odnosi się do użyteczności danych i praktycznej możliwości ich wykorzystania, a w konsekwencji generowania istotnej wartości dla organizacji",
+      "c.\nwynika zaś z faktu, że duże zbiory danych pochodzące z wielu źródeł wymagają łączenia, dopasowywania, czyszczenia i przekształcania",
+      "d.\njest graficzną prezentacją surowych danych (ang. raw data). Dopiero dzięki niej dane mogą zostać praktycznie wykorzystane"
+    ],
+    "ai_answer": "która odnosi się do użyteczności danych i praktycznej możliwości ich wykorzystania, a w konsekwencji generowania istotnej wartości dla organizacji"
+  },
+  {
+    "page": 103,
+    "question": "Do cech charakterystycznych technologii przetwarzania we mgle (ang. Fog Computing) można zaliczyć: (V)",
+    "options": [
+      "a.\ndynamiczna optymalizacja per user",
+      "b.\nwszystkie odpowiedzi merytoryczne są poprawne",
+      "c.\ninteroperacyjność i federacja",
+      "d.\nintegracja z chmurą i obsługa analiz online"
+    ],
+    "ai_answer": "wszystkie odpowiedzi merytoryczne są poprawne"
+  },
+  {
+    "page": 104,
+    "question": "W pełnym cyklu życia danych, etap: Tworzenie lub gromadzenie danych:",
+    "options": [
+      "a.\noznacza punkt wejścia dla procesów zarządzania danymi",
+      "b.\netap obejmuje przechowywanie danych w bazach danych, magazynach danych, jeziorach danych lub rozwiązaniach do przechowywania w chmurze i przetwarzanie ich w celu uzyskania użytecznych informacji",
+      "c.\netap ten obejmuje analizowane w celu wydobycia informacji, które wypływają na strategie i operacje biznesowe",
+      "d.\nobejmuje bezpieczne usuwanie danych, które nie są już potrzebne lub przekroczyły okres przechowywania"
+    ],
+    "ai_answer": "oznacza punkt wejścia dla procesów zarządzania danymi"
+  },
+  {
+    "page": 105,
+    "question": "Typ chmury obliczeniowej: chmura prywatna (ang. private cloud) definiuje się jako:",
+    "options": [
+      "a.\nw tym modelu możliwe jest korzystnie z usług więcej niż jednego dostawcy chmury publicznej",
+      "b.\nmodel chmury prywatnej, w przeciwieństwie do publicznej, oferuje zasoby obliczeniowe wykorzystywane przez jedną organizację",
+      "c.\njest definiowana jako grupa usług obliczeniowych oferowanych przez różnych dostawców dla innych firm z wykorzystaniem publicznego Internetu",
+      "d.\ndefinicja chmury internetowej nie została jeszcze ostatecznie sformułowana ze względu na fakt, iż producenci rozwiązań dodają nowe funkcjonalności"
+    ],
+    "ai_answer": "model chmury prywatnej, w przeciwieństwie do publicznej, oferuje zasoby obliczeniowe wykorzystywane przez jedną organizację"
+  },
+  {
+    "page": 106,
+    "question": "Do kluczowych problemów w obszarze danych i systemów komputerowych można zaliczyć: (I)",
+    "options": [
+      "a.\nbrak spójności",
+      "b.\nwszystkie odpowiedzi merytoryczne są poprawne",
+      "c.\nbłędy w danych",
+      "d.\nrodzaj zagubienia związanego z nadmiarem dostępnych informacji i ich nieuporządkowaniem"
+    ],
+    "ai_answer": "wszystkie odpowiedzi merytoryczne są poprawne"
+  },
+  {
+    "page": 107,
+    "question": "Big Data, w charakterystyce: duży wolumen (ang. volume) oznacza:",
+    "options": [
+      "a.\nbardzo duży wolumen przetwarzanych danych wynika przede wszystkim z coraz szybszego przyrostu danych dostępnych w postaci cyfrowej, które mogą potencjalnie zostać wykorzystane na potrzeby przetwarzania",
+      "b.\nrozumiana jako duża zmienność i dynamika przetwarzanych danych, dotyczy danych generowanych w bardzo krótkich odstępach czasu, w szczególności takich, których wykorzystanie powinno nastąpić wkrótce po ich pojawieniu się lub aktualizacji",
+      "c.\nwynika z niskiej jakości pozyskiwanych danych masowych, a w szczególności z takich problemów, jak ich niekompletność oraz występujące w nich błędy i szumy",
+      "d.\nprzetwarzanych danych, choć może wiązać się z bardzo dużą liczbą różnego typu atrybutów dobrze ustrukturyzowanych danych (inaczej nazywanych strukturalnymi), takich jak dane tabelaryczne w relacyjnych bazach lub w arkuszach kalkulacyjnych, to dotyczy przede wszystkim różnorodnych danych nieustrukturyzowanych"
+    ],
+    "ai_answer": "bardzo duży wolumen przetwarzanych danych wynika przede wszystkim z coraz szybszego przyrostu danych dostępnych w postaci cyfrowej, które mogą potencjalnie zostać wykorzystane na potrzeby przetwarzania"
+  },
+  {
+    "page": 108,
+    "question": "Big Data, w charakterystyce: wiarygodność (ang. veracity) oznacza:",
+    "options": [
+      "a.\njest graficzną prezentacją surowych danych (ang. raw data). Dopiero dzięki niej dane mogą zostać praktycznie wykorzystane",
+      "b.\nodnosi się do zmian prędkości przepływu danych, jej okresowych szczytów i spadków, co może być istotne szczególnie w przypadku danych strumieniowych",
+      "c.\nwynika z niskiej jakości pozyskiwanych danych masowych, a w szczególności z takich problemów, jak ich niekompletność oraz występujące w nich błędy i szumy",
+      "d.\nwynika zaś z faktu, że duże zbiory danych pochodzące z wielu źródeł wymagają łączenia, dopasowywania, czyszczenia i przekształcania"
+    ],
+    "ai_answer": "wynika z niskiej jakości pozyskiwanych danych masowych, a w szczególności z takich problemów, jak ich niekompletność oraz występujące w nich błędy i szumy"
+  },
+  {
+    "page": 109,
+    "question": "Oprogramowanie systemowe (system software) to",
+    "options": [
+      "a.\nwszystkie odpowiedzi merytoryczne są poprawne",
+      "b.\ntrudno powiedzieć",
+      "c.\nprogram komputerowy wraz z plikami konfiguracyjnymi, niezbędnymi do prawidłowego funkcjonowania programu",
+      "d.\nzestaw programów tworzących środowisko pozwalające programom komputerowym na działanie"
+    ],
+    "ai_answer": "zestaw programów tworzących środowisko pozwalające programom komputerowym na działanie"
+  },
+  {
+    "page": 110,
+    "question": "Czy definicja pojęcia Big Data jest prawdziwa: big data rozumiane jest jako zbiory informacji, które są zbyt duże lub zbyt złożone, aby wykorzystywać standardowe metody ich przechowywania, przetwarzania i analizy:",
+    "options": [
+      "a.\nnie wiem",
+      "b.\nnie",
+      "c.\ntak",
+      "d.\ntrudno powiedzieć"
+    ],
+    "ai_answer": "tak"
+  },
+  {
+    "page": 111,
+    "question": "Współczesne systemy operacyjne składają się z: (I)",
+    "options": [
+      "a.\nprogram komputerowy wraz z plikami konfiguracyjnymi",
+      "b.\njądra systemu, które rezyduje w pamięci operacyjnej komputera",
+      "c.\nwszystkie odpowiedzi merytoryczne są poprawne",
+      "d.\nniskopoziomowego języki programowania"
+    ],
+    "ai_answer": "jądra systemu, które rezyduje w pamięci operacyjnej komputera"
+  },
+  {
+    "page": 112,
+    "question": "Systemy przetwarzania w chmurze mogą być zdefiniowane, jako dostęp na żądanie do:",
+    "options": [
+      "a.\ntylko: zasobów obliczeniowych serwerów fizycznych lub wirtualnych, przechowywania danych, narzędzi do tworzenia oprogramowania, narzędzi analitycznych za pośrednictwem Internetu",
+      "b.\nzasobów obliczeniowych serwerów fizycznych lub wirtualnych, przechowywania danych, możliwości sieciowych, narzędzi do tworzenia oprogramowania, narzędzi analitycznych za pośrednictwem Internetu",
+      "c.\ntylko: zasobów obliczeniowych serwerów fizycznych lub wirtualnych, przechowywania danych, możliwości sieciowych, narzędzi analitycznych za pośrednictwem Internetu",
+      "d.\ntylko: zasobów obliczeniowych serwerów fizycznych lub wirtualnych, możliwości sieciowych, narzędzi do tworzenia oprogramowania, narzędzi analitycznych za pośrednictwem Internetu"
+    ],
+    "ai_answer": "zasobów obliczeniowych serwerów fizycznych lub wirtualnych, przechowywania danych, możliwości sieciowych, narzędzi do tworzenia oprogramowania, narzędzi analitycznych za pośrednictwem Internetu"
+  },
+  {
+    "page": 113,
+    "question": "W pełnym cyklu życia danych w etapie: Przechowywanie danych, które ze zdań oddaje jego charakter:",
+    "options": [
+      "a.\nTa początkowa faza jest krytyczna, ponieważ jakość i trafność zebranych danych stanowią podstawę dla kolejnych etapów",
+      "b.\nWdrożenie solidnych procesów tworzenia kopii zapasowych i odzyskiwania jest niezbędne do zabezpieczenia się przed utratą danych",
+      "c.\nSkuteczne praktyki usuwania zapobiegają nieautoryzowanemu odzyskiwaniu poufnych informacji i pomagają organizacjom skutecznie zarządzać kosztami przechowywania",
+      "d.\nOrganizacje muszą ustalić jasne wytyczne dotyczące tego, jakie dane powinny być archiwizowane i jak długo powinny być przechowywane"
+    ],
+    "ai_answer": "Wdrożenie solidnych procesów tworzenia kopii zapasowych i odzyskiwania jest niezbędne do zabezpieczenia się przed utratą danych"
+  },
+  {
+    "page": 114,
+    "question": "W obszarze zadań, z którymi ma do czynienia kadra zarządzająca domeną Business Intelligence jest:",
+    "options": [
+      "a.\nnadzór, rozwiązywanie zadań (problemów) dobrze ustrukturalizowanych (well-structured)",
+      "b.\nżadna odpowiedź nie jest poprawna",
+      "c.\nnadzór, rozwiązywanie zadań (problemów) źle ustrukturalizowanych (ill-structured)",
+      "d.\nwszystkie odpowiedzi są poprawne"
+    ],
+    "ai_answer": "nadzór, rozwiązywanie zadań (problemów) źle ustrukturalizowanych (ill-structured)"
+  },
+  {
+    "page": 115,
+    "question": "W obszarze baz danych: Model relacyjnych baz danych opisuje się jako:",
+    "options": [
+      "a.\nżadna z odpowiedzi merytorycznych nie jest poprawa",
+      "b.\nDane w tym typie bazy mają strukturę hierarchiczną, a typowy diagram ma kształt odwróconego drzewa. Pojedyncza tabela w bazie danych pełni rolę korzeni odwróconego drzewa, a inne tabele są gałęziami wyrastającymi z tych korzeni",
+      "c.\nWęzeł przedstawia kolekcję rekordów, a zestaw struktur ustala i prezentuje zależność w sieciowej bazie danych",
+      "d.\nRelacyjna baza danych przechowuje dane w relacjach, które są przez użytkowników postrzegane jako tabele. Każda relacja składa się z krotek, zwanych rekordami, oraz atrybutów, zwanych polami"
+    ],
+    "ai_answer": "Relacyjna baza danych przechowuje dane w relacjach, które są przez użytkowników postrzegane jako tabele. Każda relacja składa się z krotek, zwanych rekordami, oraz atrybutów, zwanych polami"
+  },
+  {
+    "page": 116,
+    "question": "Pośród zadań, z którymi ma do czynienia kadra zarządzająca rozwiązywanie zadań (problemów) dobrze ustrukturalizowanych (well-structured), można zdefiniować jako:",
+    "options": [
+      "a.\nstandardowe działania związane z kierowaniem podległymi procesami biznesowymi oraz podwładnymi",
+      "b.\ndecyzje programowalne, które mają charakter rutynowy i powtarzalny oraz dla których opracowano ścisłe procedury służące do ich podejmowania",
+      "c.\nżadna odpowiedź nie jest poprawna",
+      "d.\ndecyzje nieprogramowalne, podejmowane zwykle w warunkach niepewności, które dotyczą spraw nowych, kiedy nie występuje ustalony schemat postępowania oraz nie są znane ich następstwa, nie ma też gotowej metody rozwiązania"
+    ],
+    "ai_answer": "decyzje programowalne, które mają charakter rutynowy i powtarzalny oraz dla których opracowano ścisłe procedury służące do ich podejmowania"
+  },
+  {
+    "page": 117,
+    "question": "Ze względu na zastosowane rozwiązania chmurowe można podzielić na siedem typów: (IV)",
+    "options": [
+      "a.\nchmura internetowa (ang. internet cloud)",
+      "b.\nwielochmura (ang. multicloud)",
+      "c.\nchmura krawędziowa (ang. edge cloud)",
+      "d.\nwszystkie merytoryczne odpowiedzi są poprawne"
+    ],
+    "ai_answer": "wszystkie merytoryczne odpowiedzi są poprawne"
+  },
+  {
+    "page": 118,
+    "question": "System zarządzania bazą danych (SZBD) (database management system, DBMS) to:",
+    "options": [
+      "a.\ndedykowane oprogramowanie, które może ułatwić definiowanie, konstruowanie, manipulowanie i udostępnianie baz danych dla aplikacji i użytkowników",
+      "b.\nuniwersalne oprogramowanie, które ułatwia definiowanie, konstruowanie, manipulowanie i udostępnianie baz danych dla aplikacji i użytkowników",
+      "c.\ndedykowane oprogramowanie, które ułatwia definiowanie, konstruowanie, manipulowanie i udostępnianie baz danych dla aplikacji i użytkowników",
+      "d.\nżadna z odpowiedzi merytorycznych nie jest poprawa"
+    ],
+    "ai_answer": "uniwersalne oprogramowanie, które ułatwia definiowanie, konstruowanie, manipulowanie i udostępnianie baz danych dla aplikacji i użytkowników"
+  },
+  {
+    "page": 119,
+    "question": "W celach polityki BI cel: Zwiększenie efektywności wykorzystania zasobów przedsiębiorstwa oznacza:",
+    "options": [
+      "a.\njakiej informacji potrzebują pracownicy, aby podejmowali możliwie najlepsze decyzje",
+      "b.\njakie informacje zbierać, jak je przechowywać i kto i na jakich zasadach powinien mieć do nich dostęp",
+      "c.\nżadna odpowiedź merytoryczna nie jest poprawna",
+      "d.\nwdrożenie procesów analitycznych, które będą wspierały decyzje i działania strategiczne"
+    ],
+    "ai_answer": "jakiej informacji potrzebują pracownicy, aby podejmowali możliwie najlepsze decyzje"
+  },
+  {
+    "page": 120,
+    "question": "Bankowość elektroniczną w podziale na kategorie: typ modelu, model wielokanałowy (ang. bricks and clicks) definiuje się:",
+    "options": [
+      "a.\npolega na przyjęciu przez bank roli doradcy i pośrednika finansowego z własnych serwisów bankowości elektronicznej",
+      "b.\npolega na prowadzaniu działalności banku wyłącznie z wykorzystaniem kanału bankowości elektronicznej. Wyznacznikiem tego typu modelu jest decyzja banku o rezygnacji ze świadczenia usług z wykorzystaniem sieci oddziałów stacjonarnych. Głównym kanałem dystrybucji staje się publiczna sieć Internet",
+      "c.\nmożna traktować jako następną fazę rozwoju omówionego już modelu banku–supermarketu finansowego. Dotychczasowe usługi bankowe są poszerzone o inne, dodatkowe zwyczajowo niekojarzone z bankiem, np. lekarz, hydraulik",
+      "d.\ncharakteryzuje się udostępnianiem przez bank klientowi wszystkich (lub najważniejszych) kanałów dystrybucji. Banki działające zgodnie a tym modelem wykorzystują, obok typowego kanału dystrybucji do których należy sieci placówek bankowych, także szereg elektronicznych kanałów dystrybucji produktów i usług"
+    ],
+    "ai_answer": "charakteryzuje się udostępnianiem przez bank klientowi wszystkich (lub najważniejszych) kanałów dystrybucji. Banki działające zgodnie a tym modelem wykorzystują, obok typowego kanału dystrybucji do których należy sieci placówek bankowych, także szereg elektronicznych kanałów dystrybucji produktów i usług"
+  },
+  {
+    "page": 121,
+    "question": "Przetwarzanie brzegowe (ang. Edge Computing, EC) jest to:",
+    "options": [
+      "a.\nrozporoszona platforma obliczeniowa, dzięki której możliwy jest łatwiejszy dostęp do informacji dla aplikacji działających w organizacji, a co za tym idzie przyspieszenie ich analizy i np. formułowania wniosków i podejmowania decyzji",
+      "b.\nzdecentralizowaną infrastrukturą informatyczną, w której dane, ich przetwarzanie i przechowywanie oraz aplikacje są rozproszone w optymalnych lokalizacjach pomiędzy źródłem danych a chmurą",
+      "c.\nscentralizowana platforma obliczeniowa, dzięki której możliwy jest łatwiejszy dostęp do danych dla aplikacji działających w organizacji, a co za tym idzie przyspieszenie ich analizy i np. formułowania wniosków i podejmowania decyzji",
+      "d.\nrozporoszona platforma obliczeniowa, dzięki której możliwy jest łatwiejszy dostęp do danych dla aplikacji działających w organizacji, a co za tym idzie przyspieszenie ich analizy i np. formułowania wniosków i podejmowania decyzji"
+    ],
+    "ai_answer": "zdecentralizowaną infrastrukturą informatyczną, w której dane, ich przetwarzanie i przechowywanie oraz aplikacje są rozproszone w optymalnych lokalizacjach pomiędzy źródłem danych a chmurą"
+  },
+  {
+    "page": 122,
+    "question": "W obszarze systemów wirtualnej rzeczywistości, Systemy wirtualnej rzeczywistości niepochłaniającej (nieimmersyjna) (ang. non-immersive) charakteryzuje się:",
+    "options": [
+      "a.\nchociaż spełnia pierwsze cztery z kryteriów definiujących wirtualną rzeczywistość (wiarygodne, interaktywne, stworzone komputerowo i możliwe do eksploracji), ale nie spełniają piątego - nie jest w pełni immersyjna",
+      "b.\nczasami nazywana także w pełni zanurzona, jest zrealizowana przy wykorzystaniu urządzania montowanego na głownie – gogle wirtualnej rzeczywistości (ang. head-mounted device, HMD) w celu odizolowania się od świata rzeczywistego i zwiększenia poczucia pochłonięcia (zanurzenia)",
+      "c.\nten typ VR odnosi się zazwyczaj do symulowanego środowiska 3D, do którego dostęp uzyskuje się za pomocą ekranu komputera. Środowisko może również generować dźwięk, w zależności od programu",
+      "d.\nwykorzystują duże projektory lub ekrany, które otaczają użytkownika. Mają swoje zastosowanie, gdy potrzebna jest współpraca wielu użytkowników"
+    ],
+    "ai_answer": "ten typ VR odnosi się zazwyczaj do symulowanego środowiska 3D, do którego dostęp uzyskuje się za pomocą ekranu komputera. Środowisko może również generować dźwięk, w zależności od programu"
+  },
+  {
+    "page": 123,
+    "question": "W obszarze systemów wirtualnej rzeczywistości, Systemy wirtualnej rzeczywistości w pełni pochłaniająca (ang. fully immersive) charakteryzuje się:",
+    "options": [
+      "a.\nten typ VR odnosi się zazwyczaj do symulowanego środowiska 3D, do którego dostęp uzyskuje się za pomocą ekranu komputera. Środowisko może również generować dźwięk, w zależności od programu",
+      "b.\nczasami nazywana także w pełni zanurzona, jest zrealizowana przy wykorzystaniu urządzania montowanego na głownie – gogle wirtualnej rzeczywistości (ang. head-mounted device, HMD) w celu odizolowania się od świata rzeczywistego i zwiększenia poczucia pochłonięcia (zanurzenia)",
+      "c.\nrozwiązanie to, chociaż spełnia pierwsze cztery z kryteriów definiujących wirtualną rzeczywistość (wiarygodne, interaktywne, stworzone komputerowo i możliwe do eksploracji), ale nie spełniają piątego - nie jest w pełni immersyjna",
+      "d.\nwykorzystują duże projektory lub ekrany, które otaczają użytkownika. Mają swoje zastosowanie, gdy potrzebna jest współpraca wielu użytkowników"
+    ],
+    "ai_answer": "czasami nazywana także w pełni zanurzona, jest zrealizowana przy wykorzystaniu urządzania montowanego na głownie – gogle wirtualnej rzeczywistości (ang. head-mounted device, HMD) w celu odizolowania się od świata rzeczywistego i zwiększenia poczucia pochłonięcia (zanurzenia)"
+  },
+  {
+    "page": 124,
+    "question": "Wśród podstawowych typów licencji (na oprogramowanie) licencja typu: shareware oznacza",
+    "options": [
+      "a.\ngdy oferowany program jest rozpowszechniany za darmo z pewnym ograniczeniem, najczęściej czasowym lub funkcjonalnym; po upływie określonego w licencji czasu należy program wykupić lub zaprzestać używania; ewentualnie program trzeba wykupić w celu zwiększenia jego funkcjonalności",
+      "b.\noznaczająca, że wraz z zakupem użytkownik nabywa prawo do użytkowania programu, ale najczęściej nie może go samodzielnie modyfikować",
+      "c.\nkiedy programy są oferowane za darmo, ale użytkownik nie może ich modyfikować",
+      "d.\ninaczej oprogramowanie wolne, oznacza pełne możliwości nie tylko korzystania z oprogramowania, lecz także jego modyfikacji"
+    ],
+    "ai_answer": "gdy oferowany program jest rozpowszechniany za darmo z pewnym ograniczeniem, najczęściej czasowym lub funkcjonalnym; po upływie określonego w licencji czasu należy program wykupić lub zaprzestać używania; ewentualnie program trzeba wykupić w celu zwiększenia jego funkcjonalności"
+  },
+  {
+    "page": 125,
+    "question": "Do cele polityki Business Intelligence należą:",
+    "options": [
+      "a.\ntylko: Uporządkowanie procesów zarządzania danymi, Zwiększenie efektywności wykorzystania zasobów przedsiębiorstwa",
+      "b.\nUporządkowanie procesów zarządzania danymi, Wsparcie informacyjne dla obecnych i nowych procesów biznesowych w firmie, Zwiększenie efektywności wykorzystania zasobów przedsiębiorstwa",
+      "c.\ntylko: Uporządkowanie procesów zarządzania danymi, Wsparcie informacyjne dla obecnych i nowych procesów biznesowych w firmie",
+      "d.\ntylko: Wsparcie informacyjne dla obecnych i nowych procesów biznesowych w firmie, Zwiększenie efektywności wykorzystania zasobów przedsiębiorstwa"
+    ],
+    "ai_answer": "Uporządkowanie procesów zarządzania danymi, Wsparcie informacyjne dla obecnych i nowych procesów biznesowych w firmie, Zwiększenie efektywności wykorzystania zasobów przedsiębiorstwa"
+  },
+  {
+    "page": 126,
+    "question": "W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: infrastruktura jako usługa (ang. Infrastructure as a Service, IaaS) charakteryzuje się:",
+    "options": [
+      "a.\nrealizowana jest z wykorzystaniem dostarczania kombinacji elementów: usług (hostingu), sprzętu i podstawowych usług niezbędnych do uruchomienia usługi chmury obliczeniowej",
+      "b.\npulpit jako usługa (ang. Desktop as a Service, DaaS) – dzięki wykorzystaniu HTML 5 użytkownik może korzystać z wirtualnego komputera stacjonarnego za pośrednictwem chmury",
+      "c.\nfunkcja jako usługa (ang. Function as a Service, FaaS) – w modelu tym wykorzystywane są fragmentach kodów programów, których podstawą jest system zarządzający zadaniami infrastruktury",
+      "d.\ndane jako usługa (ang. Data as a Service, DaaS) – to usługa, która agreguje surowe dane wykrywane przez czujniki i urządzenia rozwiązania Internetu rzeczy (IoT)"
+    ],
+    "ai_answer": "realizowana jest z wykorzystaniem dostarczania kombinacji elementów: usług (hostingu), sprzętu i podstawowych usług niezbędnych do uruchomienia usługi chmury obliczeniowej"
+  },
+  {
+    "page": 127,
+    "question": "Big Data charakteryzowane jest przez pojęcia:",
+    "options": [
+      "a.\ntylko: duży wolumen (ang. volume); szybkość zmian (ang. velocity); różnorodność (ang. variety); wiarygodność (ang. veracity); wartość (ang. valué); zmienność (ang. variability); wizualizację (ang. visualization)",
+      "b.\ntylko: duży wolumen (ang. volume); szybkość zmian (ang. velocity); różnorodność (ang. variety); wiarygodność (ang. veracity); wartość (ang. valué); zmienność (ang. variability); kompleksowość (ang. complexity)",
+      "c.\nduży wolumen (ang. volume); szybkość zmian (ang. velocity); różnorodność (ang. variety); wiarygodność (ang. veracity); wartość (ang. valué); zmienność (ang. variability); kompleksowość (ang. complexity); wizualizację (ang. visualization)",
+      "d.\ntylko: duży wolumen (ang. volume); szybkość zmian (ang. velocity); różnorodność (ang. variety); wiarygodność (ang. veracity); zmienność (ang. variability); kompleksowość (ang. complexity); wizualizację (ang. visualization)"
+    ],
+    "ai_answer": "duży wolumen (ang. volume); szybkość zmian (ang. velocity); różnorodność (ang. variety); wiarygodność (ang. veracity); wartość (ang. valué); zmienność (ang. variability); kompleksowość (ang. complexity); wizualizację (ang. visualization)"
+  },
+  {
+    "page": 128,
+    "question": "Wśród podstawowych typów licencji (na oprogramowanie) licencja typu: open-source oznacza",
+    "options": [
+      "a.\ninaczej oprogramowanie wolne, oznacza pełne możliwości nie tylko korzystania z oprogramowania, lecz także jego modyfikacji",
+      "b.\noznaczająca, że wraz z zakupem użytkownik nabywa prawo do użytkowania programu, ale najczęściej nie może go samodzielnie modyfikować",
+      "c.\ngdy oferowany program jest rozpowszechniany za darmo z pewnym ograniczeniem, najczęściej czasowym lub funkcjonalnym; po upływie określonego w licencji czasu należy program wykupić lub zaprzestać używania; ewentualnie program trzeba wykupić w celu zwiększenia jego funkcjonalności",
+      "d.\nkiedy programy są oferowane za darmo, ale użytkownik nie może ich modyfikować"
+    ],
+    "ai_answer": "inaczej oprogramowanie wolne, oznacza pełne możliwości nie tylko korzystania z oprogramowania, lecz także jego modyfikacji"
+  },
+  {
+    "page": 129,
+    "question": "Własność Hurtowni danych: Nieulotność danych oznacza:",
+    "options": [
+      "a.\nże dane dotyczą pewnego tematu (np. sprzedaży), a nie czynności (np. obsługiwanie zamówień)",
+      "b.\npozwala na gromadzenie danych zmieniających się w czasie, uporządkowanych chronologicznie",
+      "c.\nbrak możliwości przeprowadzania zmian na danych już wprowadzonych do hurtowni.",
+      "d.\nże dane składowane w hurtowni danych muszą zostać zintegrowane, ponieważ najczęściej pochodzą z różnych systemów transakcyjnych organizacji"
+    ],
+    "ai_answer": "brak możliwości przeprowadzania zmian na danych już wprowadzonych do hurtowni."
+  },
+  {
+    "page": 130,
+    "question": "Do podstawowych typów licencji (na oprogramowanie) zalicza się:",
+    "options": [
+      "a.\ntylko: komercyjna, shareware, freeware",
+      "b.\ntylko: komercyjna, freeware, open-source",
+      "c.\ntylko: komercyjna, shareware, open-source",
+      "d.\nkomercyjna, shareware, freeware, open-source"
+    ],
+    "ai_answer": "komercyjna, shareware, freeware, open-source"
+  },
+  {
+    "page": 131,
+    "question": "W obszarze bezpieczeństwa systemów komputerowych atrybut: autentyczność oznacza:",
+    "options": [
+      "a.\ngwarancja, iż osoba nadająca lub odbierająca komunikat nie może wyprzeć się faktu wykonania takiej czynności",
+      "b.\ngwarancja stałego dostępu do systemu bankowości elektronicznej opartego na rozwiązaniu autoryzującym",
+      "c.\ngwarancja, że system działa w sposób taki jak się od niego oczekuje",
+      "d.\ngwarancja, iż osoba autoryzująca transakcję jest faktycznie tą, za kogo się podaj"
+    ],
+    "ai_answer": "gwarancja, iż osoba autoryzująca transakcję jest faktycznie tą, za kogo się podaj"
+  },
+  {
+    "page": 132,
+    "question": "Sposób działania hurtowni danych obejmuje etapy: (II)",
+    "options": [
+      "a.\nwszystkie odpowiedzi merytorycznych są poprawne",
+      "b.\nżadna z odpowiedzi merytorycznych nie jest poprawa",
+      "c.\ndane są ładowane do centralnego repozytorium danych, którym jest hurtownia danych w modelu wielowymiarowym",
+      "d.\ndane udostępnia się użytkownikom za pomocą specjalistycznych narzędzi i aplikacji, uwzględniając potrzeby i uprawnienia użytkowników"
+    ],
+    "ai_answer": "wszystkie odpowiedzi merytorycznych są poprawne"
+  },
+  {
+    "page": 133,
+    "question": "Czy definicja pojęcia Big Data jest prawdziwa: termin big data odniosła do zbiorów danych, których rozmiary przekraczają możliwości typowych narzędzi bazodanowych w zakresie gromadzenia, przechowywania, zarządzania i analizowania tych danych.",
+    "options": [
+      "a.\nnie",
+      "b.\ntrudno powiedzieć",
+      "c.\ntak",
+      "d.\nnie wiem"
+    ],
+    "ai_answer": "tak"
+  },
+  {
+    "page": 134,
+    "question": "Big Data, w charakterystyce: kompleksowość (ang. complexity) oznacza:",
+    "options": [
+      "a.\nwynika z niskiej jakości pozyskiwanych danych masowych, a w szczególności z takich problemów, jak ich niekompletność oraz występujące w nich błędy i szumy",
+      "b.\nodnosi się do zmian prędkości przepływu danych, jej okresowych szczytów i spadków, co może być istotne szczególnie w przypadku danych strumieniowych",
+      "c.\nbardzo duży wolumen przetwarzanych danych wynika przede wszystkim z coraz szybszego przyrostu danych dostępnych w postaci cyfrowej, które mogą potencjalnie zostać wykorzystane na potrzeby przetwarzania",
+      "d.\nwynika zaś z faktu, że duże zbiory danych pochodzące z wielu źródeł wymagają łączenia, dopasowywania, czyszczenia i przekształcania"
+    ],
+    "ai_answer": "wynika zaś z faktu, że duże zbiory danych pochodzące z wielu źródeł wymagają łączenia, dopasowywania, czyszczenia i przekształcania"
+  },
+  {
+    "page": 135,
+    "question": "O oprogramowaniu generyczne mówi się",
+    "options": [
+      "a.\ngdy jest ono pisane na zamówienie dla konkretnej organizacji",
+      "b.\ntrudno powiedzieć",
+      "c.\ngdy jest wytwarzane przez firmy komputerowe i oferowane do sprzedaży",
+      "d.\nwszystkie odpowiedzi merytoryczne są poprawne"
+    ],
+    "ai_answer": "gdy jest wytwarzane przez firmy komputerowe i oferowane do sprzedaży"
+  },
+  {
+    "page": 136,
+    "question": "Typ chmury obliczeniowej: chmura społecznościowa (ang. community cloud) definiuje się jako:",
+    "options": [
+      "a.\njest infrastrukturą współdzieloną przez klika organizacji. W rozwiązaniu tym wspierana jest konkretna społeczność mająca wspólne cechy, do których można zaliczyć: cele organizacyjne, wymagania biznesowe, wymagania kompatybilności, jurysdykcję czy względy polityczne",
+      "b.\nw tym modelu możliwe jest korzystnie z usług więcej niż jednego dostawcy chmury publicznej",
+      "c.\nmodel chmury prywatnej, w przeciwieństwie do publicznej, oferuje zasoby obliczeniowe wykorzystywane przez jedną organizację",
+      "d.\ndefinicja chmury internetowej nie została jeszcze ostatecznie sformułowana ze względu na fakt, iż producenci rozwiązań dodają nowe funkcjonalności"
+    ],
+    "ai_answer": "jest infrastrukturą współdzieloną przez klika organizacji. W rozwiązaniu tym wspierana jest konkretna społeczność mająca wspólne cechy, do których można zaliczyć: cele organizacyjne, wymagania biznesowe, wymagania kompatybilności, jurysdykcję czy względy polityczne"
+  },
+  {
+    "page": 137,
+    "question": "Pełny cykl życia danych obejmuje:",
+    "options": [
+      "a.\ntworzenie lub gromadzenie danych, przechowywanie danych, użycie danych, przechowywanie i archiwizacja danych, usuwanie i wycofywanie danych",
+      "b.\ntworzenie lub gromadzenie danych, przechowywanie danych, użycie danych, przechowywanie i archiwizacja danych",
+      "c.\ntworzenie lub gromadzenie danych, użycie danych, przechowywanie i archiwizacja danych, usuwanie i wycofywanie danych",
+      "d.\ntworzenie lub gromadzenie danych, przechowywanie danych, użycie danych, usuwanie i wycofywanie danych"
+    ],
+    "ai_answer": "tworzenie lub gromadzenie danych, przechowywanie danych, użycie danych, przechowywanie i archiwizacja danych, usuwanie i wycofywanie danych"
+  },
+  {
+    "page": 138,
+    "question": "Ze względu na zastosowane rozwiązania chmurowe można podzielić na następujące typy: (III)",
+    "options": [
+      "a.\nwielochmura (ang. multicloud)",
+      "b.\nchmura społecznościowa (ang. community cloud)",
+      "c.\nwszystkie merytoryczne odpowiedzi są poprawne",
+      "d.\nchmura prywatna (ang. private cloud)"
+    ],
+    "ai_answer": "wszystkie merytoryczne odpowiedzi są poprawne"
+  },
+  {
+    "page": 139,
+    "question": "Bankowość elektroniczna dzieli się na:",
+    "options": [
+      "a.\ntylko: bankowość internetowa, bankowość terminalowa, bankowość telefoniczna, bankowość telewizyjna, bankowość mobilna",
+      "b.\nbankowość internetowa, bankowość terminalowa, bankowość telefoniczna, bankowość modemowa, bankowość telewizyjna, bankowość mobilna",
+      "c.\ntylko: bankowość internetowa, bankowość terminalowa, bankowość modemowa, bankowość telewizyjna, bankowość mobilna",
+      "d.\ntylko: bankowość internetowa, bankowość telefoniczna, bankowość modemowa, bankowość telewizyjna, bankowość mobilna"
+    ],
+    "ai_answer": "bankowość internetowa, bankowość terminalowa, bankowość telefoniczna, bankowość modemowa, bankowość telewizyjna, bankowość mobilna"
+  },
+  {
+    "page": 140,
+    "question": "Czy zdanie „Wykorzystywanie technologii analitycznych może stać się kluczowym elementem do uzyskiwania trwałej przewagi konkurencyjnej” jest prawdziwe?",
+    "options": [
+      "a.\nnieprawdziwe",
+      "b.\nprawdziwe",
+      "c.\ntrudno powiedzieć",
+      "d.\nżadna odpowiedź nie jest poprawna"
+    ],
+    "ai_answer": "prawdziwe"
+  },
+  {
+    "page": 141,
+    "question": "W obszarze bezpieczeństwa systemów komputerowych atrybut: poufność oznacza:",
+    "options": [
+      "a.\ngwarancja, iż osoba autoryzująca transakcję jest faktycznie tą, za kogo się podaje",
+      "b.\ngwarancja, iż osoba nadająca lub odbierająca komunikat nie może wyprzeć się faktu wykonania takiej czynności",
+      "c.\ngwarancja, iż dane przesyłane w czasie transakcji elektronicznej nie zostaną przez nikogo zmodyfikowane",
+      "d.\ngwarancja, iż dostęp do zbieranych, przetwarzanych i przechowywanych danych w konkretnym systemie mają tylko i wyłącznie osoby do tego uprawnione"
+    ],
+    "ai_answer": "gwarancja, iż dostęp do zbieranych, przetwarzanych i przechowywanych danych w konkretnym systemie mają tylko i wyłącznie osoby do tego uprawnione"
+  },
+  {
+    "page": 142,
+    "question": "W obszarze bezpieczeństwa systemów komputerowych atrybut: niezawodność oznacza:",
+    "options": [
+      "a.\ngwarancja, iż dane przesyłane w czasie transakcji elektronicznej nie zostaną przez nikogo zmodyfikowane",
+      "b.\ngwarancja, iż osoba autoryzująca transakcję jest faktycznie tą, za kogo się podaje",
+      "c.\ngwarancja, iż dostęp do zbieranych, przetwarzanych i przechowywanych danych w konkretnym systemie mają tylko i wyłącznie osoby do tego uprawnione",
+      "d.\ngwarancja, że system działa w sposób taki jak się od niego oczekuje"
+    ],
+    "ai_answer": "gwarancja, że system działa w sposób taki jak się od niego oczekuje"
+  },
+  {
+    "page": 143,
+    "question": "Która definicja pojęcia dane jest poprawna?",
+    "options": [
+      "a.\nżadna z odpowiedzi merytorycznych nie jest poprawa",
+      "b.\nto fakty, zdarzenia, transakcje, które zostały zapisane. Stanowią one surowy materiał wejściowy, z którego produkowane są informacje",
+      "c.\nto tylko te dane, które przetwarza się tak, by nabrały dla odbiorcy znaczenia",
+      "d.\nwszystkie odpowiedzi merytoryczne są poprawne"
+    ],
+    "ai_answer": "to fakty, zdarzenia, transakcje, które zostały zapisane. Stanowią one surowy materiał wejściowy, z którego produkowane są informacje"
+  },
+  {
+    "page": 144,
+    "question": "W pełnym cyklu życia danych, etap: Przechowywanie danych:",
+    "options": [
+      "a.\netap obejmuje przechowywanie danych w bazach danych, magazynach danych, jeziorach danych lub rozwiązaniach do przechowywania w chmurze i przetwarzanie ich w celu uzyskania użytecznych informacji",
+      "b.\netap ten obejmuje analizowane w celu wydobycia informacji, które wypływają na strategie i operacje biznesowe",
+      "c.\nobejmuje bezpieczne usuwanie danych, które nie są już potrzebne lub przekroczyły okres przechowywania",
+      "d.\nobejmuje przenoszenie danych do bezpiecznego środowiska pamięci masowej"
+    ],
+    "ai_answer": "obejmuje przenoszenie danych do bezpiecznego środowiska pamięci masowej"
+  },
+  {
+    "page": 145,
+    "question": "W obszarze rozwiązań chmury obliczeniowej, w modelach świadczenia usługi, model: mobilność jako usługa (ang. Mobility as a Service, MaaS) charakteryzuje się:",
+    "options": [
+      "a.\ninfrastruktura jako usługa (ang. Infrastructure as a Service, IaaS) – realizowana jest z wykorzystaniem dostarczania kombinacji elementów: usług (hostingu), sprzętu i podstawowych usług niezbędnych do uruchomienia usługi chmury obliczeniowej",
+      "b.\nfunkcja jako usługa (ang. Function as a Service, FaaS) – w modelu tym wykorzystywane są fragmentach kodów programów, których podstawą jest system zarządzający zadaniami infrastruktury",
+      "c.\ncelem tego typu rozwiązań jest dostarczenie w jednej aplikacji możliwości wyznaczenia różnych środków transportu od startu podróży do końca",
+      "d.\nintegracja aplikacji jako usługa (ang. Integration Platform as a Service, IPaas) – w modelu tym dostarczane jest rozwiązanie, które umożliwia integrację aplikacji i danych niezależnie od tego, gdzie się one fizycznie znajdują"
+    ],
+    "ai_answer": "celem tego typu rozwiązań jest dostarczenie w jednej aplikacji możliwości wyznaczenia różnych środków transportu od startu podróży do końca"
+  }
+]

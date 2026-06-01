@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local Moodle Quiz Fixture</title>
+  <style>
+    body {
+      margin: 0;
+      background: #f6f7f9;
+      color: #0e2529;
+      font-family: Arial, sans-serif;
+      font-size: 18px;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 32px;
+      padding: 28px 40px;
+    }
+
+    .info {
+      border: 1px solid #c7d0d9;
+      border-radius: 3px;
+      background: #fff;
+      padding: 18px 16px;
+      align-self: start;
+    }
+
+    .info h3 {
+      margin: 0 0 18px;
+      font-size: 22px;
+    }
+
+    .state,
+    .grade {
+      margin: 14px 0;
+    }
+
+    .questionflag {
+      color: #2d7437;
+      margin-top: 20px;
+    }
+
+    .question {
+      margin-bottom: 28px;
+    }
+
+    .formulation {
+      background: #e6f5f7;
+      border-radius: 10px;
+      padding: 28px 36px;
+    }
+
+    .qtext {
+      font-size: 28px;
+      margin-bottom: 32px;
+    }
+
+    .answer {
+      display: grid;
+      gap: 18px;
+      max-width: 760px;
+    }
+
+    .r0,
+    .r1 {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      min-height: 32px;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+    }
+
+    .answernumber {
+      width: 28px;
+      font-weight: 700;
+    }
+
+    .feedback {
+      display: none;
+      margin-top: 18px;
+      border-radius: 8px;
+      padding: 18px 22px;
+      background: #fff1d9;
+      color: #98651d;
+      font-size: 20px;
+    }
+
+    .feedback.visible {
+      display: block;
+    }
+
+    .submitbtns {
+      display: flex;
+      gap: 12px;
+      padding: 0 40px 40px 292px;
+    }
+
+    .submitbtns input {
+      border: 0;
+      border-radius: 4px;
+      background: #0f6cbf;
+      color: white;
+      padding: 12px 18px;
+      font-size: 16px;
+    }
+
+    .submitbtns input[value*="następna"] {
+      background: #315f75;
+    }
+  </style>
+</head>
+<body>
+  <form id="quiz-form" class="questionflagsaveform">
+    <div id="question-local-1" class="que multichoice deferredfeedback">
+      <div class="layout">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">1</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie lokalne 1: Strategia dywersyfikacji poza dotychczasową branżą to:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <legend class="prompt h6 font-weight-normal sr-only">Odpowiedź</legend>
+              <div class="answer">
+                <div class="r0"><input type="radio" name="q1_answer" value="0" id="q1_answer0"><span class="answernumber">a.</span><label for="q1_answer0">rozwój produktu</label></div>
+                <div class="r1"><input type="radio" name="q1_answer" value="1" id="q1_answer1"><span class="answernumber">b.</span><label for="q1_answer1">dywersyfikacja lateralna</label></div>
+                <div class="r0"><input type="radio" name="q1_answer" value="2" id="q1_answer2"><span class="answernumber">c.</span><label for="q1_answer2">penetracja rynku</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawna odpowiedź to: dywersyfikacja lateralna</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="question-local-2" class="que multichoice deferredfeedback">
+      <div class="layout">
+        <div class="info">
+          <h3 class="no">Pytanie <span class="qno">2</span></h3>
+          <div class="state">Jeszcze nie sprawdzono</div>
+          <div class="grade">Punkty: 0,00 z 1,00</div>
+          <div class="questionflag">Oflaguj pytanie</div>
+        </div>
+        <div class="content">
+          <div class="formulation clearfix">
+            <div class="qtext">Pytanie lokalne 2: Wybierz modele usług chmury obliczeniowej:</div>
+            <fieldset class="ablock no-overflow visual-scroll-x">
+              <legend class="prompt h6 font-weight-normal sr-only">Odpowiedź</legend>
+              <div class="answer">
+                <div class="r0"><input type="checkbox" name="q2_answer0" value="0" id="q2_answer0"><span class="answernumber">a.</span><label for="q2_answer0">Infrastructure as a Service</label></div>
+                <div class="r1"><input type="checkbox" name="q2_answer1" value="1" id="q2_answer1"><span class="answernumber">b.</span><label for="q2_answer1">Software as a Service</label></div>
+                <div class="r0"><input type="checkbox" name="q2_answer2" value="2" id="q2_answer2"><span class="answernumber">c.</span><label for="q2_answer2">Coffee as a Service</label></div>
+                <div class="r1"><input type="checkbox" name="q2_answer3" value="3" id="q2_answer3"><span class="answernumber">d.</span><label for="q2_answer3">Platform as a Service</label></div>
+              </div>
+            </fieldset>
+          </div>
+          <div class="outcome clearfix">
+            <div class="feedback"><div class="rightanswer">Poprawne odpowiedzi to: Infrastructure as a Service, Software as a Service, Platform as a Service</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="submitbtns">
+      <input type="submit" value="Sprawdź">
+      <input type="button" name="next" value="następna strona">
+    </div>
+  </form>
+
+  <script>
+    const expected = {
+      q1: ["q1_answer1"],
+      q2: ["q2_answer0", "q2_answer1", "q2_answer3"]
+    };
+
+    document.querySelector("#quiz-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      for (const [name, ids] of Object.entries(expected)) {
+        const block = document.querySelector(name === "q1" ? "#question-local-1" : "#question-local-2");
+        const checked = [...block.querySelectorAll("input:checked")].map((input) => input.id).sort();
+        const correct = ids.slice().sort();
+        const isCorrect = checked.length === correct.length && checked.every((id, index) => id === correct[index]);
+
+        block.querySelector(".state").textContent = isCorrect ? "Poprawnie" : "Niepoprawnie";
+        block.querySelector(".grade").textContent = `Punkty: ${isCorrect ? "1,00" : "0,00"} z 1,00`;
+        block.querySelector(".feedback").classList.add("visible");
+        block.classList.toggle("correct", isCorrect);
+        block.classList.toggle("incorrect", !isCorrect);
+      }
+    });
+
+    document.querySelector('input[name="next"]').addEventListener("click", (event) => {
+      event.currentTarget.name = "finish";
+      event.currentTarget.value = "zakończ podejście";
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+# PDF page 014: Search Engine Marketing
+
+Pozycjonowanie stron www poprzez:
+Dostarczanie odpowiedniej treści
+(SEO)
+Zachęcanie do wejścia na strony www
+poprzez płatne działania marketingowe
+(Paid Search / PPC / SEA)
+Źródło: Bianchi, A. (2021). Driving consumer engagement in social media: Influencing electronic word of mouth. New York: Routledge 30
+SEM – Co wpływa na pozycjonowanie?
+Link building: gromadzenie linków na innych serwisach
+prowadzących do naszej strony (robot „pająk”)
+Trust rank: budowanie zaufania Google do strony poprzez
+media społecznościowe
+SEO: dostosowanie witryny, aby jak najbardziej ”podobała się”
+robotom wyszukiwarek
+Content: zasilanie serwisu treścią wartościową dla
+użytkowników

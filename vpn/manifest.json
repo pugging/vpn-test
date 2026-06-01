@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "VPN test",
+  "version": "1.5.2",
+  "description": "",
+  "action": {
+    "default_title": ""
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "data/transcript.md",
+        "data/transcript_chunks.json",
+        "demo/practice_test_transcript.html"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

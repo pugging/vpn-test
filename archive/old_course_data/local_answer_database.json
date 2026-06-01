@@ -1,0 +1,16 @@
+[
+  {
+    "page": 1,
+    "question": "Pytanie lokalne 1: Strategia dywersyfikacji poza dotychczasową branżą to:",
+    "correct_answer": "dywersyfikacja lateralna"
+  },
+  {
+    "page": 2,
+    "question": "Pytanie lokalne 2: Wybierz modele usług chmury obliczeniowej:",
+    "correct_answers": [
+      "Infrastructure as a Service",
+      "Software as a Service",
+      "Platform as a Service"
+    ]
+  }
+]

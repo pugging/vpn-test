@@ -1,0 +1,24 @@
+# PDF page 015: SEO – Punkty kontrolne
+
+Czy strona posiada unikalne treści? (nie kopiujemy!)
+Czy każdy produkt lub usługa ma własną indywidualną podstronę?
+Czy serwis oferuje wartość dodaną?
+Czy portal jest dostępny przez 99,9% czasu? (serwer)
+Czy na serwerze, na którym jest witryna dozwolony jest dostęp dla robotów Google, Bing,
+Yahoo oraz innych robotów wyszukiwarek?
+Czy domena ma historię dłuższą niż trzy lata?
+Czy w bazie WHOIS ujawnione są dane właściciela domeny?
+Czy domena została zarejestrowana na dłużej niż rok?
+Czy do serwisu dodawane są zdjęcia produktów ?
+Czy serwis ma przyjazne adresy URL?
+Czy każda podstrona posiada indywidualny znacznik title (tytuł strony)?
+Czy każda podstrona posiada indywidualny znacznik description (opis)?
+Czy opisy produktów bądź usług są przygotowane w sposób profesjonalny i
+kompleksowy (duża ilość treści)?
+Czy serwis posiada funkcjonalność generowania mapy witryny w postaci pliku XML?
+Czy mapa witryty (sitemap.xml) zgłoszona jest do Google Search Console?
+Czy Google Search Console nie zwraca żadnych błędów?
+Czy z domeny wychodzą linki do powiązanych tematycznie innych stron z wysokim
+autorytetem?
+Czy ze wszystkich kont w mediach społecznościowych prowadzą linki do strony?
+Czy narzędzie PageSpeed Insights pokazuje wartości powyżej 80?

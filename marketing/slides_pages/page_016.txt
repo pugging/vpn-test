@@ -1,0 +1,16 @@
+# PDF page 016: SEO – Punkty kontrolne
+
+W przypadku serwisów produktowych czy sklepów internetowych zawierających
+produkty w różnych odmianach mamy pewność, że nie pojawia się skopiowana treść?
+Czy każde zdjęcie w portalu np. na karcie produktu, podstronie danego produktu czy
+usługi posiada znacznik ALT?
+Czy w witrynie jest możliwość dodawania komentarzy?
+Czy w tekstach na podstronach stosowane są wyróżnienia (pogrubienie, podkreślenie)?
+Czy w serwisie istnieje menu w postaci HTML (tekstowej)?
+…..
+Google Ads – Złota zasada dopasowania
+Potrzeba
+Reklama
+użytkownika
+Strona
+internetowa

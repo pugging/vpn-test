@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transcript Quiz Demo</title>
+  <style>
+    :root{color-scheme:light}
+    html,body,main,form,.que,.qtext,.answer,.answer div,.answernumber,input,label{cursor:default}
+    body{margin:0;background:#f4f6f8;color:#152033;font:16px/1.5 Arial,sans-serif}
+    main{max-width:760px;margin:40px auto;padding:0 20px}
+    .que{background:#fff;border:1px solid #d7dde6;border-radius:8px;padding:22px}
+    .qtext{font-size:20px;font-weight:700;margin-bottom:18px}
+    .answer{display:grid;gap:10px}
+    .answer div{display:flex;align-items:flex-start;gap:8px;padding:10px;border:1px solid #e1e6ee;border-radius:6px}
+    .answernumber{min-width:24px;color:#526070;font-weight:700}
+    input{margin-top:5px}
+  </style>
+</head>
+<body>
+  <main>
+    <form>
+      <section class="que formulation">
+        <div class="qtext">Pytanie 1: Jakie typy mediów obejmuje Model PESO?</div>
+        <div class="answer">
+          <div class="r0">
+            <input type="checkbox" name="q1" id="q1a">
+            <span class="answernumber">a.</span>
+            <label for="q1a">paid</label>
+          </div>
+          <div class="r1">
+            <input type="checkbox" name="q1" id="q1b">
+            <span class="answernumber">b.</span>
+            <label for="q1b">earned</label>
+          </div>
+          <div class="r0">
+            <input type="checkbox" name="q1" id="q1c">
+            <span class="answernumber">c.</span>
+            <label for="q1c">shared</label>
+          </div>
+          <div class="r1">
+            <input type="checkbox" name="q1" id="q1d">
+            <span class="answernumber">d.</span>
+            <label for="q1d">owned</label>
+          </div>
+          <div class="r0">
+            <input type="checkbox" name="q1" id="q1e">
+            <span class="answernumber">e.</span>
+            <label for="q1e">borrowed</label>
+          </div>
+        </div>
+      </section>
+    </form>
+  </main>
+</body>
+</html>
